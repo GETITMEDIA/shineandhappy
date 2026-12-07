@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shine and Happy | Grand Launch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Noto+Sans+Tamil:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1F1A5C; --orange:#FF7A1A; --pink:#E8337A; --softpink:#FFD6E3; --yellow:#FFC21A; --cream:#FFF4E6;
+  --D:min(30vw,17vh,170px);          /* diameter of the sun disc; flames extend to 2xD in total */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:#0d0a2e;font-family:'Lato','Noto Sans Tamil',sans-serif;-webkit-tap-highlight-color:transparent}
+#stage{position:fixed;inset:0;overflow:hidden}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:8px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+
+/* ---------- SKY ---------- */
+.sky{position:absolute;inset:0}
+.sky.night{background:linear-gradient(180deg,#07051f 0%,#14104a 60%,#1F1A5C 100%)}
+.sky.day{opacity:0;background:linear-gradient(180deg,#2b1f86 0%,#7a2f9e 28%,#E8337A 58%,#FF7A1A 82%,#FFC21A 100%)}
+#stars{position:absolute;inset:0}
+.star{position:absolute;background:#fff;border-radius:50%;animation:tw 2.2s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15;transform:scale(.6)}}
+
+/* =====================================================
+   REAL-LOOKING SUN (all HTML layers rotate around their own centre,
+   so nothing drifts out of alignment)
+   ===================================================== */
+#sunpos{position:absolute;left:0;right:0;top:calc(4vh + var(--D)/2);height:var(--D);display:flex;justify-content:center;z-index:5;pointer-events:none}
+#sunbox{position:relative;width:var(--D);height:var(--D)}
+.glowwrap{position:absolute;left:50%;top:50%;width:0;height:0;pointer-events:none}
+.halo{position:absolute;width:calc(var(--D)*4.4);height:calc(var(--D)*4.4);left:calc(var(--D)*-2.2);top:calc(var(--D)*-2.2);border-radius:50%;
+  background:radial-gradient(circle,rgba(255,240,150,.95) 0%,rgba(255,180,40,.6) 24%,rgba(255,122,26,.22) 46%,transparent 68%);animation:glow 3s ease-in-out infinite}
+@keyframes glow{50%{transform:scale(1.1);opacity:.85}}
+.conic{position:absolute;width:calc(var(--D)*6);height:calc(var(--D)*6);left:calc(var(--D)*-3);top:calc(var(--D)*-3);border-radius:50%;
+  background:repeating-conic-gradient(from 0deg,rgba(255,230,130,.5) 0 5deg,transparent 5deg 16deg);
+  -webkit-mask-image:radial-gradient(circle,#000 6%,transparent 62%);mask-image:radial-gradient(circle,#000 6%,transparent 62%);animation:spin 50s linear infinite}
+#sway{position:absolute;inset:0}
+.rays{position:absolute;left:-50%;top:-50%;width:200%;height:200%;pointer-events:none;overflow:visible}
+.r1{animation:spin 55s linear infinite}
+.r2{animation:spinr 38s linear infinite;opacity:.9}
+.disc{position:absolute;inset:0;border-radius:50%;overflow:hidden;pointer-events:auto;cursor:pointer;
+  background:radial-gradient(circle at 50% 46%,#fffdf0 0%,#fff2a6 14%,#FFDD45 36%,#FFB820 60%,#FF8A1A 82%,#E9501A 100%);
+  box-shadow:0 0 calc(var(--D)*.16) calc(var(--D)*.04) rgba(255,218,80,.95),0 0 calc(var(--D)*.6) calc(var(--D)*.2) rgba(255,130,20,.6)}
+.disc::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,transparent 58%,rgba(200,45,10,.38) 100%);pointer-events:none}
+.tex{position:absolute;left:-10%;top:-10%;width:120%;height:120%;opacity:.5;animation:spin 140s linear infinite;pointer-events:none}
+.face{position:absolute;inset:0;z-index:2}
+.face svg{width:100%;height:100%;display:block;overflow:visible}
+#sparks{position:absolute;inset:0;pointer-events:none}
+.sp{position:absolute;color:#fff6c2;text-shadow:0 0 10px #FFC21A;font-size:18px;transform:translate(-50%,-50%)}
+
+/* ---------- FIREWORKS ---------- */
+#fw{position:absolute;inset:0;width:100%;height:100%;z-index:5;pointer-events:none}
+
+/* ---------- HILLS ---------- */
+.hills{position:absolute;left:0;right:0;bottom:0;width:100%;height:24vh;z-index:6;display:block}
+
+/* ---------- TEXT ---------- */
+.text{--bigfs:clamp(38px,11vw,88px);--tail:.38;  /* --tail: extra room under the title for Pacifico's p/y tails */
+  position:absolute;left:0;right:0;top:calc(4vh + var(--D)*2 + 1vh - var(--bigfs)*var(--tail));text-align:center;z-index:7;padding:0 4vw;pointer-events:none}
+.pill{display:inline-block;padding:6px 18px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.55);color:#fff;font-weight:700;
+  letter-spacing:.2em;font-size:clamp(10px,2.6vw,14px);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0}
+.big{font-family:'Lato',cursive;font-weight:400;font-size:var(--bigfs);line-height:1.1;color:#fff;margin-top:6px;padding-bottom:calc(var(--tail)*1em); /* keeps the Tamil line below the p/y tails; .text is lifted by the same amount */
+  text-shadow:0 4px 0 rgba(31,26,92,.55),0 0 30px rgba(255,194,26,.55)}
+.big .w{display:inline-block;white-space:nowrap}
+.big .hp{color:var(--yellow)}
+.big .sm{font-size:.5em}
+.ltr{display:inline-block;opacity:0}
+.tam{font-family:'Noto Sans Tamil',sans-serif;font-weight:700;color:#fff;font-size:clamp(17px,4.6vw,30px);margin-top:2px;opacity:0;text-shadow:0 2px 10px rgba(31,26,92,.6)}
+.tam b{color:var(--yellow)}
+.launch{font-family:'Lato',cursive;font-size:clamp(20px,5.2vw,40px);color:#fff;margin-top:10px;opacity:0;text-shadow:0 3px 0 rgba(31,26,92,.55),0 0 24px rgba(232,51,122,.9)}
+.launch2{font-family:'Noto Sans Tamil',sans-serif;font-weight:700;color:var(--cream);font-size:clamp(14px,3.8vw,22px);margin-top:4px;opacity:0;text-shadow:0 2px 8px rgba(31,26,92,.7)}
+
+/* ---------- RIBBON ---------- */
+.ribbon-wrap{position:absolute;left:0;right:0;bottom:11vh;height:64px;z-index:8;visibility:hidden}
+.ribbon{position:absolute;inset:0;cursor:pointer}
+.rib{position:absolute;top:10px;height:44px;width:50%;background:linear-gradient(180deg,#ff7fae 0%,#E8337A 45%,#b81c5b 100%);
+  box-shadow:0 6px 14px rgba(0,0,0,.35),inset 0 2px 0 rgba(255,255,255,.55)}
+.rib.l{left:0;transform-origin:0 0}.rib.r{right:0;transform-origin:100% 0}
+.rib::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.14) 0 14px,transparent 14px 40px)}
+.bow{position:absolute;left:50%;top:50%;width:92px;height:76px;margin:-38px 0 0 -46px;z-index:2}
+.hint{position:absolute;left:0;right:0;top:72px;text-align:center;font-weight:700;color:#fff;font-size:clamp(13px,3.4vw,16px);text-shadow:0 2px 8px rgba(0,0,0,.6);animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.scissors{position:absolute;left:50%;margin-left:-6px;top:50%;width:112px;height:112px;margin-top:-56px;z-index:4;pointer-events:none;filter:drop-shadow(0 4px 6px rgba(0,0,0,.4))}
+
+/* ---------- UI ---------- */
+.ui{position:absolute;top:12px;right:12px;z-index:10;display:flex;gap:8px}
+.ui button{border:0;border-radius:999px;padding:9px 16px;font:600 13px 'Lato',sans-serif;background:rgba(255,255,255,.88);color:var(--navy);cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+#flash{position:absolute;inset:0;background:var(--cream);opacity:0;z-index:20;pointer-events:none}
+@media (prefers-reduced-motion:reduce){*{animation:none !important}}
+</style>
+  <meta name="description" content="Shine &amp; Happy — handmade herbal skin and hair care." />
+  <meta name="robots" content="noindex, follow" data-sh-seo />
+  <meta name="theme-color" content="#174432" />
+  <script src="js/seo-head.js?v=seo1" defer></script>
+  <link rel="stylesheet" href="css/brand-font.css?v=1" />
+</head>
+<body>
+<div id="stage">
+  <div class="sky night"></div>
+  <div class="sky day"></div>
+  <div id="stars"></div>
+
+  <!-- THE SUN -->
+  <div id="sunpos">
+    <div id="sunbox">
+      <div class="glowwrap"><div class="conic"></div><div class="halo"></div></div>
+      <div id="sway">
+        <svg class="rays r1" id="r1" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+        <svg class="rays r2" id="r2" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+        <div class="disc" id="sun" role="img" aria-label="Smiling sun">
+          <svg class="tex" viewBox="0 0 200 200" aria-hidden="true">
+            <filter id="gran" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".03 .045" numOctaves="3" seed="7"/>
+              <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 .5  0 0 0 0 .05  0 0 0 1.6 -.6"/></filter>
+            <rect width="200" height="200" filter="url(#gran)"/>
+          </svg>
+          <div class="face">
+            <svg viewBox="0 0 100 100" aria-hidden="true">
+              <defs><radialGradient id="ch"><stop offset="0" stop-color="#ff4d2a" stop-opacity=".8"/><stop offset="1" stop-color="#ff4d2a" stop-opacity="0"/></radialGradient></defs>
+              <circle cx="23" cy="58" r="9.5" fill="url(#ch)"/><circle cx="77" cy="58" r="9.5" fill="url(#ch)"/>
+              <g class="eyes">
+                <path d="M27 30 Q36 24 44 29" stroke="#8a3a10" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+                <path d="M56 29 Q64 24 73 30" stroke="#8a3a10" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+                <g class="eye l"><ellipse cx="36" cy="42" rx="5.2" ry="7.2" fill="#3b1a0c"/><circle cx="37.8" cy="39" r="2" fill="#fff"/><circle cx="34.5" cy="45" r="1" fill="#fff" opacity=".8"/></g>
+                <g class="eye r"><ellipse cx="64" cy="42" rx="5.2" ry="7.2" fill="#3b1a0c"/><circle cx="65.8" cy="39" r="2" fill="#fff"/><circle cx="62.5" cy="45" r="1" fill="#fff" opacity=".8"/></g>
+              </g>
+              <g class="mouth">
+                <path d="M30 55 Q50 63 70 55 Q68 82 50 82 Q32 82 30 55Z" fill="#7a1d10" stroke="#5a1209" stroke-width="1.6" stroke-linejoin="round"/>
+                <path d="M33 56.5 Q50 64 67 56.5 Q66 62 50 65 Q34 62 33 56.5Z" fill="#fff"/>
+                <path d="M40 76 Q50 66 60 76 Q50 84 40 76Z" fill="#ff7b7b"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div id="sparks"></div>
+    </div>
+  </div>
+
+  <canvas id="fw"></canvas>
+
+  <svg class="hills" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 120 C220 40 420 150 700 90 C960 36 1180 140 1440 70 L1440 260 L0 260Z" fill="#3a1f6e"/>
+    <path d="M0 170 C260 110 480 210 760 150 C1020 100 1220 200 1440 140 L1440 260 L0 260Z" fill="#1F1A5C"/>
+    <path d="M0 215 C300 185 560 245 860 205 C1100 175 1300 235 1440 205 L1440 260 L0 260Z" fill="#120e3d"/>
+  </svg>
+
+  <div class="text">
+    <div class="pill">🎉 GRAND LAUNCH 🎉</div>
+    <h1 class="big" id="title" aria-label="Shine and Happy"></h1>
+    <div class="tam"><b>உங்கள் அழகின்</b> அடையாளம்</div>
+    <div class="launch">Happy to be Launching Today! 🎊</div>
+    <div class="launch2">இன்று எங்கள் வெப்சைட் தொடக்க விழா!</div>
+  </div>
+
+  <div class="ribbon-wrap">
+    <div class="ribbon" id="ribbon" role="button" tabindex="0" aria-label="Cut the ribbon to enter the website">
+      <div class="rib l"></div><div class="rib r"></div>
+      <svg class="bow" viewBox="0 0 92 76" aria-hidden="true">
+        <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7fae"/><stop offset="1" stop-color="#b81c5b"/></linearGradient></defs>
+        <path d="M46 38 C30 4 2 6 4 30 C6 52 30 50 46 38Z" fill="url(#bg)"/>
+        <path d="M46 38 C62 4 90 6 88 30 C86 52 62 50 46 38Z" fill="url(#bg)"/>
+        <path d="M44 42 L26 74 L38 70 L46 52Z" fill="#c9225f"/><path d="M48 42 L66 74 L54 70 L46 52Z" fill="#c9225f"/>
+        <circle cx="46" cy="38" r="10" fill="#E8337A" stroke="#ff9cc2" stroke-width="2"/>
+      </svg>
+      <div class="hint">✂️ Tap the ribbon to cut &amp; enter ✨</div>
+    </div>
+    <svg class="scissors" viewBox="0 0 112 100" aria-hidden="true">
+      <g class="b1"><path d="M50 50 L4 36 L4 43 L50 54Z" fill="#dfe6ef" stroke="#8b97aa" stroke-width="1.5"/><path d="M50 50 L80 76" stroke="#1F1A5C" stroke-width="6" stroke-linecap="round"/><circle cx="90" cy="84" r="12" fill="none" stroke="#E8337A" stroke-width="6"/></g>
+      <g class="b2"><path d="M50 50 L4 64 L4 57 L50 46Z" fill="#dfe6ef" stroke="#8b97aa" stroke-width="1.5"/><path d="M50 50 L80 24" stroke="#1F1A5C" stroke-width="6" stroke-linecap="round"/><circle cx="90" cy="16" r="12" fill="none" stroke="#E8337A" stroke-width="6"/></g>
+      <circle cx="50" cy="50" r="5" fill="#FFC21A" stroke="#1F1A5C" stroke-width="2"/>
+    </svg>
+  </div>
+
+  <div class="ui"><button id="muteBtn" aria-label="Toggle sound">🔊</button><button id="skipBtn">Skip ▶</button></div>
+  <div id="flash"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script>
+/* =====================================================
+   CONFIG  ← EDIT HERE
+   ===================================================== */
+const CONFIG = {
+  nextPage: "index.html",     // page that opens after the ribbon is cut
+  autoCutSeconds: 9           // ribbon cuts itself after this many seconds
+};
+
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const rnd=(a,b)=>a+Math.random()*(b-a);
+const goNext=()=>{ 
+  try {
+    sessionStorage.setItem('sh_launch_passed', '1');
+  } catch(e){} 
+  location.replace(CONFIG.nextPage); 
+};
+
+/* No GSAP or reduced motion -> go straight to the site */
+if(!window.gsap || matchMedia('(prefers-reduced-motion:reduce)').matches){ goNext(); throw new Error('skip'); }
+
+/* ---------------- Stars ---------------- */
+for(let i=0;i<80;i++){
+  const s=document.createElement('div'); s.className='star'; const z=rnd(1.5,3.2);
+  s.style.cssText=`left:${rnd(0,100)}%;top:${rnd(0,70)}%;width:${z}px;height:${z}px;animation-delay:${rnd(0,2.5)}s`;
+  $('#stars').appendChild(s);
+}
+
+/* ---------------- Flame rays around the sun (viewBox centred on 0,0; disc radius = 50) ---------------- */
+function rays(id,n,len,w,offset){
+  let s=`<defs><linearGradient id="g${id}" gradientUnits="userSpaceOnUse" x1="0" y1="-46" x2="0" y2="-${len}">
+    <stop offset="0" stop-color="#FFE45C" stop-opacity=".95"/><stop offset=".5" stop-color="#FF9A1A" stop-opacity=".6"/><stop offset="1" stop-color="#FF5A1A" stop-opacity="0"/></linearGradient></defs>`;
+  for(let i=0;i<n;i++){
+    const l=len*(i%2?.78:1), mid=-(46+(l-46)*.55), k=(i%2?1:-1)*w*1.1;
+    s+=`<path d="M${-w} -46 Q${k} ${mid} 0 ${-l} Q${k*.2} ${mid} ${w} -46Z" fill="url(#g${id})" transform="rotate(${(i*360/n+offset).toFixed(2)})"/>`;
+  }
+  return s;
+}
+$('#r1').innerHTML=rays('1',14,98,7,0);
+$('#r2').innerHTML=rays('2',10,88,9,13);
+
+/* sparkles around the sun (percent of disc size, centred) */
+for(let i=0;i<10;i++){
+  const s=document.createElement('span'); s.className='sp'; s.textContent=i%2?'✦':'✧';
+  const a=i/10*Math.PI*2+.3, r=rnd(64,98);
+  s.style.left=(50+Math.cos(a)*r)+'%'; s.style.top=(50+Math.sin(a)*r)+'%'; s.style.opacity=0;
+  $('#sparks').appendChild(s);
+}
+
+/* title letters */
+(function(){
+  const words=[{t:'Shine'},{t:'and',c:'sm'},{t:'Happy',c:'hp'}];
+  $('#title').innerHTML=words.map(w=>`<span class="w ${w.c||''}">${[...w.t].map(ch=>`<span class="ltr">${ch}</span>`).join('')}</span>`).join(' ');
+})();
+
+/* ---------------- Face helpers ---------------- */
+function blink(){
+  gsap.to('.eye.l',{scaleY:.08,svgOrigin:'36 42',duration:.08,yoyo:true,repeat:1});
+  gsap.to('.eye.r',{scaleY:.08,svgOrigin:'64 42',duration:.08,yoyo:true,repeat:1});
+}
+function giggle(){ gsap.to('.mouth',{scaleY:1.16,scaleX:1.06,svgOrigin:'50 60',duration:.13,yoyo:true,repeat:5}); }
+
+/* eyes follow the cursor */
+addEventListener('pointermove',e=>{
+  const s=$('#sun'), eyes=$('.eyes',s);
+  if(!s || !eyes) return;
+  const r=s.getBoundingClientRect();
+  const dx=e.clientX-(r.left+r.width/2), dy=e.clientY-(r.top+r.height/2), d=Math.hypot(dx,dy)||1, m=Math.min(3.5,d/60);
+  eyes.style.transform=`translate(${dx/d*m}px,${dy/d*m}px)`;
+},{passive:true});
+
+/* =====================================================
+   SOUND (WebAudio, no files)
+   ===================================================== */
+let muted=false, actx=null, lastBoom=0;
+$('#muteBtn').onclick=()=>{muted=!muted;$('#muteBtn').textContent=muted?'🔇':'🔊'};
+addEventListener('pointerdown',()=>{try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();actx.resume()}catch(e){}});
+function boom(){
+  if(muted||!actx||actx.state!=='running') return;
+  const now=performance.now(); if(now-lastBoom<90) return; lastBoom=now;
+  const len=actx.sampleRate*.5, buf=actx.createBuffer(1,len,actx.sampleRate), d=buf.getChannelData(0);
+  for(let i=0;i<len;i++) d[i]=(Math.random()*2-1)*Math.pow(1-i/len,2.5);
+  const src=actx.createBufferSource(), f=actx.createBiquadFilter(), g=actx.createGain();
+  src.buffer=buf; f.type='lowpass'; f.frequency.value=rnd(300,900); g.gain.value=.22;
+  src.connect(f).connect(g).connect(actx.destination); src.start();
+}
+function snipSound(){
+  if(muted||!actx||actx.state!=='running') return;
+  for(let i=0;i<3;i++){
+    const o=actx.createOscillator(),g=actx.createGain(),t=actx.currentTime+i*.16;
+    o.type='square';o.frequency.setValueAtTime(1800,t);o.frequency.exponentialRampToValueAtTime(500,t+.07);
+    g.gain.setValueAtTime(.06,t);g.gain.exponentialRampToValueAtTime(.001,t+.09);
+    o.connect(g).connect(actx.destination);o.start(t);o.stop(t+.1);
+  }
+}
+
+/* =====================================================
+   FIREWORKS ENGINE (canvas)
+   ===================================================== */
+const cv=$('#fw'), ctx=cv.getContext('2d'); let W,H,DPR=1;
+function resize(){DPR=Math.min(devicePixelRatio||1,2);W=cv.width=Math.floor(innerWidth*DPR);H=cv.height=Math.floor(innerHeight*DPR)}
+resize(); addEventListener('resize',resize);
+const PAL=['#FFC21A','#FF7A1A','#E8337A','#ff8fb8','#ffffff','#7be0ff','#a6ff6b','#c28bff','#ffd27a'];
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const rockets=[], parts=[];
+
+function launch(tx,ty,type,color){
+  const x=tx+rnd(-90,90), f=rnd(42,62);
+  rockets.push({x:x*DPR,y:H,vx:(tx-x)*DPR/f,vy:(ty*DPR-H)/f,f,c:color||pick(PAL),type:type||pick(['sphere','sphere','sphere','ring','heart'])});
+}
+function explode(x,y,c,type){
+  const n=type==='heart'?72:96;
+  for(let i=0;i<n;i++){
+    let vx,vy;
+    if(type==='heart'){const t=i/n*Math.PI*2; vx=16*Math.pow(Math.sin(t),3)*.28; vy=-(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t))*.28;}
+    else if(type==='ring'){const a=i/n*Math.PI*2; vx=Math.cos(a)*5.2; vy=Math.sin(a)*5.2;}
+    else{const a=rnd(0,6.283),s=rnd(1,6.8); vx=Math.cos(a)*s; vy=Math.sin(a)*s;}
+    parts.push({x,y,vx:vx*DPR,vy:vy*DPR,life:1,decay:rnd(.009,.018),
+      c:(type==='sphere'&&Math.random()<.3)?pick(PAL):c,s:rnd(1.4,2.8)*DPR,g:.045*DPR});
+  }
+  boom();
+}
+function frame(){
+  ctx.globalCompositeOperation='destination-out'; ctx.fillStyle='rgba(0,0,0,.2)'; ctx.fillRect(0,0,W,H);
+  ctx.globalCompositeOperation='lighter';
+  for(let i=rockets.length-1;i>=0;i--){
+    const r=rockets[i]; r.x+=r.vx; r.y+=r.vy; r.f--;
+    parts.push({x:r.x,y:r.y,vx:rnd(-.3,.3)*DPR,vy:rnd(.2,.8)*DPR,life:1,decay:.07,c:'#ffe29a',s:1.8*DPR,g:0});
+    if(r.f<=0){explode(r.x,r.y,r.c,r.type);rockets.splice(i,1)}
+  }
+  for(let i=parts.length-1;i>=0;i--){
+    const p=parts[i]; p.vx*=.985; p.vy=p.vy*.985+p.g; p.x+=p.vx; p.y+=p.vy; p.life-=p.decay;
+    if(p.life<=0){parts.splice(i,1);continue}
+    ctx.globalAlpha=Math.max(p.life,0); ctx.fillStyle=p.c; ctx.beginPath(); ctx.arc(p.x,p.y,p.s*(.5+p.life*.5),0,6.283); ctx.fill();
+  }
+  ctx.globalAlpha=1; requestAnimationFrame(frame);
+}
+frame();
+
+let autoFW=null;
+function startAuto(){
+  if(autoFW) return;
+  launch(innerWidth*.5,innerHeight*.14,'heart','#ff4f93');
+  autoFW=setInterval(()=>launch(rnd(.08,.92)*innerWidth,rnd(.07,.4)*innerHeight),750);
+}
+function finale(){
+  for(let i=0;i<18;i++) setTimeout(()=>launch(rnd(.05,.95)*innerWidth,rnd(.06,.42)*innerHeight),i*130);
+  setTimeout(()=>launch(innerWidth*.5,innerHeight*.16,'heart','#ff4f93'),400);
+  setTimeout(()=>launch(innerWidth*.5,innerHeight*.2,'ring','#FFC21A'),900);
+}
+
+/* click the sun = wink + giggle + mini firework */
+$('#sun').addEventListener('click',e=>{
+  gsap.timeline().to('.eye.r',{scaleY:.08,svgOrigin:'64 42',duration:.1}).to('.eye.r',{scaleY:1,svgOrigin:'64 42',duration:.15,delay:.45});
+  giggle();
+  explode(e.clientX*DPR,e.clientY*DPR,pick(PAL),pick(['sphere','ring','heart']));
+});
+
+/* =====================================================
+   MAIN TIMELINE
+   ===================================================== */
+const full=innerHeight;
+gsap.set('#sunbox',{y:full*.78});                 /* starts hidden behind the hills */
+gsap.set('.glowwrap',{opacity:0,scale:.3});
+gsap.set('.scissors',{x:innerWidth*.6,opacity:0});
+gsap.set('.b1',{rotation:14,svgOrigin:'50 50'}); gsap.set('.b2',{rotation:-14,svgOrigin:'50 50'});
+
+let cutting=false, autoCall;
+const tl=gsap.timeline();
+tl /* 0 – 3s : SUNRISE */
+  .to('.sky.day',{opacity:1,duration:3.2,ease:'power1.inOut'},.4)
+  .to('#stars',{opacity:.3,duration:3},1)
+  .to('#sunbox',{y:0,duration:2.8,ease:'power2.out'},.6)
+  .to('.glowwrap',{opacity:1,scale:1,duration:2.8,ease:'power2.out'},.8)
+  /* 3s : happy, head-swaying, giggling, blinking sun */
+  .add(()=>{
+    gsap.fromTo('#sway',{rotation:-9},{rotation:9,duration:1.15,yoyo:true,repeat:-1,ease:'sine.inOut',transformOrigin:'50% 50%'});
+    gsap.fromTo('.face',{xPercent:5},{xPercent:-5,duration:1.15,yoyo:true,repeat:-1,ease:'sine.inOut'});
+    blink(); setTimeout(blink,350); giggle();
+    setInterval(()=>{blink(); if(Math.random()<.5) giggle();},3200);
+  },3.2)
+  .to('.sp',{opacity:1,scale:1.3,duration:.6,yoyo:true,repeat:-1,stagger:.18,ease:'sine.inOut'},3.2)
+  .add(startAuto,3)                                   /* fireworks start */
+  /* 3.5 – 6s : text */
+  .to('.pill',{opacity:1,y:0,duration:.5,startAt:{y:-20}},3.5)
+  .to('.ltr',{opacity:1,y:0,rotation:0,stagger:.07,duration:.6,ease:'back.out(2.6)',startAt:{y:70,rotation:()=>gsap.utils.random(-30,30)}},3.7)
+  .to('.tam',{opacity:1,duration:.7},4.7)
+  .to('.launch',{opacity:1,scale:1,duration:.7,ease:'back.out(2.5)',startAt:{scale:.4}},5.3)
+  .to('.launch2',{opacity:1,duration:.7},5.9)
+  /* 6 – 7.6s : ribbon + scissors */
+  .set('.ribbon-wrap',{visibility:'visible'},6.2)
+  .from('.ribbon',{scaleX:0,duration:.7,ease:'power3.out',transformOrigin:'50% 50%'},6.2)
+  .from('.bow',{scale:0,rotation:-120,duration:.6,ease:'back.out(3)'},6.7)
+  .from('.hint',{opacity:0,duration:.4},7)
+  .to('.scissors',{x:0,opacity:1,duration:1.1,ease:'power2.out'},6.7);
+
+autoCall=gsap.delayedCall(CONFIG.autoCutSeconds,()=>cut());
+
+/* ---------------- EXIT: sun zooms to camera -> index page ---------------- */
+function exitToSite(){
+  gsap.timeline({onComplete:goNext})
+    .to(['.text','.ribbon-wrap','.hills','.ui'],{opacity:0,duration:.5},0)
+    .to('#sunbox',{scale:12,duration:1.3,ease:'power2.in',transformOrigin:'50% 50%'},0)
+    .to('#flash',{opacity:1,duration:.7,ease:'power1.in'},.7);
+}
+
+/* ---------------- THE CUT ---------------- */
+function cut(){
+  if(cutting) return; cutting=true; autoCall.kill();
+  tl.progress(1,false); startAuto();
+  const c=gsap.timeline();
+  c.to('.hint',{opacity:0,duration:.2},0)
+   .to('.b1',{rotation:-4,svgOrigin:'50 50',duration:.14,yoyo:true,repeat:5,ease:'none'},0)
+   .to('.b2',{rotation:4, svgOrigin:'50 50',duration:.14,yoyo:true,repeat:5,ease:'none'},0)
+   .add(snipSound,0)
+   .to('.ribbon',{x:()=>gsap.utils.random(-3,3),duration:.05,repeat:8,yoyo:true},.1)
+   .to('.rib.l',{rotation:-32,x:-60,y:full*1.1,duration:1.3,ease:'power2.in'},.95)
+   .to('.rib.r',{rotation:32, x:60, y:full*1.1,duration:1.3,ease:'power2.in'},.95)
+   .to('.bow',{rotation:220,y:full*1.1,x:30,duration:1.2,ease:'power2.in'},.95)
+   .to('.scissors',{y:-60,rotation:-25,opacity:0,duration:.6},.95)
+   .add(()=>{giggle();blink()},.95)
+   .add(finale,.95)                                     /* big fireworks finale */
+   .add(exitToSite,2.9);
+}
+$('#ribbon').addEventListener('click',cut);
+$('#ribbon').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();cut()}});
+$('#skipBtn').addEventListener('click',()=>{ if(cutting) return; cutting=true; autoCall.kill(); tl.kill(); startAuto(); exitToSite(); });
+</script>
+</body>
+</html>

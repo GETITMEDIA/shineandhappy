@@ -1,0 +1,249 @@
+/* ============================================================================
+   SHINE & HAPPY — ADMIN THEME (Main Admin + Courier Panel)
+   Look only: colours, spacing, shapes. No page logic depends on this file.
+   Brand: Emerald #103D30 · Ivory #FAF7EF · Gold #C5A059
+   ============================================================================ */
+:root {
+  --adm-brand: #103D30;
+  --adm-brand-hover: #0b2c23;
+  --adm-brand-light: #edf4f0;
+  --adm-brand-ring: rgba(16, 61, 48, 0.16);
+  --adm-gold: #C5A059;
+  --adm-gold-soft: #f6efdf;
+
+  --adm-bg: #f3f5f2;
+  --adm-surface: #ffffff;
+  --adm-surface-subtle: #f8faf8;
+  --adm-border: #e3e8e4;
+  --adm-border-subtle: #edf1ee;
+
+  --adm-ink-primary: #13241d;
+  --adm-ink-secondary: #4a5a52;
+  --adm-ink-muted: #6b7a73;
+  --adm-ink-light: #9aa7a0;
+
+  --adm-sb-bg-start: #0f3a2e;
+  --adm-sb-bg-end: #0a281f;
+  --adm-sb-border: rgba(255, 255, 255, 0.08);
+  --adm-sb-text: rgba(255, 255, 255, 0.72);
+  --adm-sb-text-hover: #ffffff;
+  --adm-sb-item-hover: rgba(255, 255, 255, 0.07);
+  --adm-sb-active-bg: #FAF7EF;
+  --adm-sb-active-text: #103D30;
+  --adm-sb-active-border: #C5A059;
+
+  --adm-shadow-sm: 0 1px 2px rgba(16, 36, 29, 0.05);
+  --adm-shadow-card: 0 1px 2px rgba(16, 36, 29, 0.04), 0 6px 20px -8px rgba(16, 36, 29, 0.10);
+  --adm-shadow-hover: 0 12px 28px -10px rgba(16, 36, 29, 0.18);
+  --adm-shadow-pop: 0 24px 48px -12px rgba(16, 36, 29, 0.22);
+
+  --adm-radius-sm: 10px;
+  --adm-radius-md: 14px;
+  --adm-radius-lg: 18px;
+  --adm-radius-xl: 22px;
+}
+
+body.adm-body { background: var(--adm-bg); color: var(--adm-ink-primary); }
+::selection { background: rgba(197, 160, 89, 0.3); }
+
+/* ---------- Shell: floating sidebar ---------- */
+.adm-shell { grid-template-columns: 284px minmax(0, 1fr); background: var(--adm-bg); }
+.adm-main { background: transparent; }
+
+.adm-sidebar {
+  margin: 12px 0 12px 12px;
+  top: 12px;
+  height: calc(100vh - 24px);
+  border-radius: 24px;
+  border: 0;
+  background:
+    radial-gradient(120% 60% at 50% 0%, rgba(197, 160, 89, 0.16) 0%, transparent 60%),
+    linear-gradient(180deg, var(--adm-sb-bg-start) 0%, var(--adm-sb-bg-end) 100%);
+  box-shadow: 0 18px 40px -18px rgba(10, 40, 31, 0.55);
+}
+
+/* Brand: big logo, "Shine & Happy" under it */
+.adm-sidebar .adm-brand {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  padding: 22px 16px 18px;
+  border-bottom: 1px solid var(--adm-sb-border);
+}
+.adm-sidebar .adm-brand__logo-wrap {
+  width: 96px;
+  height: 96px;
+  border-radius: 26px;
+  background: #ffffff;
+  padding: 8px;
+  box-sizing: border-box;
+  border: 0;
+  box-shadow: 0 0 0 4px rgba(197, 160, 89, 0.35), 0 12px 26px rgba(0, 0, 0, 0.35);
+  transition: transform 0.25s ease;
+}
+.adm-sidebar .adm-brand:hover .adm-brand__logo-wrap { transform: translateY(-2px) scale(1.02); }
+.adm-sidebar .adm-brand__logo-wrap { padding: 0; overflow: hidden; }
+.adm-sidebar .adm-brand img.adm-brand__logo {
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  object-fit: cover;
+  transform: scale(1.14); /* the logo file has a white border; fill the tile */
+}
+.adm-sidebar .adm-brand__info { align-items: center; }
+.adm-sidebar .adm-brand__title {
+  justify-content: center;
+  font-size: 1.22rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+}
+.adm-sidebar .adm-brand__badge { display: none; }
+.adm-sidebar .adm-brand__sub {
+  margin-top: 2px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--adm-gold);
+}
+
+/* Navigation */
+.adm-sidebar .adm-nav { padding: 12px 12px; gap: 2px; }
+.adm-sidebar .adm-nav-section-title {
+  color: rgba(255, 255, 255, 0.42);
+  font-size: 0.64rem;
+  letter-spacing: 0.14em;
+  padding: 14px 12px 6px;
+}
+.adm-sidebar .adm-nav-item {
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-weight: 600;
+  color: var(--adm-sb-text);
+}
+.adm-sidebar .adm-nav-item:hover { background: var(--adm-sb-item-hover); color: #fff; transform: none; }
+.adm-sidebar .adm-nav-item:hover .adm-nav-icon { color: var(--adm-gold); }
+.adm-sidebar .adm-nav-item.is-active {
+  background: var(--adm-sb-active-bg);
+  color: var(--adm-sb-active-text);
+  font-weight: 800;
+  box-shadow: 0 6px 16px -6px rgba(0, 0, 0, 0.35);
+}
+.adm-sidebar .adm-nav-item.is-active::before { display: none; }
+.adm-sidebar .adm-nav-item.is-active .adm-nav-icon { color: var(--adm-brand); }
+.adm-sidebar .adm-nav-badge { background: rgba(255, 255, 255, 0.12); color: #fff; }
+.adm-sidebar .adm-nav-item.is-active .adm-nav-badge { background: var(--adm-gold); color: #fff; }
+
+/* Profile at the bottom */
+.adm-sidebar .adm-sidebar-footer { background: transparent; border-top: 1px solid var(--adm-sb-border); padding: 12px; }
+.adm-sidebar .adm-user-card { background: rgba(255, 255, 255, 0.06); border-radius: 14px; padding: 10px; }
+.adm-sidebar .adm-user-avatar { background: linear-gradient(135deg, #d8b46a 0%, #b08a42 100%); box-shadow: none; color: #103D30; font-weight: 800; }
+.adm-sidebar .adm-user-role { color: rgba(255, 255, 255, 0.6); }
+.adm-sidebar .adm-user-logout-btn { color: rgba(255, 255, 255, 0.65); }
+.adm-sidebar::-webkit-scrollbar-thumb, .adm-sidebar .adm-nav::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.18); }
+
+/* ---------- Top bar: light glass, not a box ---------- */
+.adm-topbar {
+  margin: 12px 24px 0;
+  padding: 14px 20px;
+  border: 1px solid rgba(227, 232, 228, 0.9);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: saturate(160%) blur(14px);
+  -webkit-backdrop-filter: saturate(160%) blur(14px);
+  box-shadow: var(--adm-shadow-sm);
+  top: 12px;
+}
+.adm-topbar h1 { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.02em; color: var(--adm-ink-primary); }
+.adm-breadcrumbs { font-size: 0.76rem; }
+.adm-breadcrumbs a { color: var(--adm-ink-muted); }
+.adm-breadcrumbs-current { color: var(--adm-brand); font-weight: 700; }
+.adm-live-badge { background: var(--adm-brand-light); color: var(--adm-brand); border-color: #cfe1d7; }
+.adm-mobile-toggle { border-radius: 12px; }
+
+.adm-content-container { padding: 22px 24px 48px; }
+.ofl-mainbtns { padding: 0 24px; margin-top: 18px; }
+
+/* ---------- Cards ---------- */
+.adm-card, .adm-stat, .adm-order-summary-card, .adm-wa-card, .adm-table-wrap {
+  border-color: var(--adm-border);
+  border-radius: var(--adm-radius-lg);
+  box-shadow: var(--adm-shadow-card);
+}
+.adm-card { padding: 1.4rem 1.5rem; }
+.adm-card-header { border-bottom-color: var(--adm-border-subtle); }
+.adm-card-header h2 { letter-spacing: -0.015em; }
+.adm-stat:hover { transform: translateY(-2px); box-shadow: var(--adm-shadow-hover); }
+.adm-stat__icon { background: var(--adm-gold-soft); color: #8a6a2a; border-radius: 12px; }
+.adm-stat__value { letter-spacing: -0.03em; color: var(--adm-ink-primary); }
+
+.adm-order-summary-card { background: #ffffff; border: 1px solid var(--adm-border); border-left: 5px solid var(--adm-gold); }
+.adm-wa-header-banner {
+  background: radial-gradient(90% 140% at 100% 0%, rgba(197, 160, 89, 0.22) 0%, transparent 55%), linear-gradient(135deg, #103D30 0%, #0a281f 100%);
+  border: 0;
+  border-radius: var(--adm-radius-lg);
+}
+
+/* ---------- Buttons ---------- */
+.adm-btn { border-radius: 12px; font-weight: 700; transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease; }
+.adm-btn:active { transform: translateY(1px); }
+.adm-btn--primary { background: var(--adm-brand); border-color: var(--adm-brand); box-shadow: 0 6px 14px -6px rgba(16, 61, 48, 0.55); }
+.adm-btn--primary:hover { background: var(--adm-brand-hover); box-shadow: 0 10px 20px -8px rgba(16, 61, 48, 0.6); }
+.adm-btn--ghost { background: #ffffff; border-color: var(--adm-border); color: var(--adm-ink-primary); }
+.adm-btn--ghost:hover { border-color: var(--adm-gold); background: #fffdf8; }
+.adm-btn--sm { border-radius: 10px; }
+
+/* ---------- Forms ---------- */
+.adm-input, .adm-select, .adm-textarea, .adm-search-input { border-color: var(--adm-border); border-radius: 12px; background: #ffffff; }
+.adm-input:focus, .adm-select:focus, .adm-textarea:focus, .adm-search-input:focus {
+  border-color: var(--adm-brand);
+  box-shadow: 0 0 0 4px var(--adm-brand-ring);
+  outline: none;
+}
+.adm-field label { color: var(--adm-ink-secondary); font-weight: 700; }
+
+/* ---------- Tables, pills, tabs ---------- */
+.adm-table th { background: var(--adm-surface-subtle); color: var(--adm-ink-muted); }
+.adm-table tbody tr:hover td { background: #fafcfa; }
+.adm-filter-btn.is-active { background: var(--adm-brand); color: #fff; border-color: var(--adm-brand); }
+.adm-pill { border-radius: 999px; font-weight: 700; }
+.adm-oid-badge { border-radius: 8px; }
+.adm-alert { border-radius: 14px; }
+.ax-starter:hover { box-shadow: 0 6px 18px rgba(16, 61, 48, 0.12); }
+
+/* ---------- Order cards / flow pages pick up the same look ---------- */
+.ord-list { background: transparent; padding: 16px; }
+.ord-card, .ofl-card { border-radius: 18px; box-shadow: var(--adm-shadow-card); transition: box-shadow 0.2s ease, transform 0.2s ease; }
+.ord-card:hover, .ofl-card:hover { box-shadow: var(--adm-shadow-hover); }
+.ofl-mainbtn { border-radius: 18px; }
+
+/* ---------- Courier panel bits ---------- */
+.ca-side-counts a { border-radius: 10px; color: var(--adm-sb-text); }
+.ca-side-counts a:hover { background: var(--adm-sb-item-hover); color: #fff; }
+.ca-side-counts b { color: var(--adm-gold); }
+.ca-flow a { border-radius: 16px; box-shadow: var(--adm-shadow-sm); }
+.ca-flow a.is-active { border-color: var(--adm-brand); background: var(--adm-brand-light); box-shadow: 0 0 0 3px var(--adm-brand-ring); }
+.ca-flow__step { color: #8a6a2a; }
+.ca-order { border-radius: 18px; box-shadow: var(--adm-shadow-card); }
+.ca-order.is-new { border-color: var(--adm-gold); box-shadow: 0 0 0 3px rgba(197, 160, 89, 0.18), var(--adm-shadow-card); }
+.ca-toast { background: #103D30; border-color: var(--adm-gold); border-radius: 16px; }
+.ca-toast strong { color: #e8cf96; }
+
+/* ---------- Mobile: sidebar back to a normal drawer ---------- */
+@media (max-width: 1024px) {
+  .adm-shell { grid-template-columns: 1fr; }
+  .adm-sidebar { margin: 0; top: 0; height: 100vh; border-radius: 0 24px 24px 0; }
+  .adm-topbar { margin: 10px 12px 0; top: 10px; }
+  .adm-content-container { padding: 16px 12px 40px; }
+  .ofl-mainbtns { padding: 0 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .adm-btn, .adm-stat, .ord-card, .ofl-card, .adm-sidebar .adm-brand__logo-wrap { transition: none; }
+}
+
+/* WhatsApp option cards: brand colours on the top stripe */
+.adm-wa-card--customer::before { background: linear-gradient(90deg, #1f8a5f 0%, #103D30 100%); }
+.adm-wa-card--owner::before { background: linear-gradient(90deg, #3d6b8f 0%, #24475f 100%); }
+.adm-wa-card--shipping::before { background: linear-gradient(90deg, #d8b46a 0%, #b08a42 100%); }

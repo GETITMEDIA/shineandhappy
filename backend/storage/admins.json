@@ -1,0 +1,12 @@
+[
+    {
+        "id": "ADM-001",
+        "name": "Main Website Administrator",
+        "email": "admin@shineandhappy.com",
+        "username": "admin",
+        "passwordHash": "$2y$10$ZmoUGwqFaJBTrxEDRTc5C.TD7H89QzBQSWhmyigdCuvthbWjAhbje",
+        "role": "admin_main",
+        "createdAt": "2026-11-19T08:33:27+01:00",
+        "updatedAt": "2026-11-21T11:58:00+01:00"
+    }
+]

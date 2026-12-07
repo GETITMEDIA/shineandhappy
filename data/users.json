@@ -1,0 +1,64 @@
+[
+    {
+        "id": "USR-42FC3EC5",
+        "name": "Mugundhan k",
+        "email": "mugundhanbusiness208@gmail.com",
+        "mobile": "9043370533",
+        "passwordHash": "$2y$10$dNkZXJKtD5JtHWrw5P0X7OiBm1He2sI/z2QMPhD8JP5zhD9gbLq.2",
+        "createdAt": "2026-11-19T10:52:43+01:00",
+        "lastLoginAt": "2026-12-04T16:04:13+05:30",
+        "googleSub": "google-sub-1b881a2f5aacd0c2",
+        "googleEmail": "mugundhanbusiness208@gmail.com",
+        "wishlist": []
+    },
+    {
+        "id": "USR-6EC45EA4",
+        "name": "Almustaqgetitmedia",
+        "email": "almustaqgetitmedia@gmail.com",
+        "mobile": "",
+        "countryCode": "+91",
+        "authProvider": "email_otp",
+        "createdAt": "2026-11-20T16:11:32+01:00",
+        "lastLoginAt": "2026-11-20T16:50:36+01:00"
+    },
+    {
+        "id": "USR-A761C320",
+        "name": "Anthonijos",
+        "email": "anthonijos@gmail.com",
+        "mobile": "",
+        "countryCode": "+91",
+        "authProvider": "email_otp",
+        "createdAt": "2026-11-20T16:44:00+01:00",
+        "lastLoginAt": "2026-11-20T16:44:00+01:00"
+    },
+    {
+        "id": "USR-7DF93EA6",
+        "name": "Getitinfosyspondy",
+        "email": "getitinfosyspondy@gmail.com",
+        "mobile": "",
+        "countryCode": "+91",
+        "authProvider": "email_otp",
+        "createdAt": "2026-11-20T16:52:33+01:00",
+        "lastLoginAt": "2026-11-20T16:52:33+01:00"
+    },
+    {
+        "id": "USR-571C7D4E",
+        "name": "Shineandhappy05",
+        "email": "shineandhappy05@gmail.com",
+        "mobile": "",
+        "countryCode": "+91",
+        "authProvider": "email_otp",
+        "createdAt": "2026-11-20T17:26:29+01:00",
+        "lastLoginAt": "2026-11-20T17:26:29+01:00"
+    },
+    {
+        "id": "USR-4A7960E3",
+        "name": "Getitvideoeditors",
+        "email": "getitvideoeditors@gmail.com",
+        "mobile": "",
+        "countryCode": "+91",
+        "authProvider": "email_otp",
+        "createdAt": "2026-11-20T17:53:41+01:00",
+        "lastLoginAt": "2026-11-20T17:53:41+01:00"
+    }
+]

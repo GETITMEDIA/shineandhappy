@@ -1,0 +1,201 @@
+{
+    "versions": [
+        {
+            "version": 1,
+            "effectiveFrom": "2026-12-04T09:13:30+01:00",
+            "createdAt": "2026-12-04T09:13:30+01:00",
+            "createdBy": "System (program launch)",
+            "note": "Initial Shine Rewards settings from the approved recommendation.",
+            "settings": {
+                "programEnabled": true,
+                "earningEnabled": true,
+                "redemptionEnabled": true,
+                "welcomePoints": 50,
+                "welcomeExistingCustomers": true,
+                "pointValue": 0.1,
+                "earnPer100": 20,
+                "minOrder": 499,
+                "minRedeemPoints": 100,
+                "maxRedeemPercent": 10,
+                "validityDays": 365,
+                "returnWindowDays": 3,
+                "pendingPaymentReleaseMinutes": 45,
+                "tiersEnabled": false,
+                "silverThreshold": 7000,
+                "silverEarnPer100": 30,
+                "goldThreshold": 15000,
+                "goldEarnPer100": 40,
+                "membershipValidityDays": 365,
+                "memberBenefits": "Earn 20 points for every ₹100\nWelcome points on registration\nRedeem points on your next order",
+                "silverBenefits": "Earn 30 points for every ₹100\nEarly offer access\nSilver member badge\nSelected member offers",
+                "goldBenefits": "Earn 40 points for every ₹100\nAll Silver benefits\nNew product early access\nPriority support (Mon–Sat, 10 AM – 6 PM)",
+                "content": {
+                    "homepageVisible": true,
+                    "stripTitle": "Shine Rewards",
+                    "stripTagline": "Shop • Earn • Redeem • Repeat",
+                    "ctaText": "Join Shine Rewards",
+                    "ctaTextLoggedIn": "View My Rewards",
+                    "faq": [
+                        {
+                            "q": "How do I join Shine Rewards?",
+                            "a": "Create a free account with your mobile number. Your welcome points are added once your registration is verified."
+                        },
+                        {
+                            "q": "How many points do I earn?",
+                            "a": "Shine Members earn 20 points for every ₹100 of eligible product value (after any points used). Shipping charges do not earn points."
+                        },
+                        {
+                            "q": "When can I use the points I earn?",
+                            "a": "Points from an order stay Pending until the order is delivered and the return / claim period has closed. After that they become Available for your next order."
+                        },
+                        {
+                            "q": "How do I redeem?",
+                            "a": "At checkout, choose “Apply Shine Points”. Your product subtotal must be at least ₹499, you need at least 100 available points, and you can use up to 10% of the product subtotal."
+                        },
+                        {
+                            "q": "Do points expire?",
+                            "a": "Each credit is valid for 365 days from the date it is credited. Points that expire first are used first."
+                        },
+                        {
+                            "q": "What happens if I cancel or return an order?",
+                            "a": "Points are not given on cancelled, returned or refunded product value. Points you used on a cancelled or returned product are restored with their original expiry date."
+                        }
+                    ],
+                    "terms": "1. Shine Rewards is free to join for registered customers of Shine & Happy.\n2. 1 Shine Point = ₹0.10. Points have no cash value and cannot be transferred or exchanged for cash.\n3. Points are earned on the product amount paid after offers and points; shipping charges are excluded.\n4. Earned points are credited after delivery and after the return / claim period closes.\n5. Redemption needs a product subtotal of at least ₹499 and at least 100 available points; up to 10% of the product subtotal can be paid with points.\n6. Each credit is valid for 365 days. Expired points cannot be restored.\n7. Points are reversed for cancelled, returned or refunded products. If points were already used, a negative balance may be recorded and adjusted against future earnings.\n8. One welcome reward per verified customer. Duplicate or misused accounts may be excluded.\n9. Shine & Happy may update the program; changes apply from their effective date and do not silently change points already credited."
+                },
+                "notifications": {
+                    "credit": {
+                        "enabled": true,
+                        "text": "{points} Shine Points (worth {value}) are now available in your account. Valid till {date}."
+                    },
+                    "redemption": {
+                        "enabled": true,
+                        "text": "You used {points} Shine Points (worth {value}) on order {order}."
+                    },
+                    "expiry30": {
+                        "enabled": true,
+                        "text": "{points} Shine Points will expire on {date}. Use them on your next order."
+                    },
+                    "expiry7": {
+                        "enabled": true,
+                        "text": "Reminder: {points} Shine Points expire on {date}."
+                    },
+                    "tierUpgrade": {
+                        "enabled": true,
+                        "text": "Congratulations! You are now a {tier}. Your new earn rate applies from your next order."
+                    }
+                }
+            }
+        },
+        {
+            "version": 2,
+            "effectiveFrom": "2026-12-07T10:21:20+05:30",
+            "createdAt": "2026-12-07T10:21:20+05:30",
+            "createdBy": "Developer (final report §23)",
+            "note": "Approved rewards display: Shine / Silver Shine 5% off / Gold Shine 10% off, everyone earns 2%",
+            "settings": {
+                "programEnabled": true,
+                "earningEnabled": true,
+                "redemptionEnabled": true,
+                "welcomePoints": 50,
+                "welcomeExistingCustomers": true,
+                "pointValue": 0.1,
+                "earnPer100": 20,
+                "minOrder": 499,
+                "minRedeemPoints": 100,
+                "maxRedeemPercent": 10,
+                "validityDays": 365,
+                "returnWindowDays": 3,
+                "pendingPaymentReleaseMinutes": 45,
+                "tiersEnabled": true,
+                "silverThreshold": 7000,
+                "silverEarnPer100": 20,
+                "silverDiscountPercent": 5,
+                "goldThreshold": 15000,
+                "goldEarnPer100": 20,
+                "goldDiscountPercent": 10,
+                "memberDiscountStacking": false,
+                "profitGuardEnabled": true,
+                "paymentFeePercent": 2,
+                "minContributionPercent": 10,
+                "rewardsCycleAmount": 50000,
+                "membershipValidityDays": 365,
+                "memberBenefits": "Earn 2% in rewards (₹100 = 20 points = ₹2)\nWelcome points on registration\nRedeem points on your next order",
+                "silverBenefits": "5% off every eligible purchase\nEarn 2% in rewards\nAnnual eligible spending ₹7,000",
+                "goldBenefits": "10% off every eligible purchase\nEarn 2% in rewards\nAnnual eligible spending ₹15,000",
+                "content": {
+                    "homepageVisible": true,
+                    "stripTitle": "Shine Rewards",
+                    "stripTagline": "Shop • Earn • Redeem • Repeat",
+                    "ctaText": "Join Shine Rewards",
+                    "ctaTextLoggedIn": "View My Rewards",
+                    "faq": [
+                        {
+                            "q": "How do I join Shine Rewards?",
+                            "a": "Create a free account with your mobile number. Your welcome points are added once your registration is verified."
+                        },
+                        {
+                            "q": "How many points do I earn?",
+                            "a": "Everyone earns 2% in rewards: 20 points for every ₹100 of eligible product value you pay after discounts and points (10 points = ₹1). Shipping charges do not earn points."
+                        },
+                        {
+                            "q": "What are Silver Shine and Gold Shine?",
+                            "a": "Spend ₹7,000 on eligible purchases in your membership year to become Silver Shine (5% off every eligible purchase). Spend ₹15,000 to become Gold Shine (10% off). Your membership year starts on your registration date. The discount applies from your next eligible order while your membership is active."
+                        },
+                        {
+                            "q": "When can I use the points I earn?",
+                            "a": "Points from an order stay Pending until the order is delivered and the return / claim period has closed. After that they become Available for your next order."
+                        },
+                        {
+                            "q": "How do I redeem?",
+                            "a": "At checkout, choose “Apply Shine Points”. Your product subtotal must be at least ₹499, you need at least 100 available points, and you can use up to 10% of the product subtotal."
+                        },
+                        {
+                            "q": "Do points expire?",
+                            "a": "Each credit is valid for 365 days from the date it is credited. Points that expire first are used first."
+                        },
+                        {
+                            "q": "What happens if I cancel or return an order?",
+                            "a": "Points are not given on cancelled, returned or refunded product value. Points you used on a cancelled or returned product are restored with their original expiry date."
+                        }
+                    ],
+                    "terms": "1. Shine Rewards is free to join for registered customers of Shine & Happy.\n2. 1 Shine Point = ₹0.10. Points have no cash value and cannot be transferred or exchanged for cash.\n3. Points are earned on the product amount paid after offers and points; shipping charges are excluded.\n4. Earned points are credited after delivery and after the return / claim period closes.\n5. Redemption needs a product subtotal of at least ₹499 and at least 100 available points; up to 10% of the product subtotal can be paid with points.\n6. Each credit is valid for 365 days. Expired points cannot be restored.\n7. Points are reversed for cancelled, returned or refunded products. If points were already used, a negative balance may be recorded and adjusted against future earnings.\n8. One welcome reward per verified customer. Duplicate or misused accounts may be excluded.\n9. Shine & Happy may update the program; changes apply from their effective date and do not silently change points already credited.\r\n10. Silver Shine (₹7,000 annual eligible spending) gets 5% off and Gold Shine (₹15,000) gets 10% off the current selling price of every eligible purchase while the membership is active. The membership discount is not combined with coupon codes or the welcome offer; the better price is applied."
+                },
+                "notifications": {
+                    "credit": {
+                        "enabled": true,
+                        "text": "{points} Shine Points (worth {value}) are now available in your account. Valid till {date}."
+                    },
+                    "redemption": {
+                        "enabled": true,
+                        "text": "You used {points} Shine Points (worth {value}) on order {order}."
+                    },
+                    "expiry30": {
+                        "enabled": true,
+                        "text": "{points} Shine Points will expire on {date}. Use them on your next order."
+                    },
+                    "expiry7": {
+                        "enabled": true,
+                        "text": "Reminder: {points} Shine Points expire on {date}."
+                    },
+                    "tierUpgrade": {
+                        "enabled": true,
+                        "text": "Congratulations! You are now {tier}. Your member discount applies from your next eligible order."
+                    },
+                    "tierRenew30": {
+                        "enabled": true,
+                        "text": "Your {tier} membership renews on {date}. Spend {value} more on eligible purchases to keep it."
+                    },
+                    "tierRenew7": {
+                        "enabled": true,
+                        "text": "Reminder: spend {value} more before {date} to keep your {tier} membership."
+                    },
+                    "tierDowngrade": {
+                        "enabled": true,
+                        "text": "Your membership is now {tier} for the new membership year. Shop again to move up."
+                    }
+                }
+            }
+        }
+    ]
+}

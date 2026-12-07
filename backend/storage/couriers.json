@@ -1,0 +1,127 @@
+[
+    {
+        "id": "st_courier",
+        "code": "st-courier",
+        "name": "ST Courier",
+        "trackingUrlTemplate": "https://stcourier.com/track/shipment?awb={TRACKING_ID}",
+        "apiEnabled": false,
+        "apiEndpoint": "",
+        "apiKey": "",
+        "active": true,
+        "regions": [
+            "Tamil Nadu",
+            "Pondicherry",
+            "Puducherry"
+        ],
+        "charges": {
+            "tn": 60,
+            "south": 90,
+            "roi": 150,
+            "baseWeightGrams": 700,
+            "incrementWeightGrams": 700,
+            "extraPer700gTn": 30,
+            "extraPer700gSouth": 30,
+            "extraPer700gRoi": 50
+        }
+    },
+    {
+        "id": "french_express",
+        "code": "french-express",
+        "name": "French Express",
+        "trackingUrlTemplate": "https://www.franchexpress.com/track/{TRACKING_ID}",
+        "apiEnabled": false,
+        "apiEndpoint": "",
+        "apiKey": "",
+        "active": true,
+        "regions": [
+            "Tamil Nadu",
+            "Pondicherry",
+            "Puducherry"
+        ],
+        "charges": {
+            "tn": 60,
+            "south": 90,
+            "roi": 150,
+            "baseWeightGrams": 700,
+            "incrementWeightGrams": 700,
+            "extraPer700gTn": 30,
+            "extraPer700gSouth": 30,
+            "extraPer700gRoi": 50
+        }
+    },
+    {
+        "id": "professional_courier",
+        "code": "professional",
+        "name": "Professional Courier",
+        "trackingUrlTemplate": "https://www.tpcindia.com/track?awb={TRACKING_ID}",
+        "apiEnabled": false,
+        "apiEndpoint": "",
+        "apiKey": "",
+        "active": true,
+        "regions": [
+            "Tamil Nadu",
+            "KL, KA, AP, TS",
+            "Rest of India"
+        ],
+        "charges": {
+            "tn": 60,
+            "south": 90,
+            "roi": 150,
+            "baseWeightGrams": 700,
+            "incrementWeightGrams": 700,
+            "extraPer700gTn": 30,
+            "extraPer700gSouth": 30,
+            "extraPer700gRoi": 50
+        }
+    },
+    {
+        "id": "dtdc",
+        "code": "dtdc",
+        "name": "DTDC",
+        "trackingUrlTemplate": "https://www.dtdc.in/tracking.asp?strCnno={TRACKING_ID}",
+        "apiEnabled": false,
+        "apiEndpoint": "",
+        "apiKey": "",
+        "active": true,
+        "regions": [
+            "Tamil Nadu",
+            "KL, KA, AP, TS",
+            "Rest of India"
+        ],
+        "charges": {
+            "tn": 60,
+            "south": 90,
+            "roi": 150,
+            "baseWeightGrams": 700,
+            "incrementWeightGrams": 700,
+            "extraPer700gTn": 30,
+            "extraPer700gSouth": 30,
+            "extraPer700gRoi": 50
+        }
+    },
+    {
+        "id": "india_post",
+        "code": "india-post",
+        "name": "India Post",
+        "trackingUrlTemplate": "https://www.indiapost.gov.in/_layouts/15/dop.portal.tracking/trackconsignment.aspx?consignment={TRACKING_ID}",
+        "apiEnabled": false,
+        "apiEndpoint": "",
+        "apiKey": "",
+        "active": true,
+        "regions": [
+            "Tamil Nadu",
+            "KL, KA, AP, TS",
+            "Rest of India"
+        ],
+        "charges": {
+            "tn": 70,
+            "south": 90,
+            "roi": 150,
+            "baseWeightGrams": 700,
+            "incrementWeightGrams": 700,
+            "extraPer700gTn": 30,
+            "extraPer700gSouth": 30,
+            "extraPer700gRoi": 50
+        }
+    }
+]

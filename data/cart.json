@@ -1,0 +1,32 @@
+[
+    {
+        "id": "serum-red-wine",
+        "qty": 1,
+        "price": 300,
+        "originalPrice": 300,
+        "discountPercent": 0,
+        "weightGrams": 15,
+        "discountAmount": 0,
+        "isDiscountActive": false
+    },
+    {
+        "id": "facegel-red-wine",
+        "qty": 1,
+        "price": 250,
+        "originalPrice": 250,
+        "discountPercent": 0,
+        "weightGrams": 120,
+        "discountAmount": 0,
+        "isDiscountActive": false
+    },
+    {
+        "id": "soap-red-wine",
+        "qty": 2,
+        "price": 79,
+        "originalPrice": 79,
+        "discountPercent": 0,
+        "weightGrams": 100,
+        "discountAmount": 0,
+        "isDiscountActive": false
+    }
+]

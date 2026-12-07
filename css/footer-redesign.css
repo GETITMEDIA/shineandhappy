@@ -1,0 +1,739 @@
+/* ==========================================================================
+   MODERN MINIMAL LUXURY FOOTER — Shine & Happy (Greenlake Naturals)
+   Scoped strictly to #contact-section.nx-footer
+   ========================================================================== */
+
+#contact-section.nx-footer {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  font-family: var(--sh-font-sans, 'Lato', sans-serif);
+  background:
+    radial-gradient(circle at 18% 0%, rgba(197, 160, 89, 0.14) 0%, transparent 46%),
+    radial-gradient(circle at 86% 100%, rgba(244, 143, 177, 0.12) 0%, transparent 48%),
+    linear-gradient(180deg, #1f2f5c 0%, #162244 100%);
+  color: rgba(255, 255, 255, 0.88);
+  padding: clamp(3.5rem, 6vw, 4.75rem) 0 2rem;
+  border-top: 2px solid #103D30;
+}
+
+#contact-section.nx-footer > .sh-container {
+  position: relative;
+  z-index: 2;
+}
+
+/* --------------------------------------------------------------------------
+   Animated Ambient Background (Behind Footer Content)
+   -------------------------------------------------------------------------- */
+.nx-footer__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.nx-footer__scenes {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 68%;
+  overflow: hidden;
+  opacity: 0.3;
+  filter: blur(1.5px) saturate(0.95);
+}
+
+.nx-footer__scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0;
+  will-change: opacity, transform;
+  animation: nxFooterSceneCycle 32s ease-in-out infinite;
+}
+
+.nx-footer__scene--1 { animation-delay: 0s; }
+.nx-footer__scene--2 { animation-delay: -8s; }
+.nx-footer__scene--3 { animation-delay: -16s; }
+.nx-footer__scene--4 { animation-delay: -24s; }
+
+@keyframes nxFooterSceneCycle {
+  0% { opacity: 0; transform: scale(1.02); }
+  6% { opacity: 1; transform: scale(1.03); }
+  25% { opacity: 1; transform: scale(1.07); }
+  31% { opacity: 0; transform: scale(1.09); }
+  100% { opacity: 0; transform: scale(1.09); }
+}
+
+.nx-footer__veil {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #1b2a54 0%, rgba(27, 42, 84, 0.96) 36%, rgba(25, 39, 78, 0.74) 68%, rgba(22, 34, 68, 0.64) 100%),
+    radial-gradient(circle at 76% 32%, rgba(255, 206, 176, 0.14) 0%, transparent 52%),
+    radial-gradient(circle at 60% 80%, rgba(188, 219, 198, 0.1) 0%, transparent 48%);
+}
+
+.nx-footer__glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(85px);
+  opacity: 0.24;
+  will-change: transform, opacity;
+}
+
+.nx-footer__glow--peach {
+  width: 420px;
+  height: 420px;
+  top: -140px;
+  left: -90px;
+  background: radial-gradient(circle, rgba(197, 160, 89, 0.68) 0%, rgba(255, 168, 122, 0.14) 65%, transparent 100%);
+  animation: nxFooterDriftA 22s ease-in-out infinite alternate;
+}
+
+.nx-footer__glow--rose {
+  width: 460px;
+  height: 460px;
+  bottom: -170px;
+  right: -110px;
+  background: radial-gradient(circle, rgba(244, 143, 177, 0.5) 0%, rgba(120, 152, 235, 0.18) 65%, transparent 100%);
+  animation: nxFooterDriftB 26s ease-in-out infinite alternate;
+}
+
+.nx-footer__wave {
+  position: absolute;
+  inset: -40% -20%;
+  background: linear-gradient(
+    115deg,
+    transparent 32%,
+    rgba(255, 170, 92, 0.05) 48%,
+    rgba(244, 143, 177, 0.05) 54%,
+    transparent 68%
+  );
+  transform: translate3d(-6%, 0, 0) rotate(-4deg);
+  animation: nxFooterWave 20s ease-in-out infinite alternate;
+}
+
+.nx-footer__motes {
+  position: absolute;
+  inset: 0;
+}
+
+.nx-footer__mote {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: nxFooterMoteFloat var(--dur, 16s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+.nx-footer__mote--pink {
+  background: radial-gradient(circle, #ffd1e1 0%, rgba(244, 143, 177, 0.25) 70%, transparent 100%);
+  box-shadow: 0 0 10px rgba(244, 143, 177, 0.45);
+}
+
+.nx-footer__mote--gold {
+  background: radial-gradient(circle, #ffe4b5 0%, rgba(197, 160, 89, 0.3) 70%, transparent 100%);
+  box-shadow: 0 0 10px rgba(255, 176, 118, 0.45);
+}
+
+@keyframes nxFooterDriftA {
+  0% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.2; }
+  100% { transform: translate3d(48px, 28px, 0) scale(1.1); opacity: 0.3; }
+}
+
+@keyframes nxFooterDriftB {
+  0% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.18; }
+  100% { transform: translate3d(-44px, -26px, 0) scale(1.08); opacity: 0.28; }
+}
+
+@keyframes nxFooterWave {
+  0% { transform: translate3d(-7%, -2%, 0) rotate(-4deg); }
+  100% { transform: translate3d(7%, 2%, 0) rotate(-2deg); }
+}
+
+@keyframes nxFooterMoteFloat {
+  0% { transform: translate3d(0, 12px, 0) scale(0.85); opacity: 0; }
+  25% { opacity: 0.65; }
+  75% { opacity: 0.55; }
+  100% { transform: translate3d(14px, -28px, 0) scale(1.1); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nx-footer__glow,
+  .nx-footer__wave,
+  .nx-footer__mote,
+  .nx-footer__scene {
+    animation: none !important;
+  }
+  .nx-footer__scene--1 {
+    opacity: 0.75;
+  }
+  .nx-footer__mote {
+    opacity: 0.35;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3-Column Main Grid
+   -------------------------------------------------------------------------- */
+#contact-section .nx-footer__top {
+  display: grid;
+  grid-template-columns: 1.25fr 1.15fr 1fr;
+  gap: clamp(2rem, 4vw, 3.5rem);
+  padding-bottom: 2.65rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+/* Section 1: Brand Identity */
+#contact-section .nx-footer__brand-col .sh-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+#contact-section .nx-footer__brand-col .sh-brand__logo-wrap {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  padding: 2px;
+  background: linear-gradient(135deg, #103D30, #f48fb1);
+  box-shadow: 0 6px 18px rgba(10, 16, 40, 0.35);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+#contact-section .nx-footer__brand-col .sh-brand__logo {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: contain;
+  display: block;
+}
+
+#contact-section .nx-footer__brand-name {
+  font-family: var(--sh-font-sans, 'Lato', sans-serif) !important;
+  font-weight: 600 !important;
+  font-size: 1.38rem !important;
+  letter-spacing: 0.015em;
+  color: #ff9838 !important;
+  line-height: 1.15;
+}
+
+#contact-section .sh-brand__subtitle {
+  font-family: var(--sh-font-sans, 'Lato', sans-serif);
+  color: #ffd3b0;
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+#contact-section .nx-footer__bio {
+  font-family: var(--sh-font-sans, 'Lato', sans-serif);
+  font-size: 0.9rem;
+  line-height: 1.68;
+  margin: 1rem 0 1.35rem;
+  max-width: 39ch;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+#contact-section .nx-footer__socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+#contact-section .nx-social-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 178, 114, 0.3);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: #ffffff;
+  font-family: var(--sh-font-sans, 'Lato', sans-serif);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 220ms ease, background-color 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+#contact-section .nx-social-pill svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: #ff9c42;
+}
+
+#contact-section .nx-social-pill:hover {
+  transform: translateY(-2px);
+  background: rgba(197, 160, 89, 0.22);
+  border-color: #ff9c42;
+  box-shadow: 0 10px 24px -8px rgba(197, 160, 89, 0.45);
+}
+
+/* Section 2: Quick Links & 4 Categories */
+.nx-footer__links-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem 2rem;
+}
+
+#contact-section .nx-footer__heading {
+  font-family: var(--sh-font-sans, 'Lato', sans-serif);
+  font-size: 1.14rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #ff9c42;
+  margin: 0 0 1rem;
+}
+
+#contact-section .nx-footer__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.62rem;
+}
+
+#contact-section .nx-footer__list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: rgba(255, 255, 255, 0.86);
+  text-decoration: none;
+  font-family: var(--sh-font-sans, 'Lato', sans-serif);
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.45;
+  transition: color 200ms ease, transform 200ms ease, text-shadow 200ms ease;
+}
+
+#contact-section .nx-footer__list a:hover {
+  color: #ffb673;
+  transform: translateX(3px);
+  text-shadow: 0 0 12px rgba(197, 160, 89, 0.38);
+}
+
+.nx-footer__cat-link::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #103D30, #f48fb1);
+  opacity: 0.78;
+  transition: opacity 200ms ease, transform 200ms ease, box-shadow 200ms ease;
+}
+
+.nx-footer__cat-link:hover::before {
+  opacity: 1;
+  transform: scale(1.25);
+  box-shadow: 0 0 8px rgba(255, 156, 66, 0.85);
+}
+
+/* Section 3: Customer Support */
+.nx-footer__support-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.72rem;
+}
+
+.nx-footer__support-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-family: var(--sh-font-sans, 'Lato', sans-serif);
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.nx-footer__support-item svg {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  flex-shrink: 0;
+  color: #ff9c42;
+}
+
+.nx-footer__support-item a {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+  transition: color 200ms ease, text-shadow 200ms ease;
+  word-break: break-word;
+}
+
+.nx-footer__support-item a:hover {
+  color: #ffb673;
+  text-shadow: 0 0 12px rgba(197, 160, 89, 0.35);
+}
+
+.nx-footer__support-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #ffd3b0;
+  margin-bottom: 0.08rem;
+}
+
+/* --------------------------------------------------------------------------
+   Bottom Footer: Copyright, Legal Links & Payment Badges
+   -------------------------------------------------------------------------- */
+#contact-section .nx-footer__bottom {
+  padding-top: 1.6rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.75rem;
+  font-family: var(--sh-font-sans, 'Lato', sans-serif);
+  font-size: 0.82rem;
+}
+
+.nx-footer__bottom-left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+#contact-section .nx-footer__copy {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+#contact-section .nx-footer__copy strong {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.nx-footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 1.15rem;
+}
+
+.nx-footer__legal a {
+  color: rgba(255, 255, 255, 0.78);
+  text-decoration: none;
+  font-size: 0.79rem;
+  font-weight: 600;
+  transition: color 180ms ease;
+}
+
+.nx-footer__legal a:hover {
+  color: #ff9c42;
+}
+
+#contact-section .nx-footer__payments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+#contact-section .nx-pay-badge {
+  padding: 0.32rem 0.72rem;
+  border-radius: 0.45rem;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  font-family: var(--sh-font-sans, 'Lato', sans-serif);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+/* Minimal clean policy section below footer */
+#contact-section .nx-footer__policy-bar {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem 1rem;
+  font-family: var(--sh-font-sans, 'Lato', sans-serif);
+  font-size: 0.76rem;
+  text-align: center;
+}
+
+#contact-section .nx-footer__policy-link {
+  color: rgba(255, 255, 255, 0.65);
+  text-decoration: none;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  transition: color 180ms ease, opacity 180ms ease;
+  padding: 2px 4px;
+}
+
+#contact-section .nx-footer__policy-link:hover,
+#contact-section .nx-footer__policy-link:focus-visible {
+  color: #ff9c42;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+#contact-section .nx-footer__policy-sep {
+  color: rgba(255, 255, 255, 0.28);
+  font-size: 0.65rem;
+  user-select: none;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Breakpoints (Tablet 2-col, Mobile 1-col)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  #contact-section .nx-footer__top {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.25rem;
+  }
+
+  #contact-section .nx-footer__brand-col {
+    grid-column: span 2;
+  }
+
+  #contact-section .nx-footer__bio {
+    max-width: 56ch;
+  }
+}
+
+@media (max-width: 680px) {
+  .nx-footer__scenes {
+    width: 100%;
+    opacity: 0.22;
+  }
+  #contact-section .nx-footer__top {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding-bottom: 2.25rem;
+  }
+
+  #contact-section .nx-footer__brand-col {
+    grid-column: span 1;
+  }
+
+  .nx-footer__links-col {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  #contact-section .nx-footer__list a,
+  .nx-footer__support-item a,
+  .nx-footer__legal a {
+    padding: 0.18rem 0;
+  }
+
+  #contact-section .nx-footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 420px) {
+  .nx-footer__links-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   FOOTER v2 — 2026 emerald & gold animated redesign (applies on every page)
+   Overrides the rules above; markup and links are unchanged.
+   ========================================================================== */
+#contact-section.nx-footer {
+  --fx-ink: #071a12; --fx-gold: #e9c46a; --fx-gold2: #f3d27a; --fx-mint: #8fd6b2; --fx-line: rgba(255,255,255,.1);
+  background: radial-gradient(70% 60% at 15% 0%, rgba(31,107,79,.55), transparent 60%), radial-gradient(60% 60% at 90% 100%, rgba(201,160,74,.18), transparent 60%), linear-gradient(180deg, #0b2a1e 0%, #061710 100%);
+  color: rgba(255,255,255,.82);
+  border-top: 0;
+  padding: 0 0 1.4rem;
+  margin-top: 0;
+}
+/* animated gradient line on top */
+#contact-section.nx-footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; z-index: 3;
+  background: linear-gradient(90deg, transparent, var(--fx-gold2), var(--fx-mint), var(--fx-gold2), transparent); background-size: 200% 100%; animation: fxLine 6s linear infinite; }
+@keyframes fxLine { to { background-position: -200% 0; } }
+
+/* background: dim photo scenes + aurora */
+#contact-section .nx-footer__scene { opacity: .1 !important; filter: grayscale(.3) blur(2px); }
+#contact-section .nx-footer__veil { background: linear-gradient(180deg, rgba(6,23,16,.6), rgba(6,23,16,.92)); }
+#contact-section .nx-footer__glow--peach { background: radial-gradient(circle, rgba(31,107,79,.55), transparent 70%) !important; }
+#contact-section .nx-footer__glow--rose { background: radial-gradient(circle, rgba(201,160,74,.3), transparent 70%) !important; }
+#contact-section .nx-footer__wave { display: none; }
+.fx-aurora { position: absolute; inset: -20% -10%; z-index: 0; pointer-events: none; opacity: .55;
+  background: conic-gradient(from 0deg at 50% 50%, rgba(31,107,79,0), rgba(63,165,122,.35), rgba(31,107,79,0) 30%, rgba(201,160,74,.25) 55%, rgba(31,107,79,0) 75%);
+  filter: blur(70px); animation: fxSpin 30s linear infinite; }
+@keyframes fxSpin { to { transform: rotate(360deg); } }
+.fx-grid { position: absolute; inset: 0; z-index: 0; pointer-events: none; background-image: radial-gradient(rgba(255,255,255,.07) 1px, transparent 1px); background-size: 26px 26px;
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 30%, #000 70%, transparent); mask-image: linear-gradient(180deg, transparent, #000 30%, #000 70%, transparent); }
+
+/* ---------- CTA band (injected) ---------- */
+.fx-cta { position: relative; z-index: 2; margin: clamp(2.4rem, 5vw, 3.6rem) 0 clamp(2.2rem, 4vw, 3rem); padding: clamp(22px, 3vw, 34px) clamp(22px, 3.5vw, 44px); border-radius: 28px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+  background: linear-gradient(120deg, rgba(255,255,255,.08), rgba(255,255,255,.03)); border: 1px solid rgba(255,255,255,.12); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); overflow: hidden; }
+.fx-cta::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; background: conic-gradient(from var(--fxAng, 0deg), transparent 0 70%, var(--fx-gold2) 80%, var(--fx-mint) 88%, transparent 96%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; animation: fxRing 6s linear infinite; pointer-events: none; }
+@property --fxAng { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes fxRing { to { --fxAng: 360deg; } }
+.fx-cta small { display: inline-flex; align-items: center; gap: 8px; font: 800 11px/1 'Lato', sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--fx-mint); }
+.fx-cta small i { width: 7px; height: 7px; border-radius: 50%; background: var(--fx-mint); box-shadow: 0 0 0 0 rgba(143,214,178,.6); animation: fxPulse 1.8s infinite; }
+@keyframes fxPulse { 70% { box-shadow: 0 0 0 8px rgba(143,214,178,0); } 100% { box-shadow: 0 0 0 0 rgba(143,214,178,0); } }
+.fx-cta h3 { margin: 10px 0 4px; font: 600 clamp(26px, 3vw, 38px)/1.1 'Lato', sans-serif; color: #fff; }
+.fx-cta h3 em { font-style: normal; color: var(--fx-gold2); }
+.fx-cta p { margin: 0; font-size: 14px; color: rgba(255,255,255,.65); }
+.fx-cta__btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.fx-btn { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 10px; padding: 8px 8px 8px 20px; border-radius: 999px; text-decoration: none; font: 800 13.5px/1 'Lato', sans-serif; transition: transform .35s cubic-bezier(.34,1.56,.64,1); }
+.fx-btn b { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-size: 15px; }
+.fx-btn--gold { color: var(--fx-ink); background: linear-gradient(135deg, #fff6d8, var(--fx-gold)); box-shadow: 0 12px 26px -12px rgba(233,196,106,.9); }
+.fx-btn--gold b { background: var(--fx-ink); color: #fff; }
+.fx-btn--ghost { color: #fff; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); }
+.fx-btn--ghost b { background: rgba(255,255,255,.12); }
+.fx-btn::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent); transform: skewX(-20deg); animation: fxSweep 4s ease-in-out infinite; }
+@keyframes fxSweep { 0%, 65% { left: -60%; } 100% { left: 150%; } }
+.fx-btn:hover { transform: translateY(-3px); }
+.fx-btn--gold:hover { color: var(--fx-ink); } .fx-btn--ghost:hover { color: #fff; }
+
+/* ---------- main columns ---------- */
+#contact-section .nx-footer__top { gap: clamp(28px, 4vw, 56px); padding-bottom: clamp(28px, 4vw, 40px); }
+#contact-section .nx-footer__brand-name { color: #fff !important; font-family: 'Lato', sans-serif; font-size: 28px; letter-spacing: 0; }
+#contact-section .sh-brand__subtitle { color: var(--fx-gold2) !important; }
+#contact-section .nx-footer__brand-col .sh-brand__logo-wrap { box-shadow: 0 0 0 2px rgba(233,196,106,.7), 0 0 24px rgba(233,196,106,.35); animation: fxLogo 4s ease-in-out infinite; }
+@keyframes fxLogo { 50% { box-shadow: 0 0 0 2px rgba(143,214,178,.8), 0 0 32px rgba(143,214,178,.35); } }
+#contact-section .nx-footer__bio { color: rgba(255,255,255,.66); }
+#contact-section .nx-social-pill { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); color: #fff; border-radius: 999px; transition: transform .35s cubic-bezier(.34,1.56,.64,1), background .3s, border-color .3s; }
+#contact-section .nx-social-pill:hover { background: rgba(233,196,106,.16); border-color: rgba(233,196,106,.6); transform: translateY(-3px); color: #fff; }
+#contact-section .nx-social-pill svg { color: var(--fx-gold2); }
+
+#contact-section .nx-footer__heading { position: relative; display: inline-block; color: #fff !important; font: 600 24px/1.1 'Lato', sans-serif; letter-spacing: 0; padding-bottom: 10px; margin-bottom: 18px; }
+#contact-section .nx-footer__heading::after { content: ""; position: absolute; left: 0; bottom: 0; width: 34px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--fx-gold2), var(--fx-mint)); transition: width .5s cubic-bezier(.22,1,.36,1); }
+#contact-section .nx-footer__top > div:hover .nx-footer__heading::after, #contact-section .nx-footer__links-col > div:hover .nx-footer__heading::after { width: 100%; }
+#contact-section .nx-footer__list a, #contact-section .nx-footer__support-item a { position: relative; color: rgba(255,255,255,.75); text-decoration: none; transition: color .25s, padding-left .3s cubic-bezier(.22,1,.36,1); }
+#contact-section .nx-footer__list a::before { content: "\2192"; position: absolute; left: -2px; top: 50%; transform: translate(-6px, -50%); opacity: 0; color: var(--fx-gold2); transition: opacity .25s, transform .3s; }
+#contact-section .nx-footer__list a:hover { color: #fff; padding-left: 18px; }
+#contact-section .nx-footer__list a:hover::before { opacity: 1; transform: translate(0, -50%); }
+#contact-section .nx-footer__cat-link::before { background: none !important; }
+#contact-section .nx-footer__support-item { align-items: center; transition: transform .3s; }
+#contact-section .nx-footer__support-item > svg { box-sizing: content-box; width: 16px; height: 16px; padding: 9px; border-radius: 12px; color: var(--fx-gold2); background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); flex: none; transition: background .3s, color .3s, transform .4s cubic-bezier(.34,1.56,.64,1); }
+#contact-section .nx-footer__support-item:hover > svg { background: var(--fx-gold); color: var(--fx-ink); transform: rotate(-8deg) scale(1.08); }
+#contact-section .nx-footer__support-item:hover a { color: #fff; }
+#contact-section .nx-footer__support-label { color: var(--fx-mint) !important; letter-spacing: .12em; }
+
+/* ---------- giant marquee wordmark (injected) ---------- */
+.fx-marquee { position: relative; z-index: 1; overflow: hidden; margin: 6px 0 4px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); pointer-events: none; user-select: none; }
+.fx-marquee__track { display: flex; width: max-content; animation: fxMarquee 38s linear infinite; }
+.fx-marquee span { padding-right: 60px; white-space: nowrap; font: 700 clamp(56px, 10vw, 150px)/1 'Lato', sans-serif; letter-spacing: -.02em; color: transparent; -webkit-text-stroke: 1px rgba(233,196,106,.28); }
+.fx-marquee span em { font-style: normal; -webkit-text-stroke: 0; color: rgba(143,214,178,.14); }
+@keyframes fxMarquee { to { transform: translateX(-50%); } }
+
+/* ---------- bottom bar ---------- */
+#contact-section .nx-footer__bottom { border-top: 1px solid var(--fx-line); }
+#contact-section .nx-footer__copy { color: rgba(255,255,255,.6); }
+#contact-section .nx-footer__copy strong { color: #fff; }
+#contact-section .nx-pay-badge { position: relative; overflow: hidden; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); color: rgba(255,255,255,.85); border-radius: 10px; transition: transform .3s, border-color .3s; }
+#contact-section .nx-pay-badge:hover { transform: translateY(-2px); border-color: rgba(233,196,106,.6); }
+#contact-section .nx-pay-badge::after { content: ""; position: absolute; top: 0; bottom: 0; left: -80%; width: 50%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.18), transparent); transform: skewX(-20deg); animation: fxSweep 5s ease-in-out infinite; }
+#contact-section .nx-pay-badge:nth-child(2)::after { animation-delay: .4s; } #contact-section .nx-pay-badge:nth-child(3)::after { animation-delay: .8s; } #contact-section .nx-pay-badge:nth-child(4)::after { animation-delay: 1.2s; } #contact-section .nx-pay-badge:nth-child(5)::after { animation-delay: 1.6s; } #contact-section .nx-pay-badge:nth-child(6)::after { animation-delay: 2s; }
+#contact-section .nx-footer__policy-bar { border-top: 1px solid var(--fx-line); }
+#contact-section .nx-footer__policy-link { color: rgba(255,255,255,.55); }
+#contact-section .nx-footer__policy-link:hover { color: var(--fx-gold2); }
+
+/* ---------- back to top (injected) ---------- */
+.fx-top { position: absolute; right: clamp(16px, 3vw, 40px); top: 18px; z-index: 5; width: 54px; height: 54px; border-radius: 50%; border: 0; cursor: pointer; display: grid; place-items: center;
+  color: var(--fx-ink); background: linear-gradient(145deg, #fff6d8, var(--fx-gold)); box-shadow: 0 14px 28px -10px rgba(0,0,0,.6), 0 0 0 5px rgba(233,196,106,.15); transition: transform .4s cubic-bezier(.34,1.56,.64,1); }
+.fx-top svg { width: 20px; height: 20px; transition: transform .4s cubic-bezier(.34,1.56,.64,1); }
+.fx-top:hover { transform: translateY(-4px); }
+.fx-top:hover svg { transform: translateY(-3px); }
+
+/* ---------- scroll reveal ---------- */
+.fx-rv { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .9s cubic-bezier(.22,1,.36,1); transition-delay: calc(var(--fxd, 0) * .1s); }
+.fx-in .fx-rv { opacity: 1; transform: none; }
+
+@media (max-width: 680px) {
+  .fx-cta { flex-direction: column; align-items: flex-start; }
+  .fx-top { width: 46px; height: 46px; top: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #contact-section.nx-footer::before, .fx-aurora, .fx-cta::before, .fx-btn::after, .fx-marquee__track, #contact-section .nx-pay-badge::after,
+  #contact-section .nx-footer__brand-col .sh-brand__logo-wrap, .fx-cta small i { animation: none !important; }
+  .fx-rv { opacity: 1; transform: none; transition: none; }
+}
+
+/* ==========================================================================
+   FOOTER v2.2 — flowing S-wave top edge
+   ========================================================================== */
+/* room under the last section so the wave sits on that section's own colour */
+main > section:last-of-type,
+main > div:last-child > section:last-of-type {
+  padding-bottom: calc(clamp(2.75rem, 5vw, 4.5rem) + clamp(56px, 8vw, 120px));
+}
+#contact-section.nx-footer {
+  --fx-wave: clamp(56px, 8vw, 120px);
+  position: relative;
+  z-index: 4;
+  border-radius: 0;
+  margin-top: calc(var(--fx-wave) * -1);
+  padding-top: calc(var(--fx-wave) * .62);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201440%20140%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M0%2C62%20C220%2C4%20470%2C4%20720%2C58%20C970%2C112%201220%2C112%201440%2C48%20L1440%2C140%20L0%2C140%20Z%22%20fill%3D%22%23000%22/%3E%3C/svg%3E") top / 100% var(--fx-wave) no-repeat, linear-gradient(#000, #000) bottom / 100% calc(100% - var(--fx-wave) + 2px) no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201440%20140%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M0%2C62%20C220%2C4%20470%2C4%20720%2C58%20C970%2C112%201220%2C112%201440%2C48%20L1440%2C140%20L0%2C140%20Z%22%20fill%3D%22%23000%22/%3E%3C/svg%3E") top / 100% var(--fx-wave) no-repeat, linear-gradient(#000, #000) bottom / 100% calc(100% - var(--fx-wave) + 2px) no-repeat;
+}
+/* gold line riding along the wave, with a travelling light */
+#contact-section.nx-footer::before {
+  inset: 0 0 auto 0; height: var(--fx-wave); padding: 0; border-radius: 0; animation: none;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201440%20140%22%20preserveAspectRatio%3D%22none%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f3d27a%22%20stop-opacity%3D%22.2%22/%3E%3Cstop%20offset%3D%22.3%22%20stop-color%3D%22%23f3d27a%22/%3E%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%238fd6b2%22/%3E%3Cstop%20offset%3D%22.8%22%20stop-color%3D%22%23f3d27a%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f3d27a%22%20stop-opacity%3D%22.2%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath%20d%3D%22M0%2C62%20C220%2C4%20470%2C4%20720%2C58%20C970%2C112%201220%2C112%201440%2C48%22%20fill%3D%22none%22%20stroke%3D%22url%28%23g%29%22%20stroke-width%3D%223%22%20vector-effect%3D%22non-scaling-stroke%22/%3E%3Cpath%20d%3D%22M0%2C62%20C220%2C4%20470%2C4%20720%2C58%20C970%2C112%201220%2C112%201440%2C48%22%20fill%3D%22none%22%20stroke%3D%22%23fff6d8%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20vector-effect%3D%22non-scaling-stroke%22%20stroke-dasharray%3D%22120%201700%22%20pathLength%3D%221820%22%3E%3Canimate%20attributeName%3D%22stroke-dashoffset%22%20from%3D%221820%22%20to%3D%220%22%20dur%3D%225s%22%20repeatCount%3D%22indefinite%22/%3E%3C/path%3E%3C/svg%3E") top / 100% 100% no-repeat;
+  -webkit-mask: none; mask: none; pointer-events: none;
+}
+/* back-to-top sits on the first wave crest */
+#contact-section .fx-top { right: auto; left: 20%; top: calc(var(--fx-wave) * .3); transform: translateX(-50%); }
+#contact-section .fx-top:hover { transform: translateX(-50%) translateY(-4px); }
+#contact-section .fx-cta { margin-top: clamp(1.4rem, 2.6vw, 2.2rem); }
+@media (max-width: 680px) {
+  #contact-section .fx-top { width: 42px; height: 42px; top: calc(var(--fx-wave) * .3); }
+}
+
+/* ===== Footer corrections (Dec 2026) ===== */
+/* big wordmark: one full line, centred, never cut at the right edge */
+.fx-marquee { -webkit-mask-image: none !important; mask-image: none !important; overflow: visible; text-align: center; }
+.fx-marquee__track { animation: none !important; width: 100% !important; justify-content: center; }
+.fx-marquee span { padding-right: 0 !important; font-size: clamp(24px, 6.6vw, 112px) !important; line-height: 1.12 !important; }
+.fx-marquee span:not(:first-child) { display: none !important; }
+.fx-marquee span em:last-child { display: none; }
+/* copyright + payment badges: one tidy, aligned row (wraps neatly on small screens) */
+#contact-section .nx-footer__bottom { align-items: center !important; justify-content: space-between !important; gap: 0.9rem 1.5rem !important; }
+#contact-section .nx-footer__copy { font-size: 0.86rem; line-height: 1.5; }
+#contact-section .nx-footer__payments { align-items: center; gap: 0.5rem !important; }
+#contact-section .nx-pay-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 64px; height: 30px; padding: 0 0.7rem !important; font-size: 0.74rem !important; font-weight: 700; line-height: 1; white-space: nowrap; }
+@media (max-width: 760px) {
+  #contact-section .nx-footer__bottom { flex-direction: column !important; align-items: center !important; text-align: center; }
+  #contact-section .nx-footer__payments { justify-content: center; }
+}
+
+/* back-to-top button on the footer wave: removed (Dec 2026) */
+.fx-top { display: none !important; }
+
+/* Space above the footer wave on EVERY page (Dec 2026): pages whose content does not end
+   in a <section> got no room, so the wave covered the last cards/buttons */
+main:not(:has(> section)):not(:has(> div:last-child > section:last-of-type)) {
+  padding-bottom: calc(clamp(2.75rem, 5vw, 4.5rem) + clamp(56px, 8vw, 120px)) !important;
+}
+
+/* Performance (Dec 2026): animations pause while their section is off screen (see js/footer-bg.js) */
+.sh-paused, .sh-paused *, .sh-paused *::before, .sh-paused *::after { animation-play-state: paused !important; }
+/* big blurred / rotating backgrounds: give them their own GPU layer so scrolling does not repaint them */
+.sx-aurora, .sx2-glow, .sx-beam { will-change: transform; }

@@ -1,0 +1,130 @@
+[
+    {
+        "id": "RW-261204-5C8DFE70",
+        "key": "welcome:USR-42FC3EC5",
+        "customerId": "USR-42FC3EC5",
+        "type": "welcome",
+        "status": "available",
+        "points": 50,
+        "remaining": 50,
+        "pointValue": 0.1,
+        "createdAt": "2026-12-04T09:13:30+01:00",
+        "creditedAt": "2026-12-04T09:13:30+01:00",
+        "expiresAt": "2027-12-04T23:59:59+01:00",
+        "actor": "System",
+        "orderId": "",
+        "note": "Welcome reward for registration",
+        "identity": [
+            "m:9043370533",
+            "e:mugundhanbusiness208@gmail.com",
+            "g:google-sub-1b881a2f5aacd0c2"
+        ],
+        "eventId": "welcome:USR-42FC3EC5",
+        "ruleVersion": 1
+    },
+    {
+        "id": "RW-261204-1EE2872B",
+        "key": "welcome:USR-6EC45EA4",
+        "customerId": "USR-6EC45EA4",
+        "type": "welcome",
+        "status": "available",
+        "points": 50,
+        "remaining": 50,
+        "pointValue": 0.1,
+        "createdAt": "2026-12-04T09:13:30+01:00",
+        "creditedAt": "2026-12-04T09:13:30+01:00",
+        "expiresAt": "2027-12-04T23:59:59+01:00",
+        "actor": "System",
+        "orderId": "",
+        "note": "Welcome reward for registration",
+        "identity": [
+            "e:almustaqgetitmedia@gmail.com"
+        ],
+        "eventId": "welcome:USR-6EC45EA4",
+        "ruleVersion": 1
+    },
+    {
+        "id": "RW-261204-CECB1402",
+        "key": "welcome:USR-A761C320",
+        "customerId": "USR-A761C320",
+        "type": "welcome",
+        "status": "available",
+        "points": 50,
+        "remaining": 50,
+        "pointValue": 0.1,
+        "createdAt": "2026-12-04T09:13:30+01:00",
+        "creditedAt": "2026-12-04T09:13:30+01:00",
+        "expiresAt": "2027-12-04T23:59:59+01:00",
+        "actor": "System",
+        "orderId": "",
+        "note": "Welcome reward for registration",
+        "identity": [
+            "e:anthonijos@gmail.com"
+        ],
+        "eventId": "welcome:USR-A761C320",
+        "ruleVersion": 1
+    },
+    {
+        "id": "RW-261204-6A57E104",
+        "key": "welcome:USR-7DF93EA6",
+        "customerId": "USR-7DF93EA6",
+        "type": "welcome",
+        "status": "available",
+        "points": 50,
+        "remaining": 50,
+        "pointValue": 0.1,
+        "createdAt": "2026-12-04T09:13:30+01:00",
+        "creditedAt": "2026-12-04T09:13:30+01:00",
+        "expiresAt": "2027-12-04T23:59:59+01:00",
+        "actor": "System",
+        "orderId": "",
+        "note": "Welcome reward for registration",
+        "identity": [
+            "e:getitinfosyspondy@gmail.com"
+        ],
+        "eventId": "welcome:USR-7DF93EA6",
+        "ruleVersion": 1
+    },
+    {
+        "id": "RW-261204-925FD8D1",
+        "key": "welcome:USR-571C7D4E",
+        "customerId": "USR-571C7D4E",
+        "type": "welcome",
+        "status": "available",
+        "points": 50,
+        "remaining": 50,
+        "pointValue": 0.1,
+        "createdAt": "2026-12-04T09:13:30+01:00",
+        "creditedAt": "2026-12-04T09:13:30+01:00",
+        "expiresAt": "2027-12-04T23:59:59+01:00",
+        "actor": "System",
+        "orderId": "",
+        "note": "Welcome reward for registration",
+        "identity": [
+            "e:shineandhappy05@gmail.com"
+        ],
+        "eventId": "welcome:USR-571C7D4E",
+        "ruleVersion": 1
+    },
+    {
+        "id": "RW-261204-4F40C414",
+        "key": "welcome:USR-4A7960E3",
+        "customerId": "USR-4A7960E3",
+        "type": "welcome",
+        "status": "available",
+        "points": 50,
+        "remaining": 50,
+        "pointValue": 0.1,
+        "createdAt": "2026-12-04T09:13:30+01:00",
+        "creditedAt": "2026-12-04T09:13:30+01:00",
+        "expiresAt": "2027-12-04T23:59:59+01:00",
+        "actor": "System",
+        "orderId": "",
+        "note": "Welcome reward for registration",
+        "identity": [
+            "e:getitvideoeditors@gmail.com"
+        ],
+        "eventId": "welcome:USR-4A7960E3",
+        "ruleVersion": 1
+    }
+]

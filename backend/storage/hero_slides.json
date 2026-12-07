@@ -1,0 +1,72 @@
+[
+    {
+        "productId": "soap-manjistha",
+        "name": "Manjistha Soap",
+        "label": "Artisanal Glow Soap • 100 g",
+        "price": 79,
+        "mrp": 99,
+        "cutout": "image/best-sellers/5-manjistha-soap.webp",
+        "cardBg": "image/redesign/bg-5-manjistha-soap.jpg",
+        "enabled": true
+    },
+    {
+        "productId": "cream-manjistha-day",
+        "name": "Manjistha Day Cream",
+        "label": "Day Cream • 50 g",
+        "price": 199,
+        "mrp": 299,
+        "cutout": "image/best-sellers/8-manjistha-cream.webp",
+        "cardBg": "image/redesign/bg-8-manjistha-cream.jpg",
+        "enabled": true
+    },
+    {
+        "productId": "soap-herbal-veppalai",
+        "name": "Herbal Soap – Vetpalai",
+        "label": "Sensitive Safe Soap • 120 g",
+        "price": 150,
+        "mrp": 249,
+        "cutout": "image/best-sellers/3-vepali-soap.webp",
+        "cardBg": "image/redesign/bg-3-vepali-soap.jpg",
+        "enabled": true
+    },
+    {
+        "productId": "cream-sunscreen-spf50",
+        "name": "Sunscreen (SPF 50+)",
+        "label": "Hyaluronic & Vitamin C Sunscreen • 50 g",
+        "price": 399,
+        "mrp": 599,
+        "cutout": "image/best-sellers/15-sunscreen.webp",
+        "cardBg": "image/Cream/Sunscreen in a Fresh Citrus Setting_01.webp",
+        "enabled": true
+    },
+    {
+        "productId": "serum-alpha-arbutin",
+        "name": "Alpha Arbutin Serum",
+        "label": "Face Serum • 15 ml",
+        "price": 249,
+        "mrp": 449,
+        "cutout": "image/best-sellers/1-alpha-serum.webp",
+        "cardBg": "image/redesign/bg-1-alpha-serum.jpg",
+        "enabled": true
+    },
+    {
+        "productId": "facegel-red-wine",
+        "name": "Red Wine Face Gel",
+        "label": "Face Gel • 100 g",
+        "price": 249,
+        "mrp": 449,
+        "cutout": "image/best-sellers/2-red-wine-gel.webp",
+        "cardBg": "image/redesign/bg-2-red-wine-gel.jpg",
+        "enabled": false
+    },
+    {
+        "productId": "soap-goat-milk-saffron",
+        "name": "Goat Milk Saffron Soap",
+        "label": "Luxury Saffron Soap • 100 g",
+        "price": 150,
+        "mrp": 199,
+        "cutout": "image/best-sellers/9-goat-milk-saffron-soap.webp",
+        "cardBg": "image/redesign/bg-9-goat-milk-saffron-soap.jpg",
+        "enabled": false
+    }
+]

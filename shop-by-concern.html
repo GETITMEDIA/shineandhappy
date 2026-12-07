@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop by Concern — Precision Botanical Solutions | Shine &amp; Happy</title>
+  <link rel="icon" type="image/png" href="image/logo/favicon.png" />
+  <link rel="apple-touch-icon" href="image/logo/favicon.png" />
+  <meta name="description" content="Shop by Concern — Handcrafted herbal skincare and haircare targeted for acne, pigmentation, anti-aging, dryness, sensitive skin, sun tan, hair fall, and lip care." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="header-component/css/header.css?v=br1" />
+  <link rel="stylesheet" href="css/sh-site.css?v=fr2" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=br2" />
+  <link rel="stylesheet" href="css/shop-by-concern.css?v=br1" />
+  <link rel="stylesheet" href="css/footer-redesign.css?v=br1" />
+  <meta name="robots" content="index, follow, max-image-preview:large" data-sh-seo />
+  <meta name="keywords" content="acne care products, pigmentation products, tan removal, anti ageing, sensitive skin products, hair fall solution, dandruff care, shine and happy, greenlake naturals, handmade herbal products, ayurvedic skincare india, cold process soap, herbal hair care, puducherry" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Shine &amp; Happy" />
+  <meta property="og:title" content="Shop by Concern — Precision Botanical Solutions | Shine &amp; Happy" />
+  <meta property="og:description" content="Shop by Concern — Handcrafted herbal skincare and haircare targeted for acne, pigmentation, anti-aging, dryness, sensitive skin, sun tan, hair fall, and lip care." />
+  <meta property="og:locale" content="en_IN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shop by Concern — Precision Botanical Solutions | Shine &amp; Happy" />
+  <meta name="twitter:description" content="Shop by Concern — Handcrafted herbal skincare and haircare targeted for acne, pigmentation, anti-aging, dryness, sensitive skin, sun tan, hair fall, and lip care." />
+  <meta name="theme-color" content="#174432" />
+  <script src="js/seo-head.js?v=seo1" defer></script>
+  <link rel="stylesheet" href="css/brand-font.css?v=1" />
+  <style>
+    /* Final report §08 — nine concern image cards */
+    .scx-cards { padding: 34px 0 10px; background: #fcf7ee; }
+    .scx-cards__head { text-align: center; max-width: 640px; margin: 0 auto 22px; }
+    .scx-cards__head h2 { font: 800 clamp(26px, 3vw, 38px)/1.15 'Playfair Display', Georgia, serif; color: #103d30; margin: 6px 0 6px; }
+    .scx-cards__head p { color: #5f6d66; margin: 0; }
+    /* concern cards use the same design as the Face Care / Body Care / Hair Care cards:
+       dark green card, rounded photo on top, white name, gold "Explore" pill with a round arrow */
+    /* nothing below the cards shows until a concern card is clicked */
+    main.scx-closed .gw-concern-filter-strip, main.scx-closed #gwConcernHeroSection, main.scx-closed #concern-products { display: none !important; }
+    body:has(main.scx-closed) #gwConcernBreadcrumbCurrent, body:has(main.scx-closed) .gw-breadcrumbs span:has(+ #gwConcernBreadcrumbCurrent) { display: none; }
+    .scx-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; align-items: stretch; }
+    .scx-card { position: relative; display: flex; flex-direction: column; border-radius: 26px; overflow: hidden; isolation: isolate;
+      background: linear-gradient(160deg, #134a35, #0b2f23); border: 0; text-decoration: none; color: #fff;
+      box-shadow: 0 26px 50px -30px rgba(16, 38, 28, .7); transition: transform .5s cubic-bezier(.22, 1, .36, 1), box-shadow .45s; }
+    .scx-card:hover, .scx-card:focus-visible { transform: translateY(-8px); box-shadow: 0 36px 64px -30px rgba(16, 38, 28, .75); }
+    .scx-card:focus-visible { outline: 3px solid #f3d27a; outline-offset: 3px; }
+    .scx-card__img { position: relative; display: block; aspect-ratio: 4 / 3.4; overflow: hidden; border-radius: 26px 26px 22px 22px; background: #f3ead8; }
+    .scx-card__img::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(8, 26, 18, 0) 70%, rgba(11, 47, 35, .55) 100%); }
+    .scx-card__img img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; display: block; transform: scale(1.02); transition: transform 1.2s cubic-bezier(.22, 1, .36, 1); }
+    .scx-card:hover .scx-card__img img { transform: scale(1.09); }
+    .scx-card__body { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 16px 20px 20px; flex: 1; }
+    .scx-card__name { font: 700 clamp(18px, 1.55vw, 22px)/1.2 'Lato', sans-serif; color: #fff; }
+    .scx-card__text { font-size: 13.5px; line-height: 1.45; color: rgba(255, 255, 255, .78); flex: 1; }
+    .scx-card__cta { display: inline-flex; align-items: center; gap: 10px; margin-top: 8px; padding: 7px 7px 7px 16px; border-radius: 999px;
+      font: 800 12.5px/1 'Lato', sans-serif; color: #0f3d2e; background: linear-gradient(135deg, #fff7dd, #f3d27a);
+      box-shadow: 0 10px 22px -10px rgba(243, 210, 122, .8); }
+    .scx-card__cta i { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: #0f3d2e; color: #f3d27a; font-size: 14px; font-style: normal; transition: transform .35s; }
+    .scx-card:hover .scx-card__cta i { transform: translateX(3px); }
+    @media (max-width: 900px) {
+      .scx-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+      /* 9 cards in 2 columns: the last one spans the full row instead of standing alone */
+      .scx-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+      .scx-card:last-child:nth-child(odd) .scx-card__img { aspect-ratio: 16 / 9; }
+    }
+    @media (max-width: 520px) {
+      .scx-grid { gap: 10px; }
+      .scx-card { border-radius: 20px; }
+      .scx-card__img { border-radius: 20px 20px 16px 16px; aspect-ratio: 1 / 1; }
+      .scx-card__body { padding: 10px 11px 13px; gap: 4px; }
+      .scx-card__name { font-size: 14.5px; }
+      .scx-card__text { font-size: 11.5px; }
+      .scx-card__cta { padding: 5px 5px 5px 11px; font-size: 11.5px; gap: 7px; }
+      .scx-card__cta i { width: 22px; height: 22px; font-size: 12px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .scx-card, .scx-card__img img, .scx-card__cta i { transition: none; } }
+  </style>
+</head>
+<body data-base-prefix="" data-page="shop-by-concern">
+  <a href="#main-content" class="sh-skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header id="shHeaderRoot" class="sh-header-root" data-asset-prefix="" role="banner">
+    <div class="sh-topbar" role="region" aria-label="Brand Announcements and Customer Support">
+      <div class="sh-topbar__inner">
+        <div class="sh-topbar__left">
+          <span class="sh-topbar__badge">
+            <span class="sh-topbar__badge-dot" aria-hidden="true"></span>
+            Pan India Delivery Available
+          </span>
+        </div>
+
+        <div class="sh-topbar__ticker" aria-live="polite">
+          <span class="sh-topbar__message is-active" data-live-offer="summary">
+            Special offers on handmade botanical care
+          </span>
+          <span class="sh-topbar__message">
+            Pan India Delivery Available • Shine Rewards – Shop • Earn • Redeem • Secure Payments
+          </span>
+          <span class="sh-topbar__message">
+            State-Wise Courier Selection: Tamil Nadu ₹60 | KL, KA, AP &amp; TS ₹90 | Rest of India ₹150
+          </span>
+          <span class="sh-topbar__message">
+            Skin Suitability Verified: 6 Approved Sensitive-Skin Soaps Clearly Labeled Across Our Catalogue
+          </span>
+        </div>
+
+        <div class="sh-topbar__right">
+          <button type="button" class="sh-topbar__link" data-sh-open-tracking>
+            Track Parcel / Shipping Info
+          </button>
+          <a href="https://wa.me/919487281913" target="_blank" rel="noopener noreferrer" class="sh-topbar__link">
+            WhatsApp Support
+          </a>
+          <a href="https://instagram.com/happyshine2025" target="_blank" rel="noopener noreferrer" class="sh-topbar__link">
+            @happyshine2025
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="sh-navbar">
+      <div class="sh-navbar__container">
+        <a href="index.html" class="sh-brand" aria-label="Greenlake Naturals - Shine and Happy Home">
+          <div class="sh-brand__logo-wrap">
+            <img decoding="async" src="image/logo/logo.jpeg" alt="Shine and Happy Greenlake Naturals Logo" class="sh-brand__logo" width="74" height="74" />
+          </div>
+          <div class="sh-brand__text">
+            <img decoding="async" src="image/logo/logo_text_trim.png" alt="Shine and Happy - உங்கள் அழகின் அடையாளம்" class="sh-brand__text-img" width="240" height="92" />
+          </div>
+        </a>
+
+        <nav class="sh-nav" aria-label="Primary Navigation">
+          <ul class="sh-nav__list" role="menubar">
+            <!-- 1. About -->
+            <li class="sh-nav__item" role="none">
+              <a href="about.html" class="sh-nav__link" role="menuitem">
+                About
+              </a>
+            </li>
+
+            <!-- 2. Best Sellers -->
+            <li class="sh-nav__item" data-dropdown="bestsale" role="none">
+              <a href="category/best-sale.html" class="sh-nav__link" aria-expanded="false" aria-haspopup="true" aria-controls="shMegaBestSale" role="menuitem">
+                <span>Best Sellers</span>
+                <svg class="sh-nav__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </a>
+
+              <div id="shMegaBestSale" class="sh-mega" role="region" aria-label="Best Sellers" aria-hidden="true">
+                <div class="sh-mega__panel">
+                  <div class="sh-ref-dropdown-grid">
+                    <a href="product/product-detail.html?id=serum-alpha-arbutin" class="sh-ref-card">
+                      <div class="sh-ref-card__media">
+                        <img decoding="async" src="image/Serum Collection/2.webp" alt="Alpha Arbutin Face Serum" class="sh-ref-card__img" loading="lazy" />
+                      </div>
+                      <h3 class="sh-ref-card__title">Alpha Arbutin Face Serum</h3>
+                    </a>
+
+                    <a href="product/product-detail.html?id=facegel-red-wine" class="sh-ref-card">
+                      <div class="sh-ref-card__media">
+                        <img decoding="async" src="image/Face Gel Collection/Red Wine Face Gel Still Life_02.webp" alt="Red Wine Face Gel" class="sh-ref-card__img" loading="lazy" />
+                      </div>
+                      <h3 class="sh-ref-card__title">Red Wine Face Gel</h3>
+                    </a>
+
+                    <a href="product/product-detail.html?id=soap-herbal-veppalai" class="sh-ref-card">
+                      <div class="sh-ref-card__media">
+                        <img decoding="async" src="image/Soap/5.webp" alt="Vetpalai Herbal Soap" class="sh-ref-card__img" loading="lazy" />
+                      </div>
+                      <h3 class="sh-ref-card__title">Vetpalai Herbal Soap</h3>
+                    </a>
+
+                    <a href="product/product-detail.html?id=oil-herbal-veppalai" class="sh-ref-card">
+                      <div class="sh-ref-card__media">
+                        <img decoding="async" src="image/Hari Oil/Greenlake Naturals Herbal Oil Advertisement_02.webp" alt="Vetpalai Herbal Oil" class="sh-ref-card__img" loading="lazy" />
+                      </div>
+                      <h3 class="sh-ref-card__title">Vetpalai Herbal Oil</h3>
+                    </a>
+                  </div>
+
+                  <div class="sh-ref-dropdown-footer">
+                    <a href="category/best-sale.html" class="sh-ref-showmore-btn">Show more</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- 3. Hair Care -->
+            <li class="sh-nav__item" data-dropdown="haircare" role="none">
+              <a href="category/hair-care.html" class="sh-nav__link" aria-expanded="false" aria-haspopup="true" aria-controls="shMegaHairCare" role="menuitem">
+                <span>Hair Care</span>
+                <svg class="sh-nav__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </a>
+
+              <div id="shMegaHairCare" class="sh-mega" role="region" aria-label="Hair Care Subcategories" aria-hidden="true">
+                <div class="sh-mega__panel">
+                  <div class="sh-mega__header">
+                    <div>
+                      <span class="sh-mega__eyebrow">Botanical Crown Rituals</span>
+                      <h2 class="sh-mega__title">Hair Care</h2>
+                    </div>
+                    <a href="category/hair-care.html" class="sh-mega__view-all">
+                      Open Hair Care Category Page &rarr;
+                    </a>
+                  </div>
+
+                  <div class="sh-mega__subcat-grid">
+                    <a href="category/hair-serum.html" class="sh-subcat-card">
+                      <img decoding="async" src="image/Serum Collection/1.webp" alt="Hair Serum" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Hair Serum</span>
+                        <span class="sh-subcat-card__meta">Rosemary Growth &amp; Anti-Frizz &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/hair-oil.html" class="sh-subcat-card">
+                      <img decoding="async" src="image/Hari Oil/Greenlake Herbal Hair Oil Botanical Showcase_01.webp" alt="Hair Oil" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Hair Oil</span>
+                        <span class="sh-subcat-card__meta">Herbal Hair Oil &amp; Veppalai Oil &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-7.html" class="sh-subcat-card">
+                      <img decoding="async" src="image/Shampoo Collection/Hibiscus Shampoo Botanical Display_04.webp" alt="Herbal Shampoo" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Herbal Shampoos</span>
+                        <span class="sh-subcat-card__meta">Bhringraj, Hibiscus, Rice Milk &amp; Aloe &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-13.html" class="sh-subcat-card">
+                      <img decoding="async" src="image/hairdye/Greenhido Herbal Hair Dye Pouch.webp" alt="Hair Dye" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Hair Dye</span>
+                        <span class="sh-subcat-card__meta">Natural Henna, Amla &amp; Hibiscus &rarr;</span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- 4. Body Care -->
+            <li class="sh-nav__item" data-dropdown="skincare" role="none">
+              <a href="category/body-care.html" class="sh-nav__link" aria-expanded="false" aria-haspopup="true" aria-controls="shMegaSkinCare" role="menuitem">
+                <span>Body Care</span>
+                <svg class="sh-nav__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </a>
+
+              <div id="shMegaSkinCare" class="sh-mega" role="region" aria-label="Body Care Subcategories" aria-hidden="true">
+                <div class="sh-mega__panel">
+                  <div class="sh-mega__header">
+                    <div>
+                      <span class="sh-mega__eyebrow">Pure Botanical Body &amp; Bath Rituals</span>
+                      <h2 class="sh-mega__title">Body Care</h2>
+                    </div>
+                    <a href="category/body-care.html" class="sh-mega__view-all">
+                      Open Body Care Category Page &rarr;
+                    </a>
+                  </div>
+
+                  <div class="sh-mega__subcat-grid">
+                    <a href="category/category-2.html" class="sh-subcat-card">
+                      <img decoding="async" src="image/Soap/6.webp" alt="Handmade Soap" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Handmade Soaps</span>
+                        <span class="sh-subcat-card__meta">16 Artisanal Herbal Soaps &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-11.html" class="sh-subcat-card">
+                      <img decoding="async" src="image/Body Lotion/Papaya Body Lotion Botanical Glow_01.webp" alt="Body Lotion" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Body Lotion</span>
+                        <span class="sh-subcat-card__meta">Papaya Deep Moisture Lotion &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/kuliyal-podi.html" class="sh-subcat-card">
+                      <img decoding="async" src="image/new_product/Greenlake Naturals Herbal Bath Powder Ad.webp" alt="Herbal Bath Powder" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Herbal Bath Powder</span>
+                        <span class="sh-subcat-card__meta">Traditional Kuliyal Podi &rarr;</span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- 5. Face Care -->
+            <li class="sh-nav__item" data-dropdown="facecare" role="none">
+              <a href="category/face-care.html" class="sh-nav__link" aria-expanded="false" aria-haspopup="true" aria-controls="shMegaFaceCare" role="menuitem">
+                <span>Face Care</span>
+                <svg class="sh-nav__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </a>
+
+              <div id="shMegaFaceCare" class="sh-mega" role="region" aria-label="Face Care Subcategories" aria-hidden="true">
+                <div class="sh-mega__panel">
+                  <div class="sh-mega__header">
+                    <div>
+                      <span class="sh-mega__eyebrow">Complete Facial Apothecary</span>
+                      <h2 class="sh-mega__title">Face Care</h2>
+                    </div>
+                    <a href="category/face-care.html" class="sh-mega__view-all">
+                      Open Face Care Category Page &rarr;
+                    </a>
+                  </div>
+
+                  <div class="sh-mega__subcat-grid sh-mega__subcat-grid--face">
+                    <a href="category/face-serum.html" class="sh-subcat-card">
+                      <img decoding="async" src="image/Serum Collection/2.webp" alt="Face Serum" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Face Serums</span>
+                        <span class="sh-subcat-card__meta">Arbutin, Niacinamide, Red Wine &amp; Kumkumadi &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-3.html" class="sh-subcat-card">
+                      <img decoding="async" src="image/Cream/Manjistha Cream Herbal Skincare Display_03.webp" alt="Face Cream" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Face Creams</span>
+                        <span class="sh-subcat-card__meta">Manjistha Day &amp; Kojic Night Cream &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-4.html" class="sh-subcat-card">
+                      <img decoding="async" src="image/all_cat_banner/Aloe Vera Freshness Skincare Ad_10.webp" alt="Face Wash Gel" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Face Wash Gel</span>
+                        <span class="sh-subcat-card__meta">Manjistha, Red Wine, Aloe &amp; Charcoal &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-5.html" class="sh-subcat-card">
+                      <img decoding="async" src="image/Face Gel Collection/Saffron Fresh Face Gel Botanical Still Life_01.webp" alt="Face Gel" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Face Gels</span>
+                        <span class="sh-subcat-card__meta">Saffron, Red Wine, Aloe, Manjistha &amp; Acne &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-8.html" class="sh-subcat-card">
+                      <img decoding="async" src="image/Face Toner Collection/Rose Toner in a Blooming Garden_02.webp" alt="Face Toner" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Face Toner</span>
+                        <span class="sh-subcat-card__meta">Rose &amp; Lavender Hydrosol Toners &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-9.html" class="sh-subcat-card">
+                      <img decoding="async" src="image/Moisturizer Collection/Greenlake Ceramide Moisturizer Botanical Still Life_01.webp" alt="Face Moisturizer" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Face Moisturizer</span>
+                        <span class="sh-subcat-card__meta">Ceramide Barrier Moisturizer &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-10.html" class="sh-subcat-card">
+                      <img decoding="async" src="image/Face Pack Collection/Organic Detan Pack Spa Display_01.webp" alt="Face Pack" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Face Pack</span>
+                        <span class="sh-subcat-card__meta">Skin Brightening &amp; Organic Detan Pack &rarr;</span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- 6. Lip Care -->
+            <li class="sh-nav__item" data-dropdown="lipcare" role="none">
+              <a href="category/lip-care.html" class="sh-nav__link" aria-expanded="false" aria-haspopup="true" aria-controls="shMegaLipCare" role="menuitem">
+                <span>Lip Care</span>
+                <svg class="sh-nav__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </a>
+
+              <div id="shMegaLipCare" class="sh-mega" role="region" aria-label="Lip Care Subcategories" aria-hidden="true">
+                <div class="sh-mega__panel">
+                  <div class="sh-mega__header">
+                    <div>
+                      <span class="sh-mega__eyebrow">Nourishing Botanical Lip Rituals</span>
+                      <h2 class="sh-mega__title">Lip Care</h2>
+                    </div>
+                    <a href="category/lip-care.html" class="sh-mega__view-all">
+                      Open Lip Care Category Page &rarr;
+                    </a>
+                  </div>
+
+                  <div class="sh-mega__subcat-grid">
+                    <a href="category/category-6.html" class="sh-subcat-card">
+                      <img decoding="async" src="image/Lip Balm/1.webp" alt="Lip Balm Collection" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Lip Balm</span>
+                        <span class="sh-subcat-card__meta">Strawberry, Beetroot &amp; Vanilla Lip Balms &rarr;</span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- 7. Order Tracking -->
+            <li class="sh-nav__item" role="none">
+              <a href="my-order-tracking.html" class="sh-nav__link" role="menuitem">
+                Order Tracking
+              </a>
+            </li>
+          </ul>
+          <span class="sh-nav__indicator" aria-hidden="true"></span>
+        </nav>
+
+        <div class="sh-actions">
+          <button type="button" class="sh-action-btn" data-sh-open-search aria-label="Search products (Ctrl+K)">
+            <svg class="sh-action-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="11" cy="11" r="7.5"></circle>
+              <path d="M16.5 16.5L21 21"></path>
+            </svg>
+            <span class="sh-action-btn__label">Search</span>
+            <kbd class="sh-action-btn__kbd">Ctrl K</kbd>
+          </button>
+
+          <button type="button" class="sh-action-btn sh-action-btn--primary" data-sh-open-cart aria-label="View the Bag / Open shopping bag">
+            <svg class="sh-action-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+              <path d="M3 6h18"></path>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span class="sh-action-btn__label">VIEW THE BAG</span>
+            <span id="shCartCountBadge" class="sh-action-btn__badge">0</span>
+          </button>
+
+          <button type="button" id="shHamburgerBtn" class="sh-hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="shMobileDrawer">
+            <span class="sh-hamburger__box" aria-hidden="true">
+              <span class="sh-hamburger__line"></span>
+              <span class="sh-hamburger__line"></span>
+              <span class="sh-hamburger__line"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Breadcrumbs -->
+  <div class="gw-breadcrumb-bar">
+    <div class="sh-container">
+      <nav class="gw-breadcrumbs" aria-label="Breadcrumb navigation">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="shop-by-concern.html">Shop by Concern</a>
+        <span>/</span>
+        <strong id="gwConcernBreadcrumbCurrent">Oil Control &amp; Acne Care</strong>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Final report §08: nine concerns as image cards (3 × 3 desktop, 2 columns mobile) -->
+    <section class="scx-cards" aria-labelledby="scxCardsTitle">
+      <div class="sh-container">
+        <div class="scx-cards__head">
+          <span class="nx-eyebrow">Shop by Concern</span>
+          <h2 id="scxCardsTitle">Your Concerns. Your Care.</h2>
+          <p>Choose a concern to see the products recommended for it.</p>
+        </div>
+        <div class="scx-grid" id="scxConcernCards"></div>
+      </div>
+    </section>
+
+    <!-- Concern Navigation Bar (Sticky Filter Strip) -->
+    <section class="gw-concern-filter-strip" aria-label="Switch Wellness Concern">
+      <div class="sh-container">
+        <div class="gw-concern-strip-inner" id="gwConcernTabsContainer">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Active Concern Hero Showcase -->
+    <section class="gw-concern-hero" id="gwConcernHeroSection">
+      <div class="gw-concern-hero__bg" id="gwConcernHeroBg"></div>
+      <div class="gw-concern-hero__veil"></div>
+      <div class="sh-container gw-concern-hero__content">
+        <div class="gw-concern-hero__badge" id="gwConcernHeroBadge">
+          <span id="gwConcernHeroIcon">🍃</span>
+          <span id="gwConcernHeroBadgeText">CONCERN 01 &bull; TARGETED CARE</span>
+        </div>
+        <h1 class="gw-concern-hero__title" id="gwConcernHeroTitle">Oil Control &amp; Acne Care</h1>
+        <p class="gw-concern-hero__tagline" id="gwConcernHeroTagline">Care for Oily &amp; Blemish-Prone Skin</p>
+        <p class="gw-concern-hero__desc" id="gwConcernHeroDesc">
+          Helps cleanse pores and balance excess oil with Activated Charcoal, Niacinamide and balancing French Lavender.
+        </p>
+        <div class="gw-concern-hero__actives">
+          <span class="gw-actives-label">Key Botanical Actives:</span>
+          <span class="gw-actives-val" id="gwConcernHeroActives">Activated Charcoal &bull; Niacinamide &bull; Lavender</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filtered Products Grid Section -->
+    <section class="sh-section" id="concern-products" aria-labelledby="gwConcernListHeading">
+      <div class="sh-container">
+        <div class="sh-section__head">
+          <div>
+            <span class="nx-eyebrow" id="gwConcernResultsEyebrow">CURATED BEAUTY COLLECTION &bull; 5 PRODUCTS</span>
+            <h2 id="gwConcernListHeading" class="sh-section__title">Recommended Products for Your Concern</h2>
+            <p class="sh-section__subtitle" id="gwConcernListSubtitle">
+              Products below are matched to this concern. Please read each product’s suitability note and do a patch test before regular use.
+            </p>
+          </div>
+          <div class="gw-concern-filter-count" id="gwConcernProductCountPill">
+            5 Targeted Products
+          </div>
+        </div>
+
+        <!-- Dynamic Product Cards Grid -->
+        <div id="gwConcernProductsGrid" class="sh-product-grid">
+          <!-- Populated by JS from products.json -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shopping Bag Drawer -->
+  <aside id="shCartDrawer" class="sh-cart-drawer" role="dialog" aria-modal="true" aria-label="Shopping Bag" aria-hidden="true">
+    <div class="sh-mobile-drawer__header">
+      <div>
+        <span class="sh-mega__eyebrow">Your Botanical Selection</span>
+        <h2 class="sh-skintype-card__title">Shopping Bag</h2>
+      </div>
+      <button type="button" id="shCartCloseBtn" class="sh-mobile-drawer__close" aria-label="Close shopping bag">&#10005;</button>
+    </div>
+    <div id="shCartItems" class="sh-mobile-drawer__body"></div>
+    <div class="sh-mobile-drawer__footer">
+      <div class="sh-cart-summary-row sh-cart-summary-row--bold">
+        <span>Bag Subtotal:</span>
+        <span id="shCartSubtotal">₹0</span>
+      </div>
+      <a href="checkout.html" id="shProceedShippingBtn" class="sh-btn sh-btn--primary" data-gw-checkout-btn>
+        Proceed to Checkout &rarr;
+      </a>
+    </div>
+  </aside>
+
+  <!-- Premium Footer -->
+  <footer id="contact-section" class="shx-footer" role="contentinfo">
+    <div class="shx-footer__inner">
+      <div class="shx-footer__brand">
+        <a href="index.html" class="shx-footer__logo" aria-label="Shine &amp; Happy home">
+          <img src="image/logo/logo.jpeg" alt="Shine &amp; Happy logo" width="64" height="64" loading="lazy" />
+          <img src="image/logo/logo_text_trim.png" alt="Shine &amp; Happy — உங்கள் அழகின் அடையாளம்" class="shx-footer__wordmark" width="190" height="72" loading="lazy" />
+        </a>
+        <p>Your trusted destination for curated beauty, cosmetics and personal care products.</p>
+        <div class="shx-footer__social">
+          <a href="https://instagram.com/happyshine2025" target="_blank" rel="noopener noreferrer" aria-label="Instagram @happyshine2025"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.facebook.com/happyshine2025" target="_blank" rel="noopener noreferrer" aria-label="Facebook" data-sh-facebook><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.4V21z"/></svg></a>
+          <a href="#" target="_blank" rel="noopener noreferrer" aria-label="YouTube" data-sh-youtube hidden><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-3.8 31 31 0 0 0-.4-3.8zM10 15V9l5.2 3z"/></svg></a>
+          <a href="https://wa.me/919487281913" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
+        </div>
+      </div>
+      <nav class="shx-footer__col" aria-label="Shop"><h3>Shop</h3><ul><li><a href="category/best-sale.html">Best Sellers</a></li><li><a href="category/body-care.html">Body Care</a></li><li><a href="category/face-care.html">Face Care</a></li><li><a href="category/hair-care.html">Hair Care</a></li><li><a href="category/lip-care.html">Lip Care</a></li><li><a href="shop-by-concern.html">Shop by Concern</a></li><li><a href="offers.html">Offers</a></li></ul></nav>
+      <nav class="shx-footer__col" aria-label="My Account"><h3>My Account</h3><ul><li><a href="my-account.html#profile">My Profile</a></li><li><a href="my-account.html#orders">My Orders</a></li><li><a href="my-account.html#rewards">Shine Rewards</a></li><li><a href="wishlist.html">Wishlist</a></li><li><a href="my-account.html#addresses">Saved Addresses</a></li></ul></nav>
+      <nav class="shx-footer__col" aria-label="Customer Care"><h3>Customer Care</h3><ul><li><a href="contact.html">Contact Us</a></li><li><a href="my-order-tracking.html">Track Order</a></li><li><a href="shipping-policy.html">Shipping &amp; Delivery</a></li><li><a href="return-refund-policy.html">Return &amp; Refund</a></li><li><a href="faqs.html">FAQs</a></li></ul></nav>
+      <nav class="shx-footer__col" aria-label="About Us"><h3>About Us</h3><ul><li><a href="about.html">Our Story</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li><li><a href="seller-information.html">Seller Information</a></li></ul></nav>
+      <ul class="shx-footer__trust">
+        <li><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 4h13v11H1z"/><path d="M14 8h4l4 4v3h-8z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg></span>Pan India Delivery Available</li>
+        <li><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>Secure Payments</li>
+        <li><a href="https://wa.me/919487281913" target="_blank" rel="noopener noreferrer"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span>WhatsApp Support</a></li>
+      </ul>
+    </div>
+    <div class="shx-footer__bottom">&copy; <span data-sh-year>2026</span> Shine &amp; Happy. All Rights Reserved.</div>
+  </footer>
+
+  <script src="api/catalog.php"></script>
+  <script src="js/concerns-data.js?v=fr4"></script>
+  <script src="header-component/js/header.js?v=p2a"></script>
+  <script src="js/store.js?v=p2a"></script>
+  <script src="js/sh-site.js?v=p2a"></script>
+  <script src="js/footer-bg.js?v=pf1"></script>
+
+  <!-- Shop by Concern Interactive Controller -->
+  <script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const concerns = window.SHINE_CONCERNS_DATA || [];
+    const products = window.GLOWORA_PRODUCTS || window.SHINE_PRODUCTS || [];
+
+    // Parse URL parameter
+    const urlParams = new URLSearchParams(window.location.search);
+    const paramSlug = urlParams.get('concern') || urlParams.get('id');
+
+    // Handle slug aliases
+    const slugAliases = {
+      'tan-removal-sun-shield': 'tan-removal-sun-protection',
+      'anti-aging-fine-lines': 'anti-aging-wrinkles',
+      'sensitive-skin-allergies': 'skin-allergies-sensitive-care',
+      'hair-fall-scalp-care': 'hair-fall-growth-scalp'
+    };
+    const resolvedSlug = (paramSlug && slugAliases[paramSlug]) ? slugAliases[paramSlug] : paramSlug;
+    let activeConcern = concerns.find(c => c.slug === resolvedSlug || String(c.id) === resolvedSlug) || concerns[0];
+    // the concern strip, banner and products stay hidden until a concern is chosen (card click or a ?concern= link)
+    const mainEl = document.querySelector('#main-content');
+    const concernChosen = !!concerns.find(c => c.slug === resolvedSlug || String(c.id) === resolvedSlug);
+    if (mainEl && !concernChosen) mainEl.classList.add('scx-closed');
+
+    // Products mapped to a concern: the approved list + any product the admin tags with this concern
+    // (Main Admin → Products & Prices → "Skin concerns it helps": write the concern name, e.g. "Oil Control & Acne Care")
+    const norm = (v) => String(v || '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, ' ').trim();
+    function concernHas(c, p) {
+      if ((c.productIds || []).includes(p.id)) return true;
+      const keys = [c.slug, c.title, c.shortTitle].concat(c.aliases || []).map(norm);
+      return (Array.isArray(p.concerns) ? p.concerns : []).some((x) => { const n = norm(x); return n && (keys.includes(n) || norm(c.slug.replace(/-/g, ' ')) === n); });
+    }
+
+    // Nine concern image cards — each "Explore Care" opens that concern's recommended products
+    const cardsHost = document.querySelector('#scxConcernCards');
+    if (cardsHost) {
+      const enc = (v) => String(v).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+      cardsHost.innerHTML = concerns.map(c => `
+        <a class="scx-card" href="?concern=${enc(c.slug)}#concern-products" data-concern-card="${enc(c.slug)}">
+          <span class="scx-card__img"><img src="${encodeURI(c.cardImage || c.bannerImage)}" alt="" loading="lazy" decoding="async"></span>
+          <span class="scx-card__body">
+            <b class="scx-card__name">${enc(c.title)}</b>
+            <span class="scx-card__text">${enc(c.tagline)}</span>
+            <span class="scx-card__cta">Explore <i aria-hidden="true">→</i></span>
+          </span>
+        </a>`).join('');
+      cardsHost.addEventListener('click', (e) => {
+        const a = e.target.closest('[data-concern-card]');
+        if (!a) return;
+        const target = concerns.find(c => c.slug === a.getAttribute('data-concern-card'));
+        if (!target) return;
+        e.preventDefault();
+        activeConcern = target;
+        if (mainEl) mainEl.classList.remove('scx-closed');
+        updateView();
+        window.history.pushState(null, '', `?concern=${target.slug}#concern-products`);
+        // show the chosen concern: its banner first, then its recommended products right below
+        const sec = document.querySelector('#gwConcernHeroSection') || document.querySelector('#concern-products');
+        if (sec) {
+          // land just below the sticky header + concern strip, on any screen size
+          const strip = document.querySelector('.gw-concern-filter-strip');
+          const off = strip && getComputedStyle(strip).position === 'sticky' ? strip.offsetHeight + (parseFloat(getComputedStyle(strip).top) || 0) : 90;
+          sec.style.scrollMarginTop = off + 'px';
+          sec.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+        }
+      });
+    }
+
+    // Render Concern Navigation Strip Tabs
+    const tabsContainer = document.querySelector('#gwConcernTabsContainer');
+    if (tabsContainer) {
+      tabsContainer.innerHTML = concerns.map(c => `
+        <button type="button" class="gw-concern-tab-btn ${c.slug === activeConcern.slug ? 'is-active' : ''}" data-concern-slug="${c.slug}">
+          <span class="gw-concern-tab-icon">${c.icon}</span>
+          <span class="gw-concern-tab-text">${c.shortTitle}</span>
+          <span class="gw-concern-tab-badge">${products.filter(p => concernHas(c, p)).length}</span>
+        </button>
+      `).join('');
+
+      tabsContainer.querySelectorAll('.gw-concern-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const slug = btn.getAttribute('data-concern-slug');
+          const target = concerns.find(c => c.slug === slug);
+          if (target) {
+            activeConcern = target;
+            updateView();
+            // Update URL without page refresh
+            window.history.pushState(null, '', `?concern=${target.slug}`);
+          }
+        });
+      });
+    }
+
+    function updateView() {
+      // 1. Update Breadcrumbs
+      const bcEl = document.querySelector('#gwConcernBreadcrumbCurrent');
+      if (bcEl) bcEl.textContent = activeConcern.title;
+
+      // 2. Update Tabs Active State
+      if (tabsContainer) {
+        tabsContainer.querySelectorAll('.gw-concern-tab-btn').forEach(b => {
+          b.classList.toggle('is-active', b.getAttribute('data-concern-slug') === activeConcern.slug);
+        });
+      }
+
+      // 3. Update Hero Showcase
+      const heroBg = document.querySelector('#gwConcernHeroBg');
+      if (heroBg) {
+        heroBg.style.backgroundImage = `url('${activeConcern.bannerImage}')`;
+      }
+      document.querySelector('#gwConcernHeroIcon').textContent = activeConcern.icon;
+      document.querySelector('#gwConcernHeroBadgeText').textContent = `CONCERN 0${activeConcern.id} • TARGETED CARE`;
+      document.querySelector('#gwConcernHeroTitle').textContent = activeConcern.title;
+      document.querySelector('#gwConcernHeroTagline').textContent = activeConcern.tagline;
+      document.querySelector('#gwConcernHeroDesc').textContent = activeConcern.description;
+      document.querySelector('#gwConcernHeroActives').textContent = activeConcern.featuredHerb;
+
+      // 4. Update Product Grid
+      const matchedProducts = products.filter(p => concernHas(activeConcern, p));
+
+      document.querySelector('#gwConcernResultsEyebrow').textContent = `CURATED BEAUTY COLLECTION • ${matchedProducts.length} PRODUCTS`;
+      document.querySelector('#gwConcernProductCountPill').textContent = `${matchedProducts.length} Targeted Products`;
+
+      const grid = document.querySelector('#gwConcernProductsGrid');
+      if (grid) {
+        if (!matchedProducts.length) {
+          grid.innerHTML = `<div class="gw-empty-notice">No products are mapped to this concern yet. <a href="category/all-products.html">Browse all products</a></div>`;
+          return;
+        }
+
+        grid.innerHTML = matchedProducts.map(p => {
+          const pricing = window.gloworaStore ? window.gloworaStore.calculatePricing(p) : null;
+          const salePrice = pricing ? pricing.effectivePrice : (p.salePrice || p.offerPrice || p.cartPrice || 149);
+          const regPrice = pricing && pricing.hasDiscount && pricing.originalPrice ? pricing.originalPrice : (p.regularPrice || p.mrp || null);
+          const discBadge = pricing && pricing.hasDiscount ? pricing.badge : '';
+          const imgSrc = p.image || (p.images && p.images.front) || 'image/Soap/6.webp';
+
+          return `
+            <article class="sh-product-card" id="product-${p.id}">
+              ${window.shHeartBtn ? window.shHeartBtn(p.id) : ''}
+              <a href="product/product-detail.html?id=${p.id}" class="sh-product-card__media gw-media-link">
+                <img src="${imgSrc}" alt="${p.name}" class="sh-product-card__img" loading="lazy" />
+                <div class="sh-product-card__badges">
+                  <span class="sh-product-card__cat-tag">${p.categoryName || 'Natural Care'}</span>
+                  ${discBadge ? `<span class="gw-discount-chip" style="background:#166534;color:#fff;border-radius:999px;font-weight:700;">${discBadge}</span>` : ''}
+                </div>
+              </a>
+
+              <div class="sh-product-card__body">
+                <div class="sh-product-card__meta-row">
+                  <span class="sh-product-card__size">${p.size ? `Size: ${p.size}` : 'Handmade Batch'}</span>
+                  ${p.skinTypes && p.skinTypes.length ? `
+                    <div class="sh-product-card__skintypes">
+                      <span class="sh-skin-chip">${p.skinTypes[0]}</span>
+                    </div>
+                  ` : ''}
+                </div>
+
+                <h3 class="sh-product-card__title">
+                  <a href="product/product-detail.html?id=${p.id}" class="gw-card-title-link">${p.name}</a>
+                </h3>
+
+                <p class="sh-product-card__desc">${p.shortDescription || p.overview || '100% pure handcrafted botanical formulation.'}</p>
+
+                <div class="sh-suitability-note ${p.sensitiveSafe ? 'sh-suitability-note--ok' : ''}">
+                  <span aria-hidden="true">${p.sensitiveSafe ? '✓' : '•'}</span>
+                  <span>${p.suitabilityNote || (p.sensitiveSafe ? 'Approved for Sensitive Skin' : 'Suitable for Daily Natural Care')}</span>
+                </div>
+
+                <div class="sh-product-card__footer">
+                  <div class="sh-price-block">
+                    <span class="sh-price-offer">₹${Number(salePrice).toFixed(2)}</span>
+                    ${regPrice ? `<del class="sh-price-mrp">₹${Number(regPrice).toFixed(2)}</del>` : ''}
+                    <span class="sh-product-card__discount" style="margin-left:6px;font-size:0.7rem;padding:2px 7px;background:#166534;color:#fff;border-radius:999px;font-weight:700;">${discBadge}</span>
+                  </div>
+                </div>
+
+                <div class="sh-product-card__actions-dual">
+                  <a href="product/product-detail.html?id=${p.id}" class="gw-view-details-btn">View Details</a>
+                  <button type="button" class="sh-add-btn" data-gw-add-cart="${p.id}">+ Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        // Bind Add to Cart buttons
+        grid.querySelectorAll('button[data-gw-add-cart]').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            const pId = btn.getAttribute('data-gw-add-cart');
+            if (window.gloworaStore) {
+              const matchedP = products.find(item => item.id === pId);
+              const img = matchedP ? (matchedP.image || (matchedP.images && matchedP.images.front)) : null;
+              window.gloworaStore.addToCart(pId, 1, img, btn);
+            }
+          });
+        });
+      }
+    }
+
+    // Initial render
+    updateView();
+  });
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+    "activeCampaignId": "camp_20261122_site15",
+    "globalEnabled": true,
+    "campaigns": [
+        {
+            "id": "camp_20261122_site15",
+            "name": "Site-Wide 15% OFF - 4 Days Special",
+            "discountPercent": 15,
+            "startDate": "2026-11-22T00:00",
+            "endDate": "2026-11-26T23:59",
+            "durationDays": 4,
+            "enabled": true,
+            "status": "ACTIVE",
+            "createdAt": "2026-11-22T10:48:45+01:00",
+            "updatedAt": "2026-11-22T10:48:45+01:00"
+        }
+    ]
+}

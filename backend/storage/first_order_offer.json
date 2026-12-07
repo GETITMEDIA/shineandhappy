@@ -1,0 +1,10 @@
+{
+    "enabled": true,
+    "name": "Welcome Offer — First Order",
+    "percent": 10,
+    "mode": "per_product",
+    "stackWithOffers": true,
+    "minOrder": 0,
+    "maxDiscount": 0,
+    "message": "Welcome! Enjoy 10% off on every product in your first order."
+}

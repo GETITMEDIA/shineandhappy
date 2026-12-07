@@ -1,0 +1,2359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+    // Mandatory Launching Screen enforcement:
+    // If user opens or refreshes index.html, verify launch token.
+    (function() {
+      var passed = sessionStorage.getItem('sh_launch_passed');
+      // Clear token immediately so next refresh or direct navigation triggers launch again!
+      sessionStorage.removeItem('sh_launch_passed');
+      if (passed !== '1') {
+        location.replace('launch.html');
+      }
+    })();
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Greenlake Naturals (Shine &amp; Happy) — Glow Naturally, Live Beautifully</title>
+  <link rel="icon" type="image/png" href="image/logo/favicon.png" />
+  <link rel="apple-touch-icon" href="image/logo/favicon.png" />
+  <meta name="description" content="Greenlake Naturals (Shine and Happy) — Ayurveda-inspired, handmade, cold-pressed soaps, serums, herbal hair oils, shampoos, creams, face gels, and toners." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="header-component/css/header.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/index-redesign.css" />
+  <link rel="stylesheet" href="css/bestsellers-fx.css" />
+  <link rel="stylesheet" href="css/index2.css" />
+  <link rel="stylesheet" href="css/skin-insights.css" />
+  <link rel="stylesheet" href="css/index-scroll-animations.css" />
+  <link rel="stylesheet" href="css/hero-bg-effects.css" />
+  <link rel="stylesheet" href="css/footer-redesign.css" />
+  <link rel="stylesheet" href="css/five-pillars-fx.css" />
+  <link rel="stylesheet" href="css/brand-banner.css" />
+  <!-- <link rel="stylesheet" href="css/festival-celebration.css" /> (Popup Hidden) -->
+  <link rel="stylesheet" href="css/shop-by-concern.css" />
+</head>
+<body>
+  <a href="#main-content" class="sh-skip-link">Skip to main content</a>
+
+  <!-- ========================================================================
+       FLOATING PRODUCT LAYER (#floating-product)
+       Single Fixed GPU-Composited Layer Driving Hero Plinth <-> Best Sellers Arc
+       ======================================================================== -->
+  <div id="floating-product" aria-hidden="true">
+    <img
+      id="floatingProductImg"
+      src="image/redesign/5-manjistha-soap.png"
+      alt="Manjistha Ayurvedic Soap"
+      class="floating-product__img"
+    />
+  </div>
+
+  <!-- ========================================================================
+       NEXT-GENERATION 2026 LUXURY WEBSITE HEADER
+       ======================================================================== -->
+  <header id="shHeaderRoot" class="sh-header-root" data-asset-prefix="" role="banner">
+    <div class="sh-topbar" role="region" aria-label="Brand Announcements and Customer Support">
+      <div class="sh-topbar__inner">
+        <div class="sh-topbar__left">
+          <span class="sh-topbar__badge">
+            <span class="sh-topbar__badge-dot" aria-hidden="true"></span>
+            100% Handmade &amp; Chemical-Free
+          </span>
+        </div>
+
+        <div class="sh-topbar__ticker" aria-live="polite">
+          <span class="sh-topbar__message is-active" data-live-offer="summary">
+            Special offers on handmade botanical care
+          </span>
+          <span class="sh-topbar__message">
+            Pure • Handmade • Chemical-Free • Traditional Goodness — Shine Naturally, Feel Happy
+          </span>
+          <span class="sh-topbar__message">
+            State-Wise Courier Selection: Tamil Nadu ₹60 | KL, KA, AP &amp; TS ₹90 | Rest of India ₹150
+          </span>
+          <span class="sh-topbar__message">
+            Skin Suitability Verified: 6 Approved Sensitive-Skin Soaps Clearly Labeled Across Our Catalogue
+          </span>
+        </div>
+
+        <div class="sh-topbar__right">
+          <button type="button" class="sh-topbar__link" data-sh-open-tracking>
+            Track Parcel / Shipping Info
+          </button>
+          <a href="https://wa.me/919487281913" target="_blank" rel="noopener noreferrer" class="sh-topbar__link">
+            WhatsApp Support
+          </a>
+          <a href="https://instagram.com/happyshine2025" target="_blank" rel="noopener noreferrer" class="sh-topbar__link">
+            @happyshine2025
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="sh-navbar">
+      <div class="sh-navbar__container">
+        <a href="index.html" class="sh-brand" aria-label="Greenlake Naturals - Shine and Happy Home">
+          <div class="sh-brand__logo-wrap">
+            <img src="image/logo/logo.jpeg" alt="Shine and Happy Greenlake Naturals Logo" class="sh-brand__logo" width="74" height="74" />
+          </div>
+          <div class="sh-brand__text">
+            <img src="image/logo/logo_text.png" alt="Shine and Happy - உங்கள் அழகின் அடையாளம்" class="sh-brand__text-img" width="240" height="92" />
+          </div>
+        </a>
+
+        <nav class="sh-nav" aria-label="Primary Navigation">
+          <ul class="sh-nav__list" role="menubar">
+            <!-- 1. About -->
+            <li class="sh-nav__item" role="none">
+              <a href="about.html" class="sh-nav__link" role="menuitem">
+                About
+              </a>
+            </li>
+
+            <!-- 2. Best Sale -->
+            <li class="sh-nav__item" data-dropdown="bestsale" role="none">
+              <a href="category/best-sale.html" class="sh-nav__link" aria-expanded="false" aria-haspopup="true" aria-controls="shMegaBestSale" role="menuitem">
+                <span>Best Sale</span>
+                <svg class="sh-nav__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </a>
+
+              <div id="shMegaBestSale" class="sh-mega" role="region" aria-label="Best Selling Products" aria-hidden="true">
+                <div class="sh-mega__panel">
+                  <div class="sh-ref-dropdown-grid">
+                    <a href="product/product-detail.html?id=serum-alpha-arbutin" class="sh-ref-card">
+                      <div class="sh-ref-card__media">
+                        <img src="image/Serum Collection/2.png" alt="Alpha Arbutin Face Serum" class="sh-ref-card__img" loading="lazy" />
+                      </div>
+                      <h3 class="sh-ref-card__title">Alpha Arbutin Face Serum</h3>
+                    </a>
+
+                    <a href="product/product-detail.html?id=facegel-red-wine" class="sh-ref-card">
+                      <div class="sh-ref-card__media">
+                        <img src="image/Face Gel Collection/Red Wine Face Gel Still Life_02.png" alt="Red Wine Face Gel" class="sh-ref-card__img" loading="lazy" />
+                      </div>
+                      <h3 class="sh-ref-card__title">Red Wine Face Gel</h3>
+                    </a>
+
+                    <a href="product/product-detail.html?id=soap-herbal-veppalai" class="sh-ref-card">
+                      <div class="sh-ref-card__media">
+                        <img src="image/Soap/5.png" alt="Vetpalai Herbal Soap" class="sh-ref-card__img" loading="lazy" />
+                      </div>
+                      <h3 class="sh-ref-card__title">Vetpalai Herbal Soap</h3>
+                    </a>
+
+                    <a href="product/product-detail.html?id=oil-herbal-veppalai" class="sh-ref-card">
+                      <div class="sh-ref-card__media">
+                        <img src="image/Hari Oil/Greenlake Naturals Herbal Oil Advertisement_02.png" alt="Vetpalai Herbal Oil" class="sh-ref-card__img" loading="lazy" />
+                      </div>
+                      <h3 class="sh-ref-card__title">Vetpalai Herbal Oil</h3>
+                    </a>
+                  </div>
+
+                  <div class="sh-ref-dropdown-footer">
+                    <a href="category/best-sale.html" class="sh-ref-showmore-btn">Show more</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- 3. Hair Care -->
+            <li class="sh-nav__item" data-dropdown="haircare" role="none">
+              <a href="category/hair-care.html" class="sh-nav__link" aria-expanded="false" aria-haspopup="true" aria-controls="shMegaHairCare" role="menuitem">
+                <span>Hair Care</span>
+                <svg class="sh-nav__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </a>
+
+              <div id="shMegaHairCare" class="sh-mega" role="region" aria-label="Hair Care Subcategories" aria-hidden="true">
+                <div class="sh-mega__panel">
+                  <div class="sh-mega__header">
+                    <div>
+                      <span class="sh-mega__eyebrow">Botanical Crown Rituals</span>
+                      <h2 class="sh-mega__title">Hair Care Subcategories</h2>
+                    </div>
+                    <a href="category/hair-care.html" class="sh-mega__view-all">
+                      Open Hair Care Category Page &rarr;
+                    </a>
+                  </div>
+
+                  <div class="sh-mega__subcat-grid">
+                    <a href="category/hair-serum.html" class="sh-subcat-card">
+                      <img src="image/Serum Collection/1.png" alt="Hair Serum" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Hair Serum</span>
+                        <span class="sh-subcat-card__meta">Rosemary Growth &amp; Anti-Frizz &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/hair-oil.html" class="sh-subcat-card">
+                      <img src="image/Hari Oil/Greenlake Herbal Hair Oil Botanical Showcase_01.png" alt="Hair Oil" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Hair Oil</span>
+                        <span class="sh-subcat-card__meta">Herbal Hair Oil &amp; Veppalai Oil &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-7.html" class="sh-subcat-card">
+                      <img src="image/Shampoo Collection/Hibiscus Shampoo Botanical Display_04.png" alt="Herbal Shampoo" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Herbal Shampoos</span>
+                        <span class="sh-subcat-card__meta">Bhringraj, Hibiscus, Rice Milk &amp; Aloe &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-13.html" class="sh-subcat-card">
+                      <img src="image/hairdye/Greenhido Herbal Hair Dye Pouch.png" alt="Hair Dye" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Hair Dye</span>
+                        <span class="sh-subcat-card__meta">Natural Henna, Amla &amp; Hibiscus &rarr;</span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- 4. Skin Care -->
+            <li class="sh-nav__item" data-dropdown="skincare" role="none">
+              <a href="category/skin-care.html" class="sh-nav__link" aria-expanded="false" aria-haspopup="true" aria-controls="shMegaSkinCare" role="menuitem">
+                <span>Skin Care</span>
+                <svg class="sh-nav__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </a>
+
+              <div id="shMegaSkinCare" class="sh-mega" role="region" aria-label="Skin Care Subcategories" aria-hidden="true">
+                <div class="sh-mega__panel">
+                  <div class="sh-mega__header">
+                    <div>
+                      <span class="sh-mega__eyebrow">Pure Botanical Body &amp; Bath Rituals</span>
+                      <h2 class="sh-mega__title">Skin Care Subcategories</h2>
+                    </div>
+                    <a href="category/skin-care.html" class="sh-mega__view-all">
+                      Open Skin Care Category Page &rarr;
+                    </a>
+                  </div>
+
+                  <div class="sh-mega__subcat-grid">
+                    <a href="category/category-2.html" class="sh-subcat-card">
+                      <img src="image/Soap/6.png" alt="Handmade Soap" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Handmade Soaps</span>
+                        <span class="sh-subcat-card__meta">16 Artisanal Herbal Soaps &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-11.html" class="sh-subcat-card">
+                      <img src="image/Body Lotion/Papaya Body Lotion Botanical Glow_01.png" alt="Body Lotion" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Body Lotion</span>
+                        <span class="sh-subcat-card__meta">Papaya Deep Moisture Lotion &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/kuliyal-podi.html" class="sh-subcat-card">
+                      <img src="image/Face Pack Collection/Organic Turmeric Face Pack Pouch_02.png" alt="Herbal Bath Powder" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Herbal Bath Powder</span>
+                        <span class="sh-subcat-card__meta">Traditional Kuliyal Podi &rarr;</span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- 5. Face Care -->
+            <li class="sh-nav__item" data-dropdown="facecare" role="none">
+              <a href="category/face-care.html" class="sh-nav__link" aria-expanded="false" aria-haspopup="true" aria-controls="shMegaFaceCare" role="menuitem">
+                <span>Face Care</span>
+                <svg class="sh-nav__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </a>
+
+              <div id="shMegaFaceCare" class="sh-mega" role="region" aria-label="Face Care Subcategories" aria-hidden="true">
+                <div class="sh-mega__panel">
+                  <div class="sh-mega__header">
+                    <div>
+                      <span class="sh-mega__eyebrow">Complete Facial Apothecary</span>
+                      <h2 class="sh-mega__title">Face Care Subcategories</h2>
+                    </div>
+                    <a href="category/face-care.html" class="sh-mega__view-all">
+                      Open Face Care Category Page &rarr;
+                    </a>
+                  </div>
+
+                  <div class="sh-mega__subcat-grid sh-mega__subcat-grid--face">
+                    <a href="category/face-serum.html" class="sh-subcat-card">
+                      <img src="image/Serum Collection/2.png" alt="Face Serum" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Face Serums</span>
+                        <span class="sh-subcat-card__meta">Arbutin, Niacinamide, Red Wine &amp; Kumkumadi &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-3.html" class="sh-subcat-card">
+                      <img src="image/Cream/Manjistha Cream Herbal Skincare Display_03.png" alt="Face Cream" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Face Creams</span>
+                        <span class="sh-subcat-card__meta">Manjistha Day &amp; Kojic Night Cream &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-4.html" class="sh-subcat-card">
+                      <img src="image/all_cat_banner/Aloe Vera Freshness Skincare Ad_10.png" alt="Face Wash Gel" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Face Wash Gel</span>
+                        <span class="sh-subcat-card__meta">Manjistha, Red Wine, Aloe &amp; Charcoal &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-5.html" class="sh-subcat-card">
+                      <img src="image/Face Gel Collection/Saffron Fresh Face Gel Botanical Still Life_01.png" alt="Face Gel" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Face Gels</span>
+                        <span class="sh-subcat-card__meta">Saffron, Red Wine, Aloe, Manjistha &amp; Acne &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-8.html" class="sh-subcat-card">
+                      <img src="image/Face Toner Collection/Rose Toner in a Blooming Garden_02.png" alt="Face Toner" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Face Toner</span>
+                        <span class="sh-subcat-card__meta">Rose &amp; Lavender Hydrosol Toners &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-9.html" class="sh-subcat-card">
+                      <img src="image/Moisturizer Collection/Greenlake Ceramide Moisturizer Botanical Still Life_01.png" alt="Face Moisturizer" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Face Moisturizer</span>
+                        <span class="sh-subcat-card__meta">Ceramide Barrier Moisturizer &rarr;</span>
+                      </div>
+                    </a>
+
+                    <a href="category/category-10.html" class="sh-subcat-card">
+                      <img src="image/Face Pack Collection/Organic Detan Pack Spa Display_01.png" alt="Face Pack" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Face Pack</span>
+                        <span class="sh-subcat-card__meta">Skin Brightening &amp; Organic Detan Pack &rarr;</span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- 6. Lip Care -->
+            <li class="sh-nav__item" data-dropdown="lipcare" role="none">
+              <a href="category/lip-care.html" class="sh-nav__link" aria-expanded="false" aria-haspopup="true" aria-controls="shMegaLipCare" role="menuitem">
+                <span>Lip Care</span>
+                <svg class="sh-nav__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </a>
+
+              <div id="shMegaLipCare" class="sh-mega" role="region" aria-label="Lip Care Subcategories" aria-hidden="true">
+                <div class="sh-mega__panel">
+                  <div class="sh-mega__header">
+                    <div>
+                      <span class="sh-mega__eyebrow">Nourishing Botanical Lip Rituals</span>
+                      <h2 class="sh-mega__title">Lip Care Subcategories</h2>
+                    </div>
+                    <a href="category/lip-care.html" class="sh-mega__view-all">
+                      Open Lip Care Category Page &rarr;
+                    </a>
+                  </div>
+
+                  <div class="sh-mega__subcat-grid">
+                    <a href="category/category-6.html" class="sh-subcat-card">
+                      <img src="image/Lip Balm/1.png" alt="Lip Balm Collection" class="sh-subcat-card__thumb" loading="lazy" />
+                      <div class="sh-subcat-card__info">
+                        <span class="sh-subcat-card__name">Lip Balm</span>
+                        <span class="sh-subcat-card__meta">Strawberry, Beetroot &amp; Vanilla Lip Balms &rarr;</span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- 7. Order Tracking -->
+            <li class="sh-nav__item" role="none">
+              <a href="my-order-tracking.html" class="sh-nav__link" role="menuitem">
+                Order Tracking
+              </a>
+            </li>
+          </ul>
+          <span class="sh-nav__indicator" aria-hidden="true"></span>
+        </nav>
+
+        <div class="sh-actions">
+          <button type="button" class="sh-action-btn" data-sh-open-search aria-label="Search products (Ctrl+K)">
+            <svg class="sh-action-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="11" cy="11" r="7.5"></circle>
+              <path d="M16.5 16.5L21 21"></path>
+            </svg>
+            <span class="sh-action-btn__label">Search</span>
+            <kbd class="sh-action-btn__kbd">Ctrl K</kbd>
+          </button>
+
+          <button type="button" class="sh-action-btn sh-action-btn--primary" data-sh-open-cart aria-label="View the Bag / Open shopping bag">
+            <svg class="sh-action-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+              <path d="M3 6h18"></path>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span class="sh-action-btn__label">VIEW THE BAG</span>
+            <span id="shCartCountBadge" class="sh-action-btn__badge">0</span>
+          </button>
+
+          <button type="button" id="shHamburgerBtn" class="sh-hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="shMobileDrawer">
+            <span class="sh-hamburger__box" aria-hidden="true">
+              <span class="sh-hamburger__line"></span>
+              <span class="sh-hamburger__line"></span>
+              <span class="sh-hamburger__line"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Instant Search Modal Overlay -->
+  <div id="shSearchModal" class="sh-search-modal" role="dialog" aria-modal="true" aria-labelledby="shSearchModalTitle" aria-hidden="true">
+    <div class="sh-search-modal__dialog">
+      <div class="sh-search-modal__bar">
+        <svg class="sh-action-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7.5"></circle>
+          <path d="M16.5 16.5L21 21"></path>
+        </svg>
+        <input
+          type="search"
+          id="shSearchInput"
+          class="sh-search-modal__input"
+          placeholder="Search 42 handmade products, skin types (Oily, Dry, Sensitive), or concerns..."
+          aria-label="Search Shine and Happy products"
+          autocomplete="off"
+        />
+        <button type="button" id="shSearchCloseBtn" class="sh-search-modal__close" aria-label="Close search">
+          ESC
+        </button>
+      </div>
+      <div class="sh-search-modal__body">
+        <span id="shSearchModalTitle" class="sh-mega__eyebrow">Popular Botanical Searches</span>
+        <div class="sh-search-modal__chips">
+          <button type="button" class="sh-search-chip" data-sh-search-chip="Sensitive">✓ Sensitive Skin Safe Soaps</button>
+          <button type="button" class="sh-search-chip" data-sh-search-chip="Manjistha">Manjistha Glow</button>
+          <button type="button" class="sh-search-chip" data-sh-search-chip="Goat Milk">Goat Milk Soaps</button>
+          <button type="button" class="sh-search-chip" data-sh-search-chip="Serum">15ml Face &amp; Hair Serums</button>
+          <button type="button" class="sh-search-chip" data-sh-search-chip="Red Wine">Red Wine Anti-Aging</button>
+          <button type="button" class="sh-search-chip" data-sh-search-chip="Shampoo">Herbal Shampoos</button>
+        </div>
+        <div id="shSearchResults" class="sh-search-results"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Slide-In Navigation Drawer -->
+  <div id="shMobileBackdrop" class="sh-mobile-backdrop" aria-hidden="true"></div>
+  <aside id="shMobileDrawer" class="sh-mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu" aria-hidden="true">
+    <div class="sh-mobile-drawer__header">
+      <div class="sh-brand">
+        <div class="sh-brand__logo-wrap">
+          <img src="image/logo/logo.jpeg" alt="Shine and Happy Logo" class="sh-brand__logo" />
+        </div>
+        <div class="sh-brand__text">
+          <img src="image/logo/logo_text.png" alt="Shine and Happy - உங்கள் அழகின் அடையாளம்" class="sh-brand__text-img" width="160" height="60" />
+        </div>
+      </div>
+      <button type="button" id="shMobileCloseBtn" class="sh-mobile-drawer__close" aria-label="Close mobile menu">
+        &#10005;
+      </button>
+    </div>
+
+    <div class="sh-mobile-drawer__body">
+      <div class="sh-mobile-accordion is-open">
+        <button type="button" class="sh-mobile-accordion__trigger" aria-expanded="true">
+          <span>12 Product Collections</span>
+          <span>&#9662;</span>
+        </button>
+        <div class="sh-mobile-accordion__panel">
+          <div class="sh-mobile-accordion__inner">
+            <ul class="sh-mobile-sublist">
+              <li><a href="#catalog-section" class="sh-mobile-sublink" data-sh-filter-type="category" data-sh-filter-value="Soap"><span>1. Soap Collection</span><span>16 items</span></a></li>
+              <li><a href="#catalog-section" class="sh-mobile-sublink" data-sh-filter-type="category" data-sh-filter-value="Serum Collection"><span>2. Serum &amp; Oil Collection</span><span>5 items</span></a></li>
+              <li><a href="#catalog-section" class="sh-mobile-sublink" data-sh-filter-type="category" data-sh-filter-value="Hari Oil"><span>3. Hair &amp; Bathing Care</span><span>4 items</span></a></li>
+              <li><a href="#catalog-section" class="sh-mobile-sublink" data-sh-filter-type="category" data-sh-filter-value="Shampoo Collection"><span>4. Shampoo Collection</span><span>4 items</span></a></li>
+              <li><a href="#catalog-section" class="sh-mobile-sublink" data-sh-filter-type="category" data-sh-filter-value="Face Wash Gel"><span>5. Face Wash Gel</span><span>4 items</span></a></li>
+              <li><a href="#catalog-section" class="sh-mobile-sublink" data-sh-filter-type="category" data-sh-filter-value="Face Gel Collection"><span>6. Face Gel Collection</span><span>5 items</span></a></li>
+              <li><a href="#catalog-section" class="sh-mobile-sublink" data-sh-filter-type="category" data-sh-filter-value="Cream"><span>7. Face Cream Collection</span><span>3 items</span></a></li>
+              <li><a href="#catalog-section" class="sh-mobile-sublink" data-sh-filter-type="category" data-sh-filter-value="Face Toner Collection"><span>8. Face Toner Collection</span><span>2 items</span></a></li>
+              <li><a href="#catalog-section" class="sh-mobile-sublink" data-sh-filter-type="category" data-sh-filter-value="Moisturizer Collection"><span>9. Moisturizer Collection</span><span>1 item</span></a></li>
+              <li><a href="#catalog-section" class="sh-mobile-sublink" data-sh-filter-type="category" data-sh-filter-value="Face Pack Collection"><span>10. Face Pack Collection</span><span>2 items</span></a></li>
+              <li><a href="#catalog-section" class="sh-mobile-sublink" data-sh-filter-type="category" data-sh-filter-value="Body Lotion"><span>11. Body Lotion</span><span>1 item</span></a></li>
+              <li><a href="#catalog-section" class="sh-mobile-sublink" data-sh-filter-type="category" data-sh-filter-value="Lip Balm"><span>12. Lip Balm Collection</span><span>3 items</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="sh-mobile-accordion">
+        <button type="button" class="sh-mobile-accordion__trigger" aria-expanded="false">
+          <span>Shop by Skin Type</span>
+          <span>&#9662;</span>
+        </button>
+        <div class="sh-mobile-accordion__panel">
+          <div class="sh-mobile-accordion__inner">
+            <ul class="sh-mobile-sublist">
+              <li><a href="#catalog-section" class="sh-mobile-sublink" data-sh-filter-type="skintype" data-sh-filter-value="Oily"><span>Oily Skin Type</span><span>25 Products</span></a></li>
+              <li><a href="#catalog-section" class="sh-mobile-sublink" data-sh-filter-type="skintype" data-sh-filter-value="Dry"><span>Dry Skin Type</span><span>27 Products</span></a></li>
+              <li><a href="#catalog-section" class="sh-mobile-sublink" data-sh-filter-type="skintype" data-sh-filter-value="Normal"><span>Normal Skin Type</span><span>28 Products</span></a></li>
+              <li><a href="#catalog-section" class="sh-mobile-sublink" data-sh-filter-type="skintype" data-sh-filter-value="Sensitive"><span>✓ Suitable for Sensitive Skin</span><span>6 Approved Soaps</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sh-mobile-drawer__footer">
+      <button type="button" class="sh-skintype-card__cta" data-sh-open-tracking>
+        <span>Pincode Shipping &amp; Order Tracker</span>
+        <span>&rarr;</span>
+      </button>
+      <a href="https://wa.me/919487281913" target="_blank" rel="noopener noreferrer" class="sh-skintype-card__cta">
+        <span>Official WhatsApp Support (9487281913)</span>
+        <span>&rarr;</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ========================================================================
+       MAIN LANDING PAGE CONTENT
+       ======================================================================== -->
+  <main id="main-content">
+    <!-- ======================================================================
+         REFERENCE BRAND SHOWCASE BANNER (#sh-brand-banner)
+         Original Logo (logo.jpeg) + Original Crest Text (logo_text.png)
+         ====================================================================== -->
+
+
+    <!-- ======================================================================
+         SECTION 1: HERO SECTION (#hero)
+         Warm Botanical Gradient + Travertine Stone Plinth + [data-slot="hero"]
+         ====================================================================== -->
+    <section id="hero" aria-label="Greenlake Naturals Hero Showcase">
+      <div id="shHeroBgFx" class="sh-hero-bg-fx" aria-hidden="true"></div>
+      <div class="sh-container">
+        <div class="gn-hero__grid">
+          <!-- Left Column -->
+          <div class="gn-hero__content">
+            <div class="gn-hero__badge">
+              <span class="gn-hero__badge-dot" aria-hidden="true"></span>
+              <span>NATURAL &middot; SAFE &middot; EFFECTIVE</span>
+            </div>
+
+            <h1 class="gn-hero__title">The Glow Naturally, <em>Live Beautiful</em></h1>
+
+            <p class="gn-hero__desc">
+              Handcrafted at <strong>Greenlake Naturals (Shine AND Happy)</strong> with Ayurveda-inspired herbs, cold-pressed botanical oils, and pure floral extracts. Scroll down to watch our signature creation glide from the travertine pedestal into our Best Sellers collection.
+            </p>
+
+            <!-- Feature Pills -->
+            <div class="gn-hero__pills">
+              <span class="gn-feature-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+                Ayurveda-Inspired
+              </span>
+              <span class="gn-feature-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                </svg>
+                Cold-Pressed Oils
+              </span>
+              <span class="gn-feature-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+                </svg>
+                Toxin-Free Care
+              </span>
+            </div>
+
+            <!-- Hero CTAs -->
+            <div class="gn-hero__ctas">
+              <a href="#best-sellers" class="gn-btn-primary">
+                <span>SHOP NOW</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="category/best-sale.html" class="gn-btn-secondary">
+                EXPLORE PRODUCTS
+              </a>
+            </div>
+
+            <!-- Live Hero Plinth Product Switcher -->
+            <div class="gn-hero__switcher" aria-label="Switch Active Plinth Product">
+              <div class="gn-hero__switcher-info">
+                <span id="gnHeroProductCat" class="gn-hero__switcher-label">Artisanal Glow Soap • 100 g</span>
+                <span id="gnHeroProductName" class="gn-hero__switcher-name">Manjistha Soap — ₹70</span>
+              </div>
+              <div class="gn-hero__switcher-controls">
+                <button type="button" id="gnHeroPrevBtn" class="gn-hero__nav-btn" aria-label="Previous Best Seller on Plinth">
+                  &#8592;
+                </button>
+                <button type="button" id="gnHeroNextBtn" class="gn-hero__nav-btn" aria-label="Next Best Seller on Plinth">
+                  &#8594;
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Travertine Stone Plinth + [data-slot="hero"] + Botanical Seal -->
+          <div class="gn-hero__stage">
+            <div class="gn-plinth-aura" aria-hidden="true"></div>
+
+            <!-- Rotating "100% NATURAL CARE" Seal -->
+            <div class="gn-natural-seal" aria-label="100% Natural Care Certified">
+              <svg class="gn-natural-seal__ring" viewBox="0 0 120 120" aria-hidden="true">
+                <defs>
+                  <path id="gnSealCirclePath" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+                </defs>
+                <text fill="#174432" font-size="9.2" font-weight="700" letter-spacing="2.5">
+                  <textPath href="#gnSealCirclePath">
+           🌿 100% NATURAL PRODUCTS | Shine & Happy ✨
+                  </textPath>
+                </text>
+              </svg>
+              <div class="gn-natural-seal__center" aria-hidden="true">
+                <img src="image/logo/logo.jpeg" alt="Shine &amp; Happy Logo" class="gn-natural-seal__logo" />
+              </div>
+            </div>
+
+            <!-- HERO PRODUCT SLOT ([data-slot="hero"]) Sitting Directly on Top of the Plinth -->
+            <div class="gn-hero__slot" data-slot="hero">
+              <img
+                id="heroSlotGhostImg"
+                src="image/redesign/5-manjistha-soap.png"
+                alt="Active Hero Product"
+                class="gn-hero__slot-img"
+              />
+            </div>
+
+            <!-- Travertine / Stone Pedestal Plinth -->
+            <div class="gn-plinth" aria-hidden="true">
+              <div class="gn-plinth__top"></div>
+              <div class="gn-plinth__body"></div>
+              
+            </div>
+
+            <!-- Hero Product Pagination Dots -->
+            <div id="gnHeroDots" class="gn-hero__dots" aria-label="Select Best Seller Product"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 2: OUR BEST SELLERS (#best-sellers)
+         Arched Fan Carousel + Destination Slot [data-slot="bestseller"]
+         ====================================================================== -->
+    <section id="best-sellers" aria-labelledby="bestSellersHeading">
+      <div class="bsfx" aria-hidden="true"><span class="bsfx__halo"></span><span class="bsfx__rays"></span><svg class="bsfx__arc" viewBox="0 0 1300 520"><defs><linearGradient id="bsfxArcGrad" x1="0" x2="1"><stop offset="0" stop-color="#f3d27a" stop-opacity="0"/><stop offset=".5" stop-color="#f3d27a"/><stop offset="1" stop-color="#2b7a5b" stop-opacity="0"/></linearGradient></defs><path class="base" d="M40 470 Q650 -110 1260 470"/><path class="glow" d="M40 470 Q650 -110 1260 470"/><path class="glow glow2" d="M40 470 Q650 -110 1260 470"/></svg><span class="bsfx__b bsfx__b--1"></span><span class="bsfx__b bsfx__b--2"></span><span class="bsfx__b bsfx__b--3"></span><span class="bsfx__b bsfx__b--4"></span><span class="bsfx__pt" style="left:8%;animation-duration:14s;animation-delay:-2s"></span><span class="bsfx__pt" style="left:22%;animation-duration:18s;animation-delay:-9s"></span><span class="bsfx__pt" style="left:36%;animation-duration:16s;animation-delay:-5s"></span><span class="bsfx__pt" style="left:55%;animation-duration:20s;animation-delay:-12s"></span><span class="bsfx__pt" style="left:68%;animation-duration:15s;animation-delay:-3s"></span><span class="bsfx__pt" style="left:80%;animation-duration:19s;animation-delay:-7s"></span><span class="bsfx__pt" style="left:92%;animation-duration:17s;animation-delay:-14s"></span><span class="bsfx__pt" style="left:46%;animation-duration:22s;animation-delay:-10s"></span><span class="bsfx__s" style="left:14%;top:30%;animation-delay:0s"></span><span class="bsfx__s" style="left:30%;top:16%;animation-delay:1.1s"></span><span class="bsfx__s" style="left:70%;top:20%;animation-delay:2.2s"></span><span class="bsfx__s" style="left:86%;top:44%;animation-delay:0.6s"></span><span class="bsfx__s" style="left:12%;top:62%;animation-delay:1.7s"></span><span class="bsfx__s" style="left:60%;top:10%;animation-delay:2.8s"></span><span class="bsfx__s" style="left:90%;top:82%;animation-delay:1.3s"></span><span class="bsfx__s" style="left:40%;top:88%;animation-delay:0.4s"></span></div>
+      <div class="sh-container">
+        <div class="gn-bestsellers__header">
+          <span class="gn-bestsellers__eyebrow">Handpicked Customer Favorites</span>
+          <h2 id="bestSellersHeading" class="gn-bestsellers__title">Our Best Sellers</h2>
+          <p class="gn-bestsellers__subtitle">
+            Shop our best selling green lake natural products sold through Shine And Happy.
+          </p>
+        </div>
+
+        <!-- Arched Fan Carousel Stage (8 Best Seller Cards Dynamically Rendered) -->
+        <div id="gnArcStage" class="gn-arc-stage" role="region" aria-label="Our Best Sellers Arched Carousel"></div>
+
+        <!-- Circular < and > Navigation + Pagination Dots -->
+        <div class="gn-bestsellers__controls">
+          <button type="button" id="gnArcPrevBtn" class="gn-arc-nav-btn" aria-label="Previous Best Seller">
+            &#8592;
+          </button>
+          <div id="gnArcDots" class="gn-arc-dots" role="tablist" aria-label="Best Seller Slides"></div>
+          <button type="button" id="gnArcNextBtn" class="gn-arc-nav-btn" aria-label="Next Best Seller">
+            &#8594;
+          </button>
+        </div>
+
+        <div class="gn-bestsellers__footer">
+          <a href="./category/best-sale.html" class="gn-btn-secondary">
+            VIEW ALL PRODUCTS &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+      <!-- ======================================================================
+         AI SKIN INSIGHTS FEATURE SECTION (#skin-insights-section)
+         Standalone AI Skin Analysis Showcase (Integrated Above Customer Love)
+         ====================================================================== -->
+    <section id="skin-insights-section" class="sx" aria-labelledby="siHeadingTitle">
+      <div class="sx-bg" aria-hidden="true"><span class="sx-aurora"></span><span class="sx-aurora sx-aurora--2"></span><span class="sx-grid-bg"></span><span class="sx-orb sx-orb--1"></span><span class="sx-orb sx-orb--2"></span><span class="sx-orb sx-orb--3"></span><span class="sx-orb sx-orb--4"></span><svg class="sx-ribbons" viewBox="0 0 1440 800" preserveAspectRatio="none"><defs><linearGradient id="sxRg1" x1="0" x2="1"><stop offset="0" stop-color="#c9a04a" stop-opacity="0"/><stop offset=".5" stop-color="#c9a04a" stop-opacity=".9"/><stop offset="1" stop-color="#2f9e72" stop-opacity="0"/></linearGradient><linearGradient id="sxRg2" x1="0" x2="1"><stop offset="0" stop-color="#2f9e72" stop-opacity="0"/><stop offset=".5" stop-color="#8fd6b2" stop-opacity=".9"/><stop offset="1" stop-color="#e89a78" stop-opacity="0"/></linearGradient></defs><path class="r1" d="M-50 560 C 260 420, 520 700, 820 520 S 1300 360, 1500 470"/><path class="r2" d="M-50 620 C 300 520, 560 760, 860 600 S 1280 460, 1500 560"/><path class="r3" d="M-50 200 C 240 120, 520 320, 760 200 S 1200 80, 1500 180"/></svg><span class="sx-star" style="--x:12%;--y:22%;--d:0s"></span><span class="sx-star" style="--x:28%;--y:70%;--d:1.2s"></span><span class="sx-star" style="--x:44%;--y:30%;--d:2.1s"></span><span class="sx-star" style="--x:58%;--y:82%;--d:0.6s"></span><span class="sx-star" style="--x:72%;--y:18%;--d:1.7s"></span><span class="sx-star" style="--x:88%;--y:58%;--d:2.6s"></span><span class="sx-star" style="--x:36%;--y:48%;--d:3.1s"></span><span class="sx-star" style="--x:64%;--y:40%;--d:0.9s"></span><span class="sx-star" style="--x:6%;--y:86%;--d:2.3s"></span><span class="sx-star" style="--x:94%;--y:30%;--d:1.4s"></span><span class="sx-beam"></span><span class="sx-beam sx-beam--2"></span><svg class="sx-wave" viewBox="0 0 1440 320" preserveAspectRatio="none"><path d="M0,224L80,213C160,203,320,181,480,186.7C640,192,800,224,960,218.7C1120,213,1280,171,1360,149.3L1440,128L1440,320L0,320Z"/></svg><svg class="sx-leafbg sx-leafbg--1" viewBox="0 0 64 64"><path d="M8 56C8 26 28 8 58 6c-2 30-22 50-50 50z"/><path d="M10 54C26 40 40 26 54 10" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="2"/></svg><svg class="sx-leafbg sx-leafbg--2" viewBox="0 0 64 64"><path d="M8 56C8 26 28 8 58 6c-2 30-22 50-50 50z"/><path d="M10 54C26 40 40 26 54 10" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="2"/></svg><svg class="sx-leafbg sx-leafbg--3" viewBox="0 0 64 64"><path d="M8 56C8 26 28 8 58 6c-2 30-22 50-50 50z"/></svg><span class="sx-p" style="--x:6%;--s:6px;--t:14s;--dl:-2s"></span><span class="sx-p" style="--x:14%;--s:10px;--t:18s;--dl:-9s"></span><span class="sx-p" style="--x:23%;--s:5px;--t:12s;--dl:-4s"></span><span class="sx-p" style="--x:31%;--s:8px;--t:16s;--dl:-11s"></span><span class="sx-p" style="--x:42%;--s:4px;--t:13s;--dl:-6s"></span><span class="sx-p" style="--x:51%;--s:9px;--t:19s;--dl:-1s"></span><span class="sx-p" style="--x:60%;--s:5px;--t:15s;--dl:-8s"></span><span class="sx-p" style="--x:68%;--s:7px;--t:17s;--dl:-13s"></span><span class="sx-p" style="--x:76%;--s:4px;--t:12s;--dl:-3s"></span><span class="sx-p" style="--x:84%;--s:10px;--t:20s;--dl:-10s"></span><span class="sx-p" style="--x:91%;--s:6px;--t:14s;--dl:-7s"></span><span class="sx-p" style="--x:97%;--s:5px;--t:16s;--dl:-12s"></span></div>
+
+      <div class="sx-wrap">
+        <!-- Left: copy + concern cards -->
+        <div class="sx-copy">
+          <span class="sx-badge sx-rv">
+            <span class="sx-badge__dot" aria-hidden="true"></span>
+            AI Powered &middot; Healthy Skin, Happy You
+          </span>
+          <h2 id="siHeadingTitle" class="sx-title sx-rv">
+            Skin <em>Insights</em>
+          </h2>
+          <p class="sx-sub sx-rv">Know your skin health, using AI.</p>
+          <p class="sx-desc sx-rv">Discover personalized care, identify concerns and build a routine made for you &mdash; with 100% handmade, chemical-free products.</p>
+
+          <div class="sx-actions sx-rv">
+            <a href="shop-by-concern.html" class="sx-cta" data-sx-quiz>
+              <span>Try Now &mdash; It&rsquo;s Free</span>
+              <span class="sx-cta__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+          </div>
+
+          <p class="sx-note sx-rv">For skincare product recommendations only; not a medical diagnosis.</p>
+        </div>
+
+        <!-- Right: scan visual -->
+        <div class="sx-visual sx-rv">
+          <div class="sx-ring" aria-hidden="true"></div>
+          <div class="sx-frame">
+            <img src="image/ai-skin-insights/skin-concerns-portrait.jpg" alt="AI skin analysis of a woman's face showing common skin and hair concerns" loading="lazy" />
+            <div class="sx-fx" aria-hidden="true">
+              <span class="sx-fx__i sx-fx--acne is-on" data-sx-fx="0" style="--x:34%;--y:49%"><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="sx-fx__i sx-fx--tan" data-sx-fx="1" style="--x:57%;--y:25%"></span>
+              <svg class="sx-fx__i sx-fx--lines" data-sx-fx="2" style="--x:27%;--y:37%" viewBox="0 0 60 40"><path d="M50 8 C38 10 26 14 14 6"/><path d="M52 18 C38 18 24 20 8 16"/><path d="M50 28 C38 26 26 28 14 34"/></svg>
+              <span class="sx-fx__i sx-fx--pig" data-sx-fx="3" style="--x:60%;--y:44%"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="sx-fx__i sx-fx--red" data-sx-fx="4" style="--x:45%;--y:61%"></span>
+              <span class="sx-fx__i sx-fx--hair" data-sx-fx="5" style="--x:61%;--y:16%"><i></i><i></i><i></i><i></i><i></i></span>
+            </div>
+            <span class="sx-scan" aria-hidden="true"></span>
+          </div>
+
+          <div class="sx-spots" data-sx-spots>
+            <a href="shop-by-concern.html?concern=oil-control-acne" class="sx-spot sx-spot--l is-on" style="--x:34%;--y:49%;--c:#e07a5f" data-sx-spot="0">
+              <span class="sx-spot__dot" aria-hidden="true"></span>
+              <span class="sx-spot__line" aria-hidden="true"></span>
+              <span class="sx-spot__card"><span class="sx-spot__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7S6 9 6 14a6 6 0 0 0 12 0c0-5-6-11.3-6-11.3z"/></svg></span><span class="sx-spot__t"><small>Concern 1/6</small><b>Oil Control</b><em>&amp; Acne Care</em></span></span>
+            </a>
+            <a href="shop-by-concern.html?concern=tan-removal-sun-protection" class="sx-spot sx-spot--r" style="--x:57%;--y:25%;--c:#e9a23b" data-sx-spot="1">
+              <span class="sx-spot__dot" aria-hidden="true"></span>
+              <span class="sx-spot__line" aria-hidden="true"></span>
+              <span class="sx-spot__card"><span class="sx-spot__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span><span class="sx-spot__t"><small>Concern 2/6</small><b>Tan Removal</b><em>&amp; Sun Shield</em></span></span>
+            </a>
+            <a href="shop-by-concern.html?concern=anti-aging-wrinkles" class="sx-spot sx-spot--l" style="--x:27%;--y:37%;--c:#8b6fd6" data-sx-spot="2">
+              <span class="sx-spot__dot" aria-hidden="true"></span>
+              <span class="sx-spot__line" aria-hidden="true"></span>
+              <span class="sx-spot__card"><span class="sx-spot__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"/></svg></span><span class="sx-spot__t"><small>Concern 3/6</small><b>Anti-Aging</b><em>&amp; Fine Lines</em></span></span>
+            </a>
+            <a href="shop-by-concern.html?concern=pigmentation-dark-spots" class="sx-spot sx-spot--r" style="--x:60%;--y:44%;--c:#b5651d" data-sx-spot="3">
+              <span class="sx-spot__dot" aria-hidden="true"></span>
+              <span class="sx-spot__line" aria-hidden="true"></span>
+              <span class="sx-spot__card"><span class="sx-spot__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="9" r="2.2"/><circle cx="15.5" cy="7.5" r="1.4"/><circle cx="14" cy="15" r="2.8"/><circle cx="7" cy="16.5" r="1.2"/></svg></span><span class="sx-spot__t"><small>Concern 4/6</small><b>Pigmentation</b><em>&amp; Dark Spots</em></span></span>
+            </a>
+            <a href="shop-by-concern.html?concern=skin-allergies-sensitive-care" class="sx-spot sx-spot--l" style="--x:45%;--y:61%;--c:#2f9e72" data-sx-spot="4">
+              <span class="sx-spot__dot" aria-hidden="true"></span>
+              <span class="sx-spot__line" aria-hidden="true"></span>
+              <span class="sx-spot__card"><span class="sx-spot__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span><span class="sx-spot__t"><small>Concern 5/6</small><b>Sensitive Skin</b><em>&amp; Allergies</em></span></span>
+            </a>
+            <a href="shop-by-concern.html?concern=hair-fall-growth-scalp" class="sx-spot sx-spot--r" style="--x:61%;--y:16%;--c:#1f6b4f" data-sx-spot="5">
+              <span class="sx-spot__dot" aria-hidden="true"></span>
+              <span class="sx-spot__line" aria-hidden="true"></span>
+              <span class="sx-spot__card"><span class="sx-spot__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg></span><span class="sx-spot__t"><small>Concern 6/6</small><b>Hair Fall</b><em>&amp; Scalp Care</em></span></span>
+            </a>
+          </div>
+          <div class="sx-steps" role="tablist" aria-label="Skin concerns"><button type="button" class="sx-step is-on" data-sx-step="0" aria-label="Oil Control"></button><button type="button" class="sx-step" data-sx-step="1" aria-label="Tan Removal"></button><button type="button" class="sx-step" data-sx-step="2" aria-label="Anti-Aging"></button><button type="button" class="sx-step" data-sx-step="3" aria-label="Pigmentation"></button><button type="button" class="sx-step" data-sx-step="4" aria-label="Sensitive Skin"></button><button type="button" class="sx-step" data-sx-step="5" aria-label="Hair Fall"></button></div>
+
+          <div class="sx-report" aria-hidden="true">
+            <div class="sx-report__head"><span class="sx-live"></span>AI Skin Scan<em>Live</em></div>
+            <div class="sx-bar"><span>Hydration</span><i style="--v:82%"></i><b>82%</b></div>
+            <div class="sx-bar"><span>Oil balance</span><i style="--v:64%"></i><b>64%</b></div>
+            <div class="sx-bar"><span>Glow</span><i style="--v:91%"></i><b>91%</b></div>
+          </div>
+
+          <div class="sx-chipwrap" data-sx-chip>
+            <button type="button" class="sx-chip" aria-expanded="false" aria-controls="sxChipMenu">
+              <span class="sx-chip__ic" aria-hidden="true">&#10003;</span>
+              <span><b>Healthy skin</b><small>Tap to explore care &#9662;</small></span>
+            </button>
+            <div class="sx-chipmenu" id="sxChipMenu" role="menu">
+              <p>Shop by concern</p>
+              <a href="shop-by-concern.html?concern=oil-control-acne" style="--c:#e07a5f;--i:0"><span>💧</span><b>Oil Control &amp; Acne Care</b><i>&rarr;</i></a>
+              <a href="shop-by-concern.html?concern=tan-removal-sun-protection" style="--c:#e9a23b;--i:1"><span>☀️</span><b>Tan Removal &amp; Sun Shield</b><i>&rarr;</i></a>
+              <a href="shop-by-concern.html?concern=anti-aging-wrinkles" style="--c:#8b6fd6;--i:2"><span>✨</span><b>Anti-Aging &amp; Fine Lines</b><i>&rarr;</i></a>
+              <a href="shop-by-concern.html?concern=pigmentation-dark-spots" style="--c:#b5651d;--i:3"><span>🌗</span><b>Pigmentation &amp; Dark Spots</b><i>&rarr;</i></a>
+              <a href="shop-by-concern.html?concern=skin-allergies-sensitive-care" style="--c:#2f9e72;--i:4"><span>🛡️</span><b>Sensitive Skin &amp; Allergies</b><i>&rarr;</i></a>
+              <a href="shop-by-concern.html?concern=hair-fall-growth-scalp" style="--c:#1f6b4f;--i:5"><span>🌿</span><b>Hair Fall &amp; Scalp Care</b><i>&rarr;</i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         1. CREATIVE BEAUTY CATEGORY EXPERIENCE (#creative-categories)
+         Sculptural Non-Rectangular Portals: Face Wash, Skincare, Glowy, Hair, Essentials
+         ====================================================================== -->
+    <!-- 4. BEST SELLER PRODUCTS — 3D scroll scene (same as index2) -->
+    <section id="cxSection" class="cx" aria-label="Complete the Collection">
+      <div class="cx__sticky">
+        <canvas class="cx__canvas" aria-hidden="true"></canvas>
+        <div class="cx__head">
+          <h2>Our <em>Signature Collection</em></h2>
+        </div>
+        <div class="cx__viewport">
+          <div class="cx__world"><div class="cx__floor" aria-hidden="true"></div></div>
+        </div>
+        <div class="cx__panel" aria-live="polite">
+          <div class="cx__count" data-cx-count>01<small> / 14</small></div>
+          <div class="cx__info">
+            <small data-cx-cat></small>
+            <h3 data-cx-name></h3>
+            <div class="cx__price" data-cx-price></div>
+            <a class="cx__view" data-cx-view href="#">View details</a>
+          </div>
+          <button type="button" class="cx__add" data-cx-add><span>Add to Cart</span><b aria-hidden="true">+</b></button>
+          <div class="cx__bar"><i data-cx-bar></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="creative-categories" class="nx-cat-section" aria-labelledby="nxCatHeading">
+      <div class="nx-cat-ambient" aria-hidden="true"></div>
+      <div class="sh-container">
+        <div class="nx-section-header">
+          <span class="nx-eyebrow">01 / CURATED BOTANICAL WORLDS</span>
+          <h2 id="nxCatHeading" class="nx-headline">
+            Explore the Five Pillars of <em>Conscious Beauty</em>
+          </h2>
+          <p class="nx-subheadline">
+            Step beyond ordinary routines into sculptural, small-batch botanical formulations crafted for radiant skin and resilient hair.
+          </p>
+        </div>
+
+        <!-- Sculptural 5-Portal Asymmetric Mosaic (Zero Ordinary Rectangular Cards) -->
+        <div class="nx-portal-mosaic">
+          <!-- Portal 1: Face Wash (Tall Arch Dome Portal) -->
+          <article class="nx-portal nx-portal--arch" data-nx-tilt data-nx-reveal>
+            <div class="nx-portal__media">
+              <img src="image/all_cat_banner/Aloe Vera Freshness Skincare Ad_10.png" alt="Face Wash Collection" class="nx-portal__img" loading="lazy" />
+              <div class="nx-portal__veil"></div>
+              <span class="nx-portal__num">01</span>
+              <span class="nx-portal__pill">4 Sulphate-Free Gels</span>
+            </div>
+            <div class="nx-portal__content">
+              <h3 class="nx-portal__title">Face Wash</h3>
+              <p class="nx-portal__desc">Manjistha, Red Wine, Aloe Vera &amp; Activated Charcoal gel cleansers that purify pores without stripping natural moisture.</p>
+              <a href="./category/category-4.html" class="nx-portal__cta" data-filter-btn data-filter-type="category" data-filter-value="Face Wash Gel">
+                <span>Explore Face Wash</span>
+                <span class="nx-portal__arrow" aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Portal 2: Skincare (Circular Oculus Medallion Portal) -->
+          <article class="nx-portal nx-portal--oculus" data-nx-tilt data-nx-reveal>
+            <div class="nx-portal__media">
+              <img src="../image/Soap/6.png" alt="Skincare Rituals" class="nx-portal__img" loading="lazy" />
+              <div class="nx-portal__veil"></div>
+              <span class="nx-portal__num">02</span>
+              <span class="nx-portal__pill">Creams &bull; Toners &bull; Ceramides</span>
+            </div>
+            <div class="nx-portal__content">
+              <h3 class="nx-portal__title">Skincare</h3>
+              <p class="nx-portal__desc">Barrier-repair Ceramide Moisturizer, Rose &amp; Lavender hydrosol toners, and SPF 50+ botanical day protection.</p>
+              <a href="category/category-2.html" class="nx-portal__cta" data-filter-btn data-filter-type="category" data-filter-value="Cream">
+                <span>Explore Skincare</span>
+                <span class="nx-portal__arrow" aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Portal 3: Glowy Products (Sculpted Horizontal Capsule Portal) -->
+          <article class="nx-portal nx-portal--capsule" data-nx-tilt data-nx-reveal>
+            <div class="nx-portal__media">
+              <img src="image/banner/Green Herbal Serum Still Life_02.png" alt="Glowy Products Collection" class="nx-portal__img" loading="lazy" />
+              <div class="nx-portal__veil"></div>
+              <span class="nx-portal__num">03</span>
+              <span class="nx-portal__pill">Radiance Elixirs &amp; Gels</span>
+            </div>
+            <div class="nx-portal__content">
+              <h3 class="nx-portal__title">Glowy Products</h3>
+              <p class="nx-portal__desc">2% Alpha Arbutin, Kumkumadi Tailam, Saffron &amp; Red Wine antioxidant gels engineered for glass-skin luminosity.</p>
+              <a href="./category/category-12.html" class="nx-portal__cta" data-filter-btn data-filter-type="category" data-filter-value="Serum Collection">
+                <span>Unlock Radiance</span>
+                <span class="nx-portal__arrow" aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Portal 4: Hair Care (Asymmetric Leaf-Cut Portal) -->
+          <article class="nx-portal nx-portal--leaf" data-nx-tilt data-nx-reveal>
+            <div class="nx-portal__media">
+              <img src="image/all_cat_banner/Radiant Rice Milk Shampoo Spa Scene_07.png" alt="Rice Milk Shampoo — Hair Care Collection" class="nx-portal__img" loading="lazy" />
+              <div class="nx-portal__veil"></div>
+              <span class="nx-portal__num">04</span>
+              <span class="nx-portal__pill">Oils &bull; Shampoos &bull; Serums</span>
+            </div>
+            <div class="nx-portal__content">
+              <h3 class="nx-portal__title">Hair Care</h3>
+              <p class="nx-portal__desc">Cold-infused Bhringraj, Hibiscus, Rice Milk &amp; Veppalai scalp therapies for root strength and mirror shine.</p>
+              <a href="category/category-7.html" class="nx-portal__cta" data-filter-btn data-filter-type="category" data-filter-value="Shampoo Collection">
+                <span>Explore Hair Care</span>
+                <span class="nx-portal__arrow" aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Portal 5: Beauty Essentials (Curved Amphora Portal) -->
+          <article class="nx-portal nx-portal--amphora" data-nx-tilt data-nx-reveal>
+            <div class="nx-portal__media">
+              <img src="image/banner/Strawberry and Beetroot Lip Balm Flat Lay_05.png" alt="Beauty Essentials Collection" class="nx-portal__img" loading="lazy" />
+              <div class="nx-portal__veil"></div>
+              <span class="nx-portal__num">05</span>
+              <span class="nx-portal__pill">Soaps &bull; Lip Balms &bull; Bath</span>
+            </div>
+            <div class="nx-portal__content">
+              <h3 class="nx-portal__title">Beauty Essentials</h3>
+              <p class="nx-portal__desc">16 cold-processed artisanal soaps (including 6 Sensitive-Skin Approved bars), tinted lip balms &amp; Papaya Body Lotion.</p>
+              <a href="category/category-6.html
+" class="nx-portal__cta" data-filter-btn data-filter-type="category" data-filter-value="Soap">
+                <span>Shop Essentials</span>
+                <span class="nx-portal__arrow" aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SHOP BY CONCERN – TARGETED WELLNESS & BOTANICAL SOLUTIONS
+         9 Certified Skin & Hair Concerns from Developer Guide
+         ====================================================================== -->
+    <section id="shop-by-concern" class="gw-concern-section" aria-labelledby="gwConcernSectionTitle">
+      <div class="sh-container">
+        <div class="gw-concern-head" data-nx-reveal>
+          <span class="gw-concern-eyebrow">
+            <span aria-hidden="true">🌿</span>
+            TARGETED BOTANICAL CARE &bull; 9 WELLNESS CONCERNS
+          </span>
+          <h2 id="gwConcernSectionTitle" class="gw-concern-heading">
+            Shop by <em>Skin &amp; Hair Concern</em>
+          </h2>
+          <p class="gw-concern-subtitle">
+            Find precision-matched Ayurvedic and botanical remedies handcrafted to heal acne, fade hyperpigmentation, smooth fine lines, repair dryness, and stop hair fall.
+          </p>
+
+          <!-- Interactive Botanical Concern Filter Bar -->
+          <div class="gw-concern-filter-bar" role="tablist" aria-label="Filter by Wellness Concern">
+            <button type="button" class="gw-concern-filter-pill is-active" data-concern-filter="all" role="tab" aria-selected="true">
+              <span class="gw-pill-icon">✦</span>
+              <span>All Concerns (9)</span>
+            </button>
+            <button type="button" class="gw-concern-filter-pill" data-concern-filter="oil-control-acne" role="tab" aria-selected="false">
+              <span class="gw-pill-icon">🍃</span>
+              <span>Oil &amp; Acne (5)</span>
+            </button>
+            <button type="button" class="gw-concern-filter-pill" data-concern-filter="pigmentation-dark-spots" role="tab" aria-selected="false">
+              <span class="gw-pill-icon">✨</span>
+              <span>Pigmentation (9)</span>
+            </button>
+            <button type="button" class="gw-concern-filter-pill" data-concern-filter="anti-aging-wrinkles" role="tab" aria-selected="false">
+              <span class="gw-pill-icon">🍇</span>
+              <span>Anti-Aging (6)</span>
+            </button>
+            <button type="button" class="gw-concern-filter-pill" data-concern-filter="dryness-deep-moisturization" role="tab" aria-selected="false">
+              <span class="gw-pill-icon">💧</span>
+              <span>Dryness (9)</span>
+            </button>
+            <button type="button" class="gw-concern-filter-pill" data-concern-filter="skin-allergies-sensitive-care" role="tab" aria-selected="false">
+              <span class="gw-pill-icon">🌿</span>
+              <span>Sensitive Care (7)</span>
+            </button>
+            <button type="button" class="gw-concern-filter-pill" data-concern-filter="tan-removal-sun-protection" role="tab" aria-selected="false">
+              <span class="gw-pill-icon">☀️</span>
+              <span>Sun &amp; Tan (6)</span>
+            </button>
+            <button type="button" class="gw-concern-filter-pill" data-concern-filter="hair-fall-growth-scalp" role="tab" aria-selected="false">
+              <span class="gw-pill-icon">💆</span>
+              <span>Hair Fall (8)</span>
+            </button>
+            <button type="button" class="gw-concern-filter-pill" data-concern-filter="grey-coverage-natural-color" role="tab" aria-selected="false">
+              <span class="gw-pill-icon">🌱</span>
+              <span>Grey Hair (1)</span>
+            </button>
+            <button type="button" class="gw-concern-filter-pill" data-concern-filter="lip-care" role="tab" aria-selected="false">
+              <span class="gw-pill-icon">🍓</span>
+              <span>Lip Care (3)</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="gw-concern-grid">
+          <!-- Concern 1: Oil Control & Acne Care -->
+          <article class="gw-concern-card" data-concern="oil-control-acne" data-nx-reveal>
+            <a href="shop-by-concern.html?concern=oil-control-acne" class="gw-concern-card__media" aria-label="Oil Control &amp; Acne Care">
+              <img src="image/banner/Green Herbal Serum Still Life_02.png" alt="Oil Control &amp; Acne Care" class="gw-concern-card__img" loading="lazy" />
+              <div class="gw-concern-card__overlay"></div>
+              <span class="gw-concern-card__badge-pill">01 &bull; 5 Products</span>
+              <div class="gw-concern-card__icon-badge" aria-hidden="true">🍃</div>
+            </a>
+            <div class="gw-concern-card__body">
+              <h3 class="gw-concern-card__title">
+                <a href="shop-by-concern.html?concern=oil-control-acne">Oil Control &amp; Acne Care</a>
+              </h3>
+              <p class="gw-concern-card__tagline">Clarify, Purify &amp; Calm Breakouts Naturally</p>
+              <p class="gw-concern-card__desc">Draw out deep pore impurities, regulate excess sebum, and soothe cystic acne with Activated Charcoal, Niacinamide, and French Lavender.</p>
+              <div class="gw-concern-card__herb">
+                <span class="gw-herb-label">🌿 Key Botanical Actives:</span>
+                <div class="gw-herb-chips">
+                  <span class="gw-herb-chip">Activated Charcoal</span>
+                  <span class="gw-herb-chip">Niacinamide</span>
+                  <span class="gw-herb-chip">Lavender</span>
+                </div>
+              </div>
+              <a href="shop-by-concern.html?concern=oil-control-acne" class="gw-concern-card__cta">
+                <span class="gw-cta-label">Explore 5 Prescribed Products</span>
+                <span class="gw-concern-card__cta-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Concern 2: Pigmentation, Dark Spots & Skin Brightening -->
+          <article class="gw-concern-card" data-concern="pigmentation-dark-spots" data-nx-reveal>
+            <a href="shop-by-concern.html?concern=pigmentation-dark-spots" class="gw-concern-card__media" aria-label="Pigmentation, Dark Spots &amp; Skin Brightening">
+              <img src="image/all_cat_banner/Natural Manjistha Soap Spa Advertisement_12.png" alt="Pigmentation, Dark Spots &amp; Skin Brightening" class="gw-concern-card__img" loading="lazy" />
+              <div class="gw-concern-card__overlay"></div>
+              <span class="gw-concern-card__badge-pill">02 &bull; 9 Products</span>
+              <div class="gw-concern-card__icon-badge" aria-hidden="true">✨</div>
+            </a>
+            <div class="gw-concern-card__body">
+              <h3 class="gw-concern-card__title">
+                <a href="shop-by-concern.html?concern=pigmentation-dark-spots">Pigmentation &amp; Dark Spots</a>
+              </h3>
+              <p class="gw-concern-card__tagline">Fade Stubborn Dark Patches &amp; Restore Even Glow</p>
+              <p class="gw-concern-card__desc">Fade melanin clusters and sun spots using plant-derived Kojic Acid, Alpha Arbutin, saffron Kumkumadi oil, and ancient Manjistha.</p>
+              <div class="gw-concern-card__herb">
+                <span class="gw-herb-label">🌿 Key Botanical Actives:</span>
+                <div class="gw-herb-chips">
+                  <span class="gw-herb-chip">Kojic Acid</span>
+                  <span class="gw-herb-chip">Alpha Arbutin</span>
+                  <span class="gw-herb-chip">Kumkumadi Oil</span>
+                </div>
+              </div>
+              <a href="shop-by-concern.html?concern=pigmentation-dark-spots" class="gw-concern-card__cta">
+                <span class="gw-cta-label">Explore 9 Prescribed Products</span>
+                <span class="gw-concern-card__cta-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Concern 3: Anti-Aging, Fine Lines & Wrinkles -->
+          <article class="gw-concern-card" data-concern="anti-aging-wrinkles" data-nx-reveal>
+            <a href="shop-by-concern.html?concern=anti-aging-wrinkles" class="gw-concern-card__media" aria-label="Anti-Aging, Fine Lines &amp; Wrinkles">
+              <img src="image/all_cat_banner/Serum_banner_01.png" alt="Anti-Aging, Fine Lines &amp; Wrinkles" class="gw-concern-card__img" loading="lazy" />
+              <div class="gw-concern-card__overlay"></div>
+              <span class="gw-concern-card__badge-pill">03 &bull; 6 Products</span>
+              <div class="gw-concern-card__icon-badge" aria-hidden="true">🍇</div>
+            </a>
+            <div class="gw-concern-card__body">
+              <h3 class="gw-concern-card__title">
+                <a href="shop-by-concern.html?concern=anti-aging-wrinkles">Anti-Aging &amp; Fine Lines</a>
+              </h3>
+              <p class="gw-concern-card__tagline">Restore Collagen, Elasticity &amp; Youthful Vitality</p>
+              <p class="gw-concern-card__desc">Plump expression lines and shield against premature aging with resveratrol-rich Red Wine polyphenols, Kashmiri Saffron, and antioxidants.</p>
+              <div class="gw-concern-card__herb">
+                <span class="gw-herb-label">🌿 Key Botanical Actives:</span>
+                <div class="gw-herb-chips">
+                  <span class="gw-herb-chip">Red Wine Resveratrol</span>
+                  <span class="gw-herb-chip">Kashmiri Saffron</span>
+                </div>
+              </div>
+              <a href="shop-by-concern.html?concern=anti-aging-wrinkles" class="gw-concern-card__cta">
+                <span class="gw-cta-label">Explore 6 Prescribed Products</span>
+                <span class="gw-concern-card__cta-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Concern 4: Dryness & Deep Moisturization -->
+          <article class="gw-concern-card" data-concern="dryness-deep-moisturization" data-nx-reveal>
+            <a href="shop-by-concern.html?concern=dryness-deep-moisturization" class="gw-concern-card__media" aria-label="Dryness &amp; Deep Moisturization">
+              <img src="image/all_cat_banner/Radiant Papaya Skincare Retreat_05.png" alt="Dryness &amp; Deep Moisturization" class="gw-concern-card__img" loading="lazy" />
+              <div class="gw-concern-card__overlay"></div>
+              <span class="gw-concern-card__badge-pill">04 &bull; 9 Products</span>
+              <div class="gw-concern-card__icon-badge" aria-hidden="true">💧</div>
+            </a>
+            <div class="gw-concern-card__body">
+              <h3 class="gw-concern-card__title">
+                <a href="shop-by-concern.html?concern=dryness-deep-moisturization">Dryness &amp; Moisturization</a>
+              </h3>
+              <p class="gw-concern-card__tagline">Quench Dehydrated Skin &amp; Seal Protective Lipids</p>
+              <p class="gw-concern-card__desc">Replenish flaky skin with farm-fresh Goat Milk butter fats, skin-identical Ceramides, tropical Papaya butter, and cold-pressed Aloe Vera.</p>
+              <div class="gw-concern-card__herb">
+                <span class="gw-herb-label">🌿 Key Botanical Actives:</span>
+                <div class="gw-herb-chips">
+                  <span class="gw-herb-chip">Goat Milk</span>
+                  <span class="gw-herb-chip">Ceramides</span>
+                  <span class="gw-herb-chip">Papaya</span>
+                  <span class="gw-herb-chip">Aloe</span>
+                </div>
+              </div>
+              <a href="shop-by-concern.html?concern=dryness-deep-moisturization" class="gw-concern-card__cta">
+                <span class="gw-cta-label">Explore 9 Prescribed Products</span>
+                <span class="gw-concern-card__cta-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Concern 5: Skin Allergies, Itching & Sensitive Care -->
+          <article class="gw-concern-card" data-concern="skin-allergies-sensitive-care" data-nx-reveal>
+            <a href="shop-by-concern.html?concern=skin-allergies-sensitive-care" class="gw-concern-card__media" aria-label="Skin Allergies, Itching &amp; Sensitive Care">
+              <img src="image/banner/Fresh Potato Soap Skincare Glow.png" alt="Skin Allergies, Itching &amp; Sensitive Care" class="gw-concern-card__img" loading="lazy" />
+              <div class="gw-concern-card__overlay"></div>
+              <span class="gw-concern-card__badge-pill">05 &bull; 7 Products</span>
+              <div class="gw-concern-card__icon-badge" aria-hidden="true">🌿</div>
+            </a>
+            <div class="gw-concern-card__body">
+              <h3 class="gw-concern-card__title">
+                <a href="shop-by-concern.html?concern=skin-allergies-sensitive-care">Sensitive Skin &amp; Allergies</a>
+              </h3>
+              <p class="gw-concern-card__tagline">Gentle Therapy for Eczema, Psoriasis &amp; Itching</p>
+              <p class="gw-concern-card__desc">Hypoallergenic soothing care handcrafted with therapeutic Veppalai herb, wild Kuppaimeni, cooling camphor, Potato, and Avaram Poo flowers.</p>
+              <div class="gw-concern-card__herb">
+                <span class="gw-herb-label">🌿 Key Botanical Actives:</span>
+                <div class="gw-herb-chips">
+                  <span class="gw-herb-chip">Veppalai Herb</span>
+                  <span class="gw-herb-chip">Kuppaimeni</span>
+                  <span class="gw-herb-chip">Avaram Poo</span>
+                </div>
+              </div>
+              <a href="shop-by-concern.html?concern=skin-allergies-sensitive-care" class="gw-concern-card__cta">
+                <span class="gw-cta-label">Explore 7 Prescribed Products</span>
+                <span class="gw-concern-card__cta-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Concern 6: Tan Removal & Sun Protection -->
+          <article class="gw-concern-card" data-concern="tan-removal-sun-protection" data-nx-reveal>
+            <a href="shop-by-concern.html?concern=tan-removal-sun-protection" class="gw-concern-card__media" aria-label="Tan Removal &amp; Sun Protection">
+              <img src="image/banner/Minimalist Sunscreen Flat Lay_04.png" alt="Tan Removal &amp; Sun Protection" class="gw-concern-card__img" loading="lazy" />
+              <div class="gw-concern-card__overlay"></div>
+              <span class="gw-concern-card__badge-pill">06 &bull; 6 Products</span>
+              <div class="gw-concern-card__icon-badge" aria-hidden="true">☀️</div>
+            </a>
+            <div class="gw-concern-card__body">
+              <h3 class="gw-concern-card__title">
+                <a href="shop-by-concern.html?concern=tan-removal-sun-protection">Tan Removal &amp; Sun Shield</a>
+              </h3>
+              <p class="gw-concern-card__tagline">Reverse Sun Damage &amp; Block Harmful UVA/UVB</p>
+              <p class="gw-concern-card__desc">Erase stubborn epidermal sun tanning with broad-spectrum SPF 50+ mineral protection, pure Manjistha root extract, and herbal Detan packs.</p>
+              <div class="gw-concern-card__herb">
+                <span class="gw-herb-label">🌿 Key Botanical Actives:</span>
+                <div class="gw-herb-chips">
+                  <span class="gw-herb-chip">SPF 50+ Mineral</span>
+                  <span class="gw-herb-chip">Manjistha Root</span>
+                  <span class="gw-herb-chip">Detan Clay</span>
+                </div>
+              </div>
+              <a href="shop-by-concern.html?concern=tan-removal-sun-protection" class="gw-concern-card__cta">
+                <span class="gw-cta-label">Explore 6 Prescribed Products</span>
+                <span class="gw-concern-card__cta-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Concern 7: Hair Fall, Hair Growth & Scalp Care -->
+          <article class="gw-concern-card" data-concern="hair-fall-growth-scalp" data-nx-reveal>
+            <a href="shop-by-concern.html?concern=hair-fall-growth-scalp" class="gw-concern-card__media" aria-label="Hair Fall, Hair Growth &amp; Scalp Care">
+              <img src="image/all_cat_banner/Natural Herbal Hair Oil Ritual_09.png" alt="Hair Fall, Hair Growth &amp; Scalp Care" class="gw-concern-card__img" loading="lazy" />
+              <div class="gw-concern-card__overlay"></div>
+              <span class="gw-concern-card__badge-pill">07 &bull; 8 Products</span>
+              <div class="gw-concern-card__icon-badge" aria-hidden="true">💆</div>
+            </a>
+            <div class="gw-concern-card__body">
+              <h3 class="gw-concern-card__title">
+                <a href="shop-by-concern.html?concern=hair-fall-growth-scalp">Hair Fall &amp; Scalp Care</a>
+              </h3>
+              <p class="gw-concern-card__tagline">Halt Breakage, Cleanse Dandruff &amp; Awaken Roots</p>
+              <p class="gw-concern-card__desc">Traditional hair revitalization powered by wood-pressed oils slowly boiled with 21 rare medicinal herbs, Rosemary peptides, Bhringraj, and Hibiscus.</p>
+              <div class="gw-concern-card__herb">
+                <span class="gw-herb-label">🌿 Key Botanical Actives:</span>
+                <div class="gw-herb-chips">
+                  <span class="gw-herb-chip">21-Herb Hair Oil</span>
+                  <span class="gw-herb-chip">Rosemary</span>
+                  <span class="gw-herb-chip">Bhringraj</span>
+                </div>
+              </div>
+              <a href="shop-by-concern.html?concern=hair-fall-growth-scalp" class="gw-concern-card__cta">
+                <span class="gw-cta-label">Explore 8 Prescribed Products</span>
+                <span class="gw-concern-card__cta-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Concern 8: Grey Coverage & Natural Hair Color -->
+          <article class="gw-concern-card" data-concern="grey-coverage-natural-color" data-nx-reveal>
+            <a href="shop-by-concern.html?concern=grey-coverage-natural-color" class="gw-concern-card__media" aria-label="Grey Coverage &amp; Natural Hair Color">
+              <img src="image/hairdye/1.png" alt="Grey Coverage &amp; Natural Hair Color" class="gw-concern-card__img" loading="lazy" />
+              <div class="gw-concern-card__overlay"></div>
+              <span class="gw-concern-card__badge-pill">08 &bull; 1 Product</span>
+              <div class="gw-concern-card__icon-badge" aria-hidden="true">🌱</div>
+            </a>
+            <div class="gw-concern-card__body">
+              <h3 class="gw-concern-card__title">
+                <a href="shop-by-concern.html?concern=grey-coverage-natural-color">Grey Coverage &amp; Color</a>
+              </h3>
+              <p class="gw-concern-card__tagline">Ammonia-Free 100% Plant-Based Black Tint</p>
+              <p class="gw-concern-card__desc">Safely cover stubborn grey strands with organic Lawsonia and Indigo leaves enriched with Amla and Bhringraj for lustrous natural black hair.</p>
+              <div class="gw-concern-card__herb">
+                <span class="gw-herb-label">🌿 Key Botanical Actives:</span>
+                <div class="gw-herb-chips">
+                  <span class="gw-herb-chip">Indigofera Leaves</span>
+                  <span class="gw-herb-chip">Organic Henna</span>
+                  <span class="gw-herb-chip">Amla</span>
+                </div>
+              </div>
+              <a href="shop-by-concern.html?concern=grey-coverage-natural-color" class="gw-concern-card__cta">
+                <span class="gw-cta-label">Explore Natural Hair Dye</span>
+                <span class="gw-concern-card__cta-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Concern 9: Lip Care -->
+          <article class="gw-concern-card" data-concern="lip-care" data-nx-reveal>
+            <a href="shop-by-concern.html?concern=lip-care" class="gw-concern-card__media" aria-label="Nourishing Lip Care">
+              <img src="image/all_cat_banner/Natural Beetroot Lip Balm Advertisement_11.png" alt="Nourishing Lip Care" class="gw-concern-card__img" loading="lazy" />
+              <div class="gw-concern-card__overlay"></div>
+              <span class="gw-concern-card__badge-pill">09 &bull; 3 Products</span>
+              <div class="gw-concern-card__icon-badge" aria-hidden="true">🍓</div>
+            </a>
+            <div class="gw-concern-card__body">
+              <h3 class="gw-concern-card__title">
+                <a href="shop-by-concern.html?concern=lip-care">Nourishing Lip Care</a>
+              </h3>
+              <p class="gw-concern-card__tagline">Heal Chapped Lips &amp; Impart Natural Tint</p>
+              <p class="gw-concern-card__desc">Pure beeswax, cold-pressed cocoa butter, and edible fruit pigments formulated to cure cracked lip fissures, seal moisture, and give a healthy flush.</p>
+              <div class="gw-concern-card__herb">
+                <span class="gw-herb-label">🌿 Key Botanical Actives:</span>
+                <div class="gw-herb-chips">
+                  <span class="gw-herb-chip">Forest Beeswax</span>
+                  <span class="gw-herb-chip">Cocoa Butter</span>
+                  <span class="gw-herb-chip">Fresh Beetroot</span>
+                </div>
+              </div>
+              <a href="shop-by-concern.html?concern=lip-care" class="gw-concern-card__cta">
+                <span class="gw-cta-label">Explore 3 Prescribed Products</span>
+                <span class="gw-concern-card__cta-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. BRAND STORY – EDITORIAL EXPERIENCE (#about-section)
+         Headline: "Discover the Art of Everyday Beauty."
+         ====================================================================== -->
+    <section id="about-section" class="nx-editorial" aria-labelledby="nxEditorialHeading">
+      <div class="sh-container">
+        <div class="nx-editorial__grid">
+          <!-- Left Editorial Magazine Visual Collage -->
+          <div class="nx-editorial__visuals" data-nx-reveal>
+            <div class="nx-editorial__issue-tag">ISSUE NO. 01 &mdash; THE GREENLAKE MANIFESTO</div>
+
+            <div class="nx-editorial__main-frame">
+              <img
+                src="image/banner/Natural Skincare Product Display_cat_02.png"
+                alt="Greenlake Naturals Editorial Botanical Still Life"
+                class="nx-editorial__main-img"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="nx-editorial__floating-card">
+              <img
+                src="image/banner/Rose Toner in Bloom_cta_01.png"
+                alt="Pure Rose Hydrosol Distillation"
+                class="nx-editorial__sub-img"
+                loading="lazy"
+              />
+              <div class="nx-editorial__floating-caption">
+                <span>HANDCRAFTED IN SMALL BATCHES</span>
+                <strong>Cold-Pressed &amp; Sun-Infused</strong>
+              </div>
+            </div>
+
+            <div class="nx-editorial__stamp" aria-hidden="true">
+              <span>PURE &bull; HANDMADE &bull; CHEMICAL-FREE</span>
+            </div>
+          </div>
+
+          <!-- Right Editorial Storytelling Column -->
+          <div class="nx-editorial__copy" data-nx-reveal>
+            <span class="nx-eyebrow">02 / BRAND STORY &mdash; EDITORIAL ARCHIVE</span>
+            <h2 id="nxEditorialHeading" class="nx-editorial__headline">
+              Discover the Art of <em>Everyday Beauty.</em>
+            </h2>
+
+            <blockquote class="nx-editorial__pullquote">
+              &ldquo;True radiance is never manufactured in a synthetic lab &mdash; it is awakened through sacred roots, wild blossoms, and cold-pressed botanicals.&rdquo;
+            </blockquote>
+
+            <div class="nx-editorial__columns">
+              <p>
+                Welcome to <strong>Shine and Happy (Greenlake Naturals)</strong> &mdash; your sanctuary for nature-inspired hair care, skin care, and artisanal handmade soaps. Born from generations of traditional Tamil herbal wisdom, every formula honours the living potency of raw Manjistha roots, Vetpalai leaves, Saffron stigmas, Bhringraj, and farm-fresh Goat Milk.
+              </p>
+              <p>
+                We reject parabens, sulphates, mineral oils, and harsh synthetic detergents. Instead, our apothecary blends time-honoured cold-pressed oils with modern bio-actives like <strong>2% Alpha Arbutin</strong>, <strong>10% Niacinamide</strong>, and <strong>Barrier Ceramides</strong> &mdash; turning your daily cleansing and moisturizing ritual into an intimate celebration of self-care.
+              </p>
+            </div>
+
+            <div class="nx-editorial__metrics">
+              <div class="nx-editorial__metric">
+                <span class="nx-editorial__metric-val">100%</span>
+                <span class="nx-editorial__metric-lbl">Paraben &amp; Sulphate Free</span>
+              </div>
+              <div class="nx-editorial__metric">
+                <span class="nx-editorial__metric-val">12</span>
+                <span class="nx-editorial__metric-lbl">Artisanal Care Collections</span>
+              </div>
+              <div class="nx-editorial__metric">
+                <span class="nx-editorial__metric-val">06</span>
+                <span class="nx-editorial__metric-lbl">Sensitive-Safe Approved Soaps</span>
+              </div>
+            </div>
+
+            <div class="nx-editorial__actions">
+              <a href="#showcase-3d" class="gn-btn-primary">
+                <span>EXPERIENCE 3D ALCHEMY</span>
+                <span aria-hidden="true">&darr;</span>
+              </a>
+              <a href="#catalog-section" class="gn-btn-secondary">
+                READ INGREDIENT CHARTER
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. INTERACTIVE 3D BEAUTY SHOWCASE (#showcase-3d)
+         Floating 3D Skincare Bottle, Orbital Rings, Floating Ingredients & Callouts
+         ====================================================================== -->
+    <section id="showcase-3d" class="nx-3d-showcase" aria-labelledby="nx3dHeading">
+      <!-- Animated Ambient Orbs & Particle Canvas -->
+      <div class="nx-3d-ambient">
+        <span class="nx-3d-orb nx-3d-orb--orange"></span>
+        <span class="nx-3d-orb nx-3d-orb--pink"></span>
+        <span class="nx-3d-orb nx-3d-orb--gold"></span>
+      </div>
+
+      <div class="sh-container">
+        <div class="nx-3d-header" data-nx-reveal>
+          <span class="nx-eyebrow nx-eyebrow--light">03 / INTERACTIVE 3D BOTANICAL LAB</span>
+          <h2 id="nx3dHeading" class="nx-3d-title">
+            Molecular Botanical <em>3D Showcase</em>
+          </h2>
+          <p class="nx-3d-subtitle">
+            Move your cursor across the 3D stage or scroll to rotate the suspended elixir bottle and inspect its surrounding bio-active benefits.
+          </p>
+
+          <!-- Interactive 3D Specimen Switcher -->
+          <div class="nx-3d-switcher" role="tablist" aria-label="Select 3D Showcase Product">
+            <button
+              type="button"
+              class="nx-3d-switch-btn is-active"
+              data-3d-cutout="image/redesign/1-alpha-serum.png"
+              data-3d-name="Alpha Arbutin 2% Face Serum"
+              data-3d-sub="Cellular Melanin Inhibitor &bull; 15 ml &bull; ₹250"
+              data-3d-id="serum-alpha-arbutin"
+            >
+              01. Alpha Arbutin 2% Serum
+            </button>
+            <button
+              type="button"
+              class="nx-3d-switch-btn"
+              data-3d-cutout="image/redesign/7-niacinamide-serum.png"
+              data-3d-name="Niacinamide 10% Herbal Serum"
+              data-3d-sub="Pore Refinement &amp; Sebum Balance &bull; 15 ml &bull; ₹250"
+              data-3d-id="serum-niacinamide"
+            >
+              02. Niacinamide 10% Serum
+            </button>
+            <button
+              type="button"
+              class="nx-3d-switch-btn"
+              data-3d-cutout="image/redesign/4-vepali-oil.png"
+              data-3d-name="Vetpalai Cold-Pressed Herbal Oil"
+              data-3d-sub="Soothing Root &amp; Dermal Elixir &bull; 100 ml &bull; ₹200"
+              data-3d-id="oil-herbal-veppalai"
+            >
+              03. Vetpalai Herbal Oil
+            </button>
+            <button
+              type="button"
+              class="nx-3d-switch-btn"
+              data-3d-cutout="image/redesign/2-red-wine-gel.png"
+              data-3d-name="Red Wine Resveratrol Face Gel"
+              data-3d-sub="Youth-Preserving Antioxidant Gel &bull; 100 g &bull; ₹180"
+              data-3d-id="facegel-red-wine"
+            >
+              04. Red Wine Face Gel
+            </button>
+          </div>
+        </div>
+
+        <!-- 3D Interactive Stage -->
+        <div id="nx3dStage" class="nx-3d-stage">
+          <!-- Left Surrounding Benefit Nodes -->
+          <div class="nx-3d-callouts nx-3d-callouts--left">
+            <div class="nx-3d-node" data-nx-reveal>
+              <span class="nx-3d-node__index">01 / BIO-LUMINOSITY</span>
+              <h3 class="nx-3d-node__title">Targeted Dark-Spot &amp; Melanin Control</h3>
+              <p class="nx-3d-node__desc">Cold-extracted botanical arbutin and saffron phytonutrients visibly fade hyperpigmentation and sun tan without irritation.</p>
+            </div>
+
+            <div class="nx-3d-node" data-nx-reveal>
+              <span class="nx-3d-node__index">02 / MICRO-MOLECULAR DELIVERY</span>
+              <h3 class="nx-3d-node__title">Deep Dermal Cellular Absorption</h3>
+              <p class="nx-3d-node__desc">Featherlight botanical suspension penetrates 3x deeper into the epidermis to lock in 24-hour dewy hydration.</p>
+            </div>
+          </div>
+
+          <!-- Center 3D Gyroscope Pedestal + Floating Bottle + Floating Ingredients -->
+          <div class="nx-3d-centerpiece">
+            <div id="nx3dTiltRig" class="nx-3d-rig">
+              <!-- Subtle Floating Botanical Spores & Leaves in 3D Depth -->
+              <div class="nx-3d-spores" aria-hidden="true">
+                <span class="nx-3d-spore nx-3d-spore--1"></span>
+                <span class="nx-3d-spore nx-3d-spore--2"></span>
+                <span class="nx-3d-spore nx-3d-spore--3"></span>
+                <span class="nx-3d-spore nx-3d-spore--4"></span>
+                <span class="nx-3d-spore nx-3d-spore--5"></span>
+                <span class="nx-3d-spore nx-3d-spore--6"></span>
+              </div>
+
+              <!-- 3D Gyroscopic Rings -->
+              <div class="nx-3d-ring nx-3d-ring--outer" aria-hidden="true"></div>
+              <div class="nx-3d-ring nx-3d-ring--mid" aria-hidden="true"></div>
+              <div class="nx-3d-ring nx-3d-ring--inner" aria-hidden="true"></div>
+              <div class="nx-3d-ring nx-3d-ring--halo" aria-hidden="true"></div>
+
+              <!-- Floating Ingredient Particles in 3D Z-Planes -->
+              <span class="nx-3d-particle nx-3d-particle--p1" aria-hidden="true">Saffron Bio-Active</span>
+              <span class="nx-3d-particle nx-3d-particle--p2" aria-hidden="true">Cold-Pressed Botanical</span>
+              <span class="nx-3d-particle nx-3d-particle--p3" aria-hidden="true">Hyaluronic Dew</span>
+              <span class="nx-3d-particle nx-3d-particle--p4" aria-hidden="true">Vitamin E Ester</span>
+
+              <!-- Multi-Layer Volumetric 3D Skincare Bottle Rig -->
+              <div id="nx3dBottleWrap" class="nx-3d-bottle-wrap">
+                <div class="nx-3d-bottle-backlight" aria-hidden="true"></div>
+                <img
+                  id="nx3dBottleDepthImg"
+                  src="image/redesign/1-alpha-serum.png"
+                  alt=""
+                  aria-hidden="true"
+                  class="nx-3d-bottle-depth"
+                />
+                <img
+                  id="nx3dBottleImg"
+                  src="image/redesign/1-alpha-serum.png"
+                  alt="Alpha Arbutin 2% Face Serum 3D Showcase"
+                  class="nx-3d-bottle"
+                />
+                <div id="nx3dBottleSheen" class="nx-3d-bottle-sheen" aria-hidden="true"></div>
+              </div>
+
+              <!-- Glowing 3D Floor Shadow & Light Base -->
+              <div class="nx-3d-pedestal-glow" aria-hidden="true">
+                <span class="nx-3d-pedestal-ring"></span>
+              </div>
+            </div>
+
+            <!-- Active 3D Specimen Caption & Add to Cart -->
+            <div class="nx-3d-caption">
+              <div class="nx-3d-caption__info">
+                <h3 id="nx3dActiveTitle" class="nx-3d-caption__title">Alpha Arbutin 2% Face Serum</h3>
+                <span id="nx3dActiveSub" class="nx-3d-caption__sub">Cellular Melanin Inhibitor &bull; 15 ml &bull; <span data-live-price="serum-alpha-arbutin">₹250</span></span>
+              </div>
+              <button type="button" id="nx3dAddBtn" class="nx-3d-caption__btn" data-add-to-bag="serum-alpha-arbutin">
+                + Add Specimen to Bag
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Surrounding Benefit Nodes -->
+          <div class="nx-3d-callouts nx-3d-callouts--right">
+            <div class="nx-3d-node" data-nx-reveal>
+              <span class="nx-3d-node__index">03 / BARRIER FORTIFICATION</span>
+              <h3 class="nx-3d-node__title">Pore Refinement &amp; Sebum Equilibrium</h3>
+              <p class="nx-3d-node__desc">Balances excess T-zone oil while strengthening the natural lipid mantle for refined, porcelain-smooth texture.</p>
+            </div>
+
+            <div class="nx-3d-node" data-nx-reveal>
+              <span class="nx-3d-node__index">04 / CLEAN APOTHECARY STANDARD</span>
+              <h3 class="nx-3d-node__title">0% Parabens, Sulphates or Silicones</h3>
+              <p class="nx-3d-node__desc">Hand-compounded in small batches using pure plant hydrosols, herbal infusions, and cold-pressed carrier oils.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. SKINCARE COLLECTION EXPERIENCE (#skincare-experience)
+         Asymmetric Editorial Lookbook: Face Care, Daily Skincare, Glowing Skin, Face Wash
+         ====================================================================== -->
+    <section id="skincare-experience" class="nx-skincare" aria-labelledby="nxSkincareHeading">
+      <div class="sh-container">
+        <div class="nx-section-header" data-nx-reveal>
+          <span class="nx-eyebrow">04 / SKINCARE COLLECTION EXPERIENCE</span>
+          <h2 id="nxSkincareHeading" class="nx-headline">
+            The Four-Act <em>Dermal Architecture</em>
+          </h2>
+          <p class="nx-subheadline">
+            An asymmetric curation of our four core skincare rituals &mdash; designed to cleanse, treat, hydrate, and illuminate every skin type.
+          </p>
+        </div>
+
+        <div class="nx-lookbook-grid">
+          <!-- Act 01: Face Care (Large Asymmetric Feature) -->
+          <article class="nx-look-card nx-look-card--hero" data-nx-reveal>
+            <div class="nx-look-card__media">
+              <img src="image/redesign/dermal-1-face-care.jpg" alt="Face Care" class="nx-look-card__img" loading="lazy" />
+              <span class="nx-look-card__chapter">ACT 01 / FACE CARE</span>
+            </div>
+            <div class="nx-look-card__body">
+              <div class="nx-look-card__meta">SERUMS &bull; NIGHT CREAMS &bull; FACIAL OILS</div>
+              <h3 class="nx-look-card__title">Face Care</h3>
+              <p class="nx-look-card__text">
+                From Kojic Night Brightening Cream and Manjistha Day Cream to 2% Alpha Arbutin and Red Wine Serums &mdash; high-potency botanicals that restore clarity while you rest.
+              </p>
+              <div class="nx-look-card__actions">
+                <a href=".category/face-care.html
+" class="gn-btn-primary" data-filter-btn data-filter-type="category" data-filter-value="Cream">
+                  Explore Face Care &rarr;
+                </a>
+                <button type="button" class="nx-ghost-btn" data-add-to-bag="cream-kojic-night">
+                  + Quick Add Kojic Cream (<span data-live-price="cream-kojic-night">₹200</span>)
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Act 02: hair Care (Elevated Offset Column) -->
+          <article class="nx-look-card nx-look-card--offset" data-nx-reveal>
+            <div class="nx-look-card__media">
+              <img src="image/redesign/dermal-2-hair-care.jpg" alt="hair Care" class="nx-look-card__img" loading="lazy" />
+              <span class="nx-look-card__chapter">ACT 02 / HAIR CARE</span>
+            </div>
+            <div class="nx-look-card__body">
+              <div class="nx-look-card__meta">CERAMIDE MOISTURIZER &bull; TONERS &bull; SPF 50+</div>
+              <h3 class="nx-look-card__title">hair Care</h3>
+              <p class="nx-look-card__text">
+                Lock in moisture with Ceramide Face Moisturizer, balance pH with Rose &amp; Lavender Toners, and shield against UV tanning with SPF 50+ Sunscreen.
+              </p>
+              <div class="nx-look-card__actions">
+                <a href="./category/hair-care.html" class="gn-btn-secondary" data-filter-btn data-filter-type="category" data-filter-value="Moisturizer Collection">
+                  Shop Daily Rituals &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Act 03: Lip Care (Wide Editorial Panoramic Card) -->
+          <article class="nx-look-card nx-look-card--wide" data-nx-reveal>
+            <div class="nx-look-card__media">
+              <img src="image/redesign/dermal-3-lip-care.jpg" alt="Lip Care" class="nx-look-card__img" loading="lazy" />
+              <span class="nx-look-card__chapter">ACT 03 / LIP CARE</span>
+            </div>
+            <div class="nx-look-card__body">
+              <div class="nx-look-card__meta">KUMKUMADI OIL &bull; SAFFRON GEL &bull; DETAN PACKS</div>
+              <h3 class="nx-look-card__title">Lip Care</h3>
+              <p class="nx-look-card__text">
+                Awaken dull, sun-stressed skin with Kashmiri Saffron Fresh Face Gel, Ayurvedic Kumkumadi Tailam, and Organic Turmeric Skin Brightening &amp; Detan Packs.
+              </p>
+              <div class="nx-look-card__actions">
+                <a href="./category/lip-care.html" class="gn-btn-primary" data-filter-btn data-filter-type="category" data-filter-value="Face Gel Collection">
+                  Explore Glow Essentials &rarr;
+                </a>
+                <button type="button" class="nx-ghost-btn" data-add-to-bag="facegel-saffron">
+                  + Add Saffron Face Gel (<span data-live-price="facegel-saffron">₹180</span>)
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Act 04: Skin Care (Vertical Sculptural Card) -->
+          <article class="nx-look-card nx-look-card--tall" data-nx-reveal>
+            <div class="nx-look-card__media">
+              <img src="image/redesign/dermal-4-skin-care.jpg" alt="Skin Care" class="nx-look-card__img" loading="lazy" />
+              <span class="nx-look-card__chapter">ACT 04 / SKIN CARE</span>
+            </div>
+            <div class="nx-look-card__body">
+              <div class="nx-look-card__meta">RED WINE &bull; MANJISTHA &bull; ALOE &bull; CHARCOAL</div>
+              <h3 class="nx-look-card__title">Skin Care</h3>
+              <p class="nx-look-card__text">
+                Gentle, soap-free botanical cleansers that lift away urban pollutants and excess sebum while leaving skin cool, calm, and dewy.
+              </p>
+              <div class="nx-look-card__actions">
+                <a href="./category/skin-care.html" class="gn-btn-secondary" data-filter-btn data-filter-type="category" data-filter-value="Face Wash Gel">
+                  View All 4 Face Washes &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. HAIR CARE EXPERIENCE (#haircare-experience)
+         Architectural 3-Step Ayurvedic Crown Ritual (Distinct Visual Identity)
+         ====================================================================== -->
+    <section id="haircare-experience" class="nx-haircare" aria-labelledby="nxHairHeading">
+      <div class="sh-container">
+        <div class="nx-haircare__top" data-nx-reveal>
+          <div>
+            <span class="nx-eyebrow nx-eyebrow--orange">05 / AYURVEDIC CROWN THERAPY</span>
+            <h2 id="nxHairHeading" class="nx-headline">
+              Root-to-Tip <em>Botanical Hair Sanctuary</em>
+            </h2>
+          </div>
+          <p class="nx-haircare__lead">
+            Unlike ordinary commercial hair care, our 3-step Ayurvedic crown ritual pairs slow-infused root oils with sulphate-free floral cleansers and cold-pressed serums.
+          </p>
+        </div>
+
+        <!-- Interactive 3-Step Hair Ritual Theatre -->
+        <div class="nx-haircare__theatre">
+          <!-- Left Panoramic Visual Showcase -->
+          <div class="nx-haircare__stage" data-nx-reveal>
+            <img
+              id="nxHairStageImg"
+              src="image/Shampoo Collection/Hibiscus Shampoo Botanical Display_04.png"
+              alt="Hibiscus Shampoo Botanical Display"
+              class="nx-haircare__stage-img"
+              loading="lazy"
+            />
+            <div class="nx-haircare__stage-badge">
+              <span id="nxHairStageStep">RITUAL STEP 01 / 03</span>
+              <strong id="nxHairStageTitle">Herbal Shampoos &mdash; Hibiscus, Bhringraj, Rice Milk &amp; Aloe</strong>
+            </div>
+          </div>
+
+          <!-- Right Interactive Ritual Accordion & Benefit Bars -->
+          <div class="nx-haircare__steps" data-nx-reveal>
+            <!-- Step 1 -->
+            <div
+              class="nx-hair-step is-active"
+              data-hair-img="image/Shampoo Collection/Hibiscus Shampoo Botanical Display_04.png"
+              data-hair-pos="center 46%"
+              data-hair-step="RITUAL STEP 01 / 03"
+              data-hair-title="Herbal Shampoos — Hibiscus, Bhringraj, Rice Milk & Aloe"
+            >
+              <div class="nx-hair-step__head">
+                <span class="nx-hair-step__num">01</span>
+                <div>
+                  <h3 class="nx-hair-step__title">Sulphate-Free Herbal Shampoos</h3>
+                  <span class="nx-hair-step__sub">Bhringraj &bull; Hibiscus &bull; Rice Milk &bull; Aloe Vera &amp; Protein (<span data-live-price="shampoo-hibiscus">₹220</span>)</span>
+                </div>
+              </div>
+              <p class="nx-hair-step__desc">
+                Gently cleanses scalp build-up without stripping natural oils, reducing hair fall and strengthening brittle strands from the very first wash.
+              </p>
+              <div class="nx-hair-step__actions">
+                <a href="category/category-7.html" class="nx-inline-link">
+                  Explore 4 Shampoos &rarr;
+                </a>
+                <button type="button" class="nx-mini-bag-btn" data-add-to-bag="shampoo-hibiscus">
+                  + Add Hibiscus Shampoo
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div
+              class="nx-hair-step"
+              data-hair-img="image/Hari Oil/Greenlake Herbal Hair Oil Botanical Showcase_01.png"
+              data-hair-pos="center 52%"
+              data-hair-step="RITUAL STEP 02 / 03"
+              data-hair-title="Slow-Infused Root Oils — Herbal Hair Oil & Vetpalai Oil"
+            >
+              <div class="nx-hair-step__head">
+                <span class="nx-hair-step__num">02</span>
+                <div>
+                  <h3 class="nx-hair-step__title">Traditional Root &amp; Scalp Oils</h3>
+                  <span class="nx-hair-step__sub">Herbal Hair Oil (<span data-live-price="oil-herbal-hair">₹180</span>) &bull; Vetpalai Scalp Oil (<span data-live-price="oil-herbal-veppalai">₹200</span>)</span>
+                </div>
+              </div>
+              <p class="nx-hair-step__desc">
+                Sun-macerated with fresh Vetpalai leaves, hibiscus petals, and cold-pressed coconut oil to calm dandruff, soothe scalp allergies, and awaken dormant follicles.
+              </p>
+              <div class="nx-hair-step__actions">
+                <a href="category/hair-oil.html" class="nx-inline-link">
+                  Explore Hair Oils &rarr;
+                </a>
+                <button type="button" class="nx-mini-bag-btn" data-add-to-bag="oil-herbal-hair">
+                  + Add Herbal Hair Oil
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div
+              class="nx-hair-step"
+              data-hair-img="image/Serum Collection/1.png"
+              data-hair-pos="center 58%"
+              data-hair-step="RITUAL STEP 03 / 03"
+              data-hair-title="Concentrated Elixirs — Rosemary Growth & Anti-Frizz Serums"
+            >
+              <div class="nx-hair-step__head">
+                <span class="nx-hair-step__num">03</span>
+                <div>
+                  <h3 class="nx-hair-step__title">Follicle Growth &amp; Anti-Frizz Serums</h3>
+                  <span class="nx-hair-step__sub">Rosemary Hair Growth Serum (<span data-live-price="serum-rosemary-hair-growth">₹250</span>) &bull; Anti-Frizz Serum (<span data-live-price="serum-anti-frizz">₹250</span>)</span>
+                </div>
+              </div>
+              <p class="nx-hair-step__desc">
+                Lightweight leave-in botanical serums that tame humidity frizz, add satin shine, and stimulate thicker, faster hair growth.
+              </p>
+              <div class="nx-hair-step__actions">
+                <a href="category/hair-serum.html" class="nx-inline-link">
+                  Explore Hair Growth Range &rarr;
+                </a>
+                <button type="button" class="nx-mini-bag-btn" data-add-to-bag="serum-rosemary-hair-growth">
+                  + Add Rosemary Serum
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. WHY OUR BEAUTY BRAND (#why-our-brand)
+         4 Pillars: Quality Products, Carefully Selected Ingredients, Everyday Care, Satisfaction
+         ====================================================================== -->
+    <section id="why-our-brand" class="nx-why-brand" aria-labelledby="nxWhyHeading">
+      <div class="sh-container">
+        <div class="nx-section-header" data-nx-reveal>
+          <span class="nx-eyebrow">06 / THE GREENLAKE DIFFERENCE</span>
+          <h2 id="nxWhyHeading" class="nx-headline">
+            Why Discerning Skin Chooses <em>Shine &amp; Happy</em>
+          </h2>
+          <p class="nx-subheadline">
+            Four uncompromising commitments that guide every bar of soap, bottle of serum, and jar of gel we craft.
+          </p>
+        </div>
+
+        <div class="nx-pillars-bento">
+          <!-- Pillar 1: Quality Products -->
+          <article class="nx-bento-card" data-nx-reveal>
+            <div class="nx-bento-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+              </svg>
+            </div>
+            <span class="nx-bento-card__num">PILLAR 01</span>
+            <h3 class="nx-bento-card__title">Quality Products</h3>
+            <p class="nx-bento-card__desc">
+              Every soap, serum, and cream is handcrafted in small artisanal batches to preserve bio-active freshness, texture integrity, and authentic botanical potency.
+            </p>
+            <span class="nx-bento-card__tag">42+ Verified Formulas</span>
+          </article>
+
+          <!-- Pillar 2: Carefully Selected Ingredients -->
+          <article class="nx-bento-card nx-bento-card--accent" data-nx-reveal>
+            <div class="nx-bento-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+              </svg>
+            </div>
+            <span class="nx-bento-card__num">PILLAR 02</span>
+            <h3 class="nx-bento-card__title">Carefully Selected Ingredients</h3>
+            <p class="nx-bento-card__desc">
+              Sourced directly from trusted herbal growers: pure Manjistha, Pachai Karpooram, Vetpalai, Avaram Poo, Wild Turmeric, Goat Milk, and Cold-Pressed Oils.
+            </p>
+            <span class="nx-bento-card__tag">Zero Parabens &amp; Sulphates</span>
+          </article>
+
+          <!-- Pillar 3: Everyday Beauty Care -->
+          <article class="nx-bento-card" data-nx-reveal>
+            <div class="nx-bento-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <span class="nx-bento-card__num">PILLAR 03</span>
+            <h3 class="nx-bento-card__title">Everyday Beauty Care</h3>
+            <p class="nx-bento-card__desc">
+              Transparently categorized for Oily, Dry, Normal, and Sensitive skin &mdash; with our 6 Sensitive-Skin Approved soaps clearly labeled across every product card.
+            </p>
+            <span class="nx-bento-card__tag">Dermatologically Mindful</span>
+          </article>
+
+          <!-- Pillar 4: Customer Satisfaction -->
+          <article class="nx-bento-card nx-bento-card--dark" data-nx-reveal>
+            <div class="nx-bento-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </div>
+            <span class="nx-bento-card__num">PILLAR 04</span>
+            <h3 class="nx-bento-card__title">Customer Satisfaction</h3>
+            <p class="nx-bento-card__desc">
+              Seamless state-wise courier selection (ST Courier, French Express, Professional, DTDC, India Post), live tracking, and direct WhatsApp skincare consultations.
+            </p>
+            <span class="nx-bento-card__tag">Direct WhatsApp Support</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ======================================================================
+         8. EXCLUSIVE OFFERS EXPERIENCE (#exclusive-offers)
+         Promotional Luxury Bundles, Offer Code Copy & Shop Now Interactions
+         ====================================================================== -->
+    <section id="exclusive-offers" class="nx-offers" aria-labelledby="nxOffersHeading">
+      <div class="sh-container">
+        <div class="nx-offers__banner" data-nx-reveal>
+          <!-- Banner Folder Background Showcase Layer -->
+          <div class="nx-offers__bg-media" aria-hidden="true">
+            <img
+              src="image/banner/Natural Manjistha Soap Skincare Ad.png"
+              alt=""
+              class="nx-offers__bg-img"
+              loading="lazy"
+            />
+            <div class="nx-offers__bg-veil"></div>
+          </div>
+
+          <div class="nx-offers__copy">
+            <span class="nx-offers__pill">
+              <span class="nx-offers__pill-dot" aria-hidden="true"></span>
+              LIMITED-EDITION APOTHECARY OFFERS &bull; UP TO 44% OFF
+            </span>
+            <h2 id="nxOffersHeading" class="nx-offers__title">
+              Curated Glow &amp; Revival <em>Collector Editions</em>
+            </h2>
+            <p class="nx-offers__desc">
+              Experience our highest-rated serums, artisanal soaps, and herbal hair elixirs at special direct-from-makers pricing. Hand-packed fresh and dispatched with state-wise courier choice.
+            </p>
+
+            <div class="nx-offers__code-box">
+              <a href="category/category-1.html" class="nx-offers__cta-btn">
+                <span class="nx-offers__cta-label">Claim serum offer</span>
+                <span class="nx-offers__cta-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+  
+    <!-- ======================================================================
+         7. CUSTOMER LOVE & TESTIMONIALS (#customer-love)
+         Editorial Review Carousel with Star Ratings & Product-Used Badges
+         ====================================================================== -->
+    <section id="wySection" class="wy" aria-label="Customer reviews" data-anchor="customer-love">
+      <div class="wy__sticky">
+        <video class="wy__video" src="image/1.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+        <div class="wy__veil" aria-hidden="true"></div>
+        <div class="wy__word" aria-hidden="true">LOVED</div>
+        <div class="wy__head">
+          <h2>Real Stories of <em>Botanical Transformation</em></h2>
+        </div>
+        <div class="wy__scene">
+          <div class="wy__stage">
+            <span class="wy__ring wy__ring--1" aria-hidden="true"></span>
+            <span class="wy__ring wy__ring--2" aria-hidden="true"></span>
+            <div class="wy__orb" aria-hidden="true"><span class="wy__orb-glow"></span><img data-wy-orb-a alt="" /><img data-wy-orb-b alt="" /></div>
+          </div>
+        </div>
+        <nav class="wy__dots" aria-label="Reviews"></nav>
+        <div class="wy__count" data-wy-count><b>01</b> / 14</div>
+        <div class="wy__rating" aria-hidden="true"><b>5.0</b><span>&#9733;&#9733;&#9733;&#9733;&#9733;</span><small>Verified customer reviews</small></div>
+      </div>
+    </section>
+
+
+    
+    <!-- ======================================================================
+         COMPLETE INTERACTIVE PRODUCT CATALOGUE & PINCODE SHIPPING SYSTEM
+         (Hidden on Homepage per user request — products accessed via Category Pages)
+         ====================================================================== -->
+    <section id="catalog-section" class="sh-section" aria-labelledby="catalogHeading" hidden style="display: none !important;">
+      <div class="sh-container">
+        <div class="sh-section__head">
+          <div>
+            <span class="nx-eyebrow">COMPLETE APOTHECARY INDEX &bull; 13 CATEGORIES</span>
+            <h2 id="catalogHeading" class="nx-headline">Explore All <em>Handmade Products</em></h2>
+            <p class="sh-section__subtitle">
+              Filter by any of our 13 dedicated categories, 4 skin-type guides, or 9 targeted concerns. Every card displays its mandatory <strong>Skin Suitability Note</strong> directly below the description.
+            </p>
+          </div>
+          <button type="button" class="sh-pill is-active" data-filter-btn data-filter-type="all" data-filter-value="all">
+            Show All 42 Products
+          </button>
+        </div>
+
+        <!-- 12 Dedicated Category Page Links Ribbon -->
+        <div class="sh-cat-ribbon">
+          <a href="category/category-1.html" class="sh-cat-tile gw-media-link">
+            <img src="image/Serum Collection/2.png" alt="Serum Collection" class="sh-cat-tile__img" loading="lazy" />
+            <span class="sh-cat-tile__title">1. Serum Collection</span>
+            <span class="sh-cat-tile__count">5 Products &rarr;</span>
+          </a>
+          <a href="category/category-2.html" class="sh-cat-tile gw-media-link">
+            <img src="image/Soap/6.png" alt="Soap Collection" class="sh-cat-tile__img" loading="lazy" />
+            <span class="sh-cat-tile__title">2. Soap Collection</span>
+            <span class="sh-cat-tile__count">16 Products &rarr;</span>
+          </a>
+          <a href="category/category-3.html" class="sh-cat-tile gw-media-link">
+            <img src="image/Cream/Manjistha Cream Herbal Skincare Display_03.png" alt="Face Cream Collection" class="sh-cat-tile__img" loading="lazy" />
+            <span class="sh-cat-tile__title">3. Face Cream</span>
+            <span class="sh-cat-tile__count">3 Products &rarr;</span>
+          </a>
+          <a href="category/category-4.html" class="sh-cat-tile gw-media-link">
+            <img src="image/Face Wash Gel/Greenlake Manjistha Face Wash Still Life_01.png" alt="Face Wash Collection" class="sh-cat-tile__img" loading="lazy" />
+            <span class="sh-cat-tile__title">4. Face Wash</span>
+            <span class="sh-cat-tile__count">4 Products &rarr;</span>
+          </a>
+          <a href="category/category-5.html" class="sh-cat-tile gw-media-link">
+            <img src="image/Face Gel Collection/Saffron Fresh Face Gel Botanical Still Life_01.png" alt="Face Gel Collection" class="sh-cat-tile__img" loading="lazy" />
+            <span class="sh-cat-tile__title">5. Face Gels</span>
+            <span class="sh-cat-tile__count">5 Products &rarr;</span>
+          </a>
+          <a href="category/category-6.html" class="sh-cat-tile gw-media-link">
+            <img src="image/Lip Balm/1.png" alt="Lip Balm Collection" class="sh-cat-tile__img" loading="lazy" />
+            <span class="sh-cat-tile__title">6. Lip Balm</span>
+            <span class="sh-cat-tile__count">3 Products &rarr;</span>
+          </a>
+          <a href="category/category-7.html" class="sh-cat-tile gw-media-link">
+            <img src="image/Shampoo Collection/Hibiscus Shampoo Botanical Display_04.png" alt="Shampoo Collection" class="sh-cat-tile__img" loading="lazy" />
+            <span class="sh-cat-tile__title">7. Shampoo</span>
+            <span class="sh-cat-tile__count">4 Products &rarr;</span>
+          </a>
+          <a href="category/category-8.html" class="sh-cat-tile gw-media-link">
+            <img src="image/Face Toner Collection/Rose Toner in a Blooming Garden_02.png" alt="Face Toner Collection" class="sh-cat-tile__img" loading="lazy" />
+            <span class="sh-cat-tile__title">8. Face Toner</span>
+            <span class="sh-cat-tile__count">2 Products &rarr;</span>
+          </a>
+          <a href="category/category-9.html" class="sh-cat-tile gw-media-link">
+            <img src="image/Moisturizer Collection/Greenlake Ceramide Moisturizer Botanical Still Life_01.png" alt="Moisturizer Collection" class="sh-cat-tile__img" loading="lazy" />
+            <span class="sh-cat-tile__title">9. Moisturizer</span>
+            <span class="sh-cat-tile__count">1 Product &rarr;</span>
+          </a>
+          <a href="category/category-10.html" class="sh-cat-tile gw-media-link">
+            <img src="image/Face Pack Collection/Organic Detan Pack Spa Display_01.png" alt="Face Pack Collection" class="sh-cat-tile__img" loading="lazy" />
+            <span class="sh-cat-tile__title">10. Face Pack</span>
+            <span class="sh-cat-tile__count">2 Products &rarr;</span>
+          </a>
+          <a href="category/category-11.html" class="sh-cat-tile gw-media-link">
+            <img src="image/Body Lotion/Papaya Body Lotion Botanical Glow_01.png" alt="Body Lotion Collection" class="sh-cat-tile__img" loading="lazy" />
+            <span class="sh-cat-tile__title">11. Body Lotion</span>
+            <span class="sh-cat-tile__count">1 Product &rarr;</span>
+          </a>
+          <a href="category/category-12.html" class="sh-cat-tile gw-media-link">
+            <img src="image/Hari Oil/Greenlake Herbal Hair Oil Botanical Showcase_01.png" alt="Oil Collection" class="sh-cat-tile__img" loading="lazy" />
+            <span class="sh-cat-tile__title">12. Oil Collection</span>
+            <span class="sh-cat-tile__count">2 Products &rarr;</span>
+          </a>
+          <a href="category/category-13.html" class="sh-cat-tile gw-media-link">
+            <img src="image/hairdye/Greenhido Herbal Hair Dye Pouch.png" alt="Hair Dye Collection" class="sh-cat-tile__img" loading="lazy" />
+            <span class="sh-cat-tile__title">13. Hair Dye</span>
+            <span class="sh-cat-tile__count">1 Product &rarr;</span>
+          </a>
+        </div>
+
+        <div class="sh-filter-bar" role="region" aria-label="Filter Products by Skin Type or Concern">
+          <div class="sh-filter-row">
+            <span class="sh-filter-row__label">By Skin Type:</span>
+            <button type="button" class="sh-pill is-active" data-filter-btn data-filter-type="all" data-filter-value="all">All Products</button>
+            <button type="button" class="sh-pill" data-filter-btn data-filter-type="skintype" data-filter-value="Oily">Oily Skin Type</button>
+            <button type="button" class="sh-pill" data-filter-btn data-filter-type="skintype" data-filter-value="Dry">Dry Skin Type</button>
+            <button type="button" class="sh-pill" data-filter-btn data-filter-type="skintype" data-filter-value="Normal">Normal Skin Type</button>
+            <button type="button" class="sh-pill sh-pill--sensitive" data-filter-btn data-filter-type="skintype" data-filter-value="Sensitive">
+              ✓ Suitable for Sensitive Skin (6 Approved Soaps)
+            </button>
+          </div>
+
+          <div class="sh-filter-row">
+            <span class="sh-filter-row__label">Shop by Concern:</span>
+            <button type="button" class="sh-pill" data-filter-btn data-filter-type="concern" data-filter-value="Oil Control & Acne Care">1. Oil Control &amp; Acne</button>
+            <button type="button" class="sh-pill" data-filter-btn data-filter-type="concern" data-filter-value="Pigmentation, Dark Spots & Skin Brightening">2. Pigmentation &amp; Brightening</button>
+            <button type="button" class="sh-pill" data-filter-btn data-filter-type="concern" data-filter-value="Anti-Aging, Fine Lines & Wrinkles">3. Anti-Aging &amp; Wrinkles</button>
+            <button type="button" class="sh-pill" data-filter-btn data-filter-type="concern" data-filter-value="Dryness & Deep Moisturization">4. Dryness &amp; Moisture</button>
+            <button type="button" class="sh-pill" data-filter-btn data-filter-type="concern" data-filter-value="Skin Allergies, Itching & Sensitive Care">5. Skin Allergies &amp; Itching</button>
+            <button type="button" class="sh-pill" data-filter-btn data-filter-type="concern" data-filter-value="Tan Removal & Sun Protection">6. Tan Removal &amp; SPF</button>
+            <button type="button" class="sh-pill" data-filter-btn data-filter-type="concern" data-filter-value="Hair Fall, Hair Growth & Scalp Care">7. Hair Fall &amp; Growth</button>
+            <button type="button" class="sh-pill" data-filter-btn data-filter-type="concern" data-filter-value="Grey Coverage & Natural Hair Color">8. Grey Coverage</button>
+            <button type="button" class="sh-pill" data-filter-btn data-filter-type="concern" data-filter-value="Lip Care">9. Lip Care</button>
+          </div>
+        </div>
+
+        <div class="sh-catalog-status">
+          <span id="shCatalogStatusText">Showing all 42 nature-inspired products across 12 categories</span>
+          <span>Currency: Indian Rupees (₹)</span>
+        </div>
+
+        <div id="shProductGrid" class="sh-product-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Pincode Courier Selection, Shipping & Parcel Tracking (Hidden per user request) -->
+    <section id="shipping-tracking-section" class="sh-section sh-section--alt" aria-labelledby="shippingHeading" hidden style="display: none !important;">
+      <div class="sh-container">
+        <div class="sh-section__head">
+          <div>
+            <span class="nx-eyebrow">OFFICIAL CHECKOUT &amp; LOGISTICS SYSTEM</span>
+            <h2 id="shippingHeading" class="sh-section__title">Pincode-Based Courier Selection, Shipping &amp; Parcel Tracking</h2>
+            <p class="sh-section__subtitle">
+              Automatic state detection from your 6-digit PIN code with permitted courier selection and weight-based shipping calculation.
+            </p>
+          </div>
+        </div>
+
+        <div class="sh-shipping-grid">
+          <div class="sh-card-panel">
+            <span class="sh-mega__eyebrow">1 &amp; 2. Pincode Courier &amp; State-Wise Shipping</span>
+            <h3 class="sh-skintype-card__title">Live Checkout Shipping Estimator</h3>
+            <p class="sh-skintype-card__desc">
+              Enter any valid 6-digit Indian PIN code to automatically identify your state and display only the permitted courier services.
+            </p>
+
+            <div class="sh-form-row">
+              <div class="sh-form-group">
+                <label for="shPincodeInput" class="sh-form-label">Customer 6-Digit PIN Code</label>
+                <input type="text" id="shPincodeInput" class="sh-input" value="" maxlength="6" placeholder="e.g. 605001 / 600001" />
+              </div>
+              <div class="sh-form-group">
+                <label for="shWeightInput" class="sh-form-label">Total Parcel Weight (Grams)</label>
+                <input type="number" id="shWeightInput" class="sh-input" value="600" min="50" step="50" />
+              </div>
+            </div>
+
+            <span class="sh-form-label">Permitted Courier Services for Your State (Click to Select):</span>
+            <div id="shCourierOptions" class="sh-courier-list"></div>
+
+            <div id="shShippingResult" class="sh-shipping-result" aria-live="polite"></div>
+
+            <table class="sh-rate-table" aria-label="State-Wise Shipping Charges">
+              <thead>
+                <tr>
+                  <th>State / Region</th>
+                  <th>Permitted Couriers</th>
+                  <th>Base (Up to 1 kg)</th>
+                  <th>Above 1 kg (+ per 700 g)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Tamil Nadu</strong> (600–643)</td>
+                  <td>ST Courier, French Express, Professional, DTDC, India Post</td>
+                  <td>₹60 (India Post: ₹70)</td>
+                  <td>+₹30 per 700 g or part</td>
+                </tr>
+                <tr>
+                  <td><strong>KL, KA, AP &amp; TS</strong></td>
+                  <td>Professional Courier, DTDC, India Post</td>
+                  <td>₹90</td>
+                  <td>+₹30 per 700 g or part</td>
+                </tr>
+                <tr>
+                  <td><strong>Other States (Rest of India)</strong></td>
+                  <td>Professional Courier, DTDC, India Post</td>
+                  <td>₹150</td>
+                  <td>+₹50 per 700 g or part</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="sh-card-panel">
+            <span class="sh-mega__eyebrow">3 &amp; 4. Parcel Tracking &amp; WhatsApp Support</span>
+            <h3 class="sh-skintype-card__title">Track Your Dispatched Order</h3>
+            <p class="sh-skintype-card__desc">
+              Once your order is dispatched, your Tracking ID / Consignment Number is shared via My Orders, WhatsApp, SMS, and Email.
+            </p>
+
+            <div class="sh-form-row">
+              <div class="sh-form-group">
+                <label for="shTrackingIdInput" class="sh-form-label">Tracking ID / Consignment No.</label>
+                <input type="text" id="shTrackingIdInput" class="sh-input" placeholder="e.g. SH202688419IN" value="SH202688419IN" />
+              </div>
+              <div class="sh-form-group">
+                <label for="shTrackingCourierSelect" class="sh-form-label">Select Dispatched Courier</label>
+                <select id="shTrackingCourierSelect" class="sh-input">
+                  <option value="ST Courier">ST Courier</option>
+                  <option value="French Express">French Express</option>
+                  <option value="Professional Courier">Professional Courier</option>
+                  <option value="DTDC">DTDC</option>
+                  <option value="India Post">India Post</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="button" id="shTrackSubmitBtn" class="sh-btn sh-btn--primary">
+              Track Consignment Status &rarr;
+            </button>
+
+            <div id="shTrackingOutput" class="sh-tracking-cta-wrap" aria-live="polite"></div>
+
+            <div class="sh-whatsapp-support-box">
+              <p>
+                “If you experience any difficulty tracking your parcel or if the tracking information is not displayed correctly, please contact our official WhatsApp support account immediately.”
+              </p>
+              <a
+                href="https://wa.me/919487281913?text=Hello%20Shine%20and%20Happy%20Support%2C%20I%20need%20assistance%20tracking%20my%20parcel."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="sh-whatsapp-btn"
+              >
+                <span>Chat on Official WhatsApp Support (+91 94872 81913)</span>
+                <span>&nearr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shopping Bag Drawer -->
+  <aside id="shCartDrawer" class="sh-cart-drawer" role="dialog" aria-modal="true" aria-label="Shopping Bag" aria-hidden="true">
+    <div class="sh-mobile-drawer__header">
+      <div>
+        <span class="sh-mega__eyebrow">Your Botanical Selection</span>
+        <h2 class="sh-skintype-card__title">Shopping Bag</h2>
+      </div>
+      <button type="button" id="shCartCloseBtn" class="sh-mobile-drawer__close" aria-label="Close shopping bag">
+        &#10005;
+      </button>
+    </div>
+
+    <div id="shCartItems" class="sh-mobile-drawer__body"></div>
+
+    <div class="sh-mobile-drawer__footer">
+      <div class="sh-cart-summary-row">
+        <span>Estimated Parcel Weight:</span>
+        <strong id="shCartWeight">0 kg</strong>
+      </div>
+      <div class="sh-cart-summary-row sh-cart-summary-row--bold">
+        <span>Bag Subtotal:</span>
+        <span id="shCartSubtotal">₹0</span>
+      </div>
+      <a href="#shipping-tracking-section" class="sh-btn sh-btn--primary" id="shProceedShippingBtn">
+        Calculate Pincode Shipping &amp; Courier &rarr;
+      </a>
+      <a
+        href="https://wa.me/919487281913?text=Hello%20Shine%20and%20Happy%2C%20I%20would%20like%20to%20place%20an%20order."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="sh-whatsapp-btn"
+      >
+        Order / Enquire via Official WhatsApp (9487281913)
+      </a>
+    </div>
+  </aside>
+
+  <!-- ========================================================================
+       11. PREMIUM FOOTER (#contact-section)
+       Brand Logo, Quick Nav, Categories, Support, Contact, Socials & Payments
+       ======================================================================== -->
+  <footer id="contact-section" class="nx-footer" role="contentinfo">
+    <div class="nx-footer__bg" aria-hidden="true">
+      <div class="nx-footer__scenes">
+        <img src="image/all_cat_banner/Natural Herbal Hair Oil Ritual_09.png" alt="" class="nx-footer__scene nx-footer__scene--1" loading="lazy" />
+        <img src="image/all_cat_banner/Radiant Rice Milk Shampoo Spa Scene_07.png" alt="" class="nx-footer__scene nx-footer__scene--2" loading="lazy" />
+        <img src="image/all_cat_banner/Serum_banner_01.png" alt="" class="nx-footer__scene nx-footer__scene--3" loading="lazy" />
+        <img src="image/all_cat_banner/Aloe Vera Freshness Skincare Ad_10.png" alt="" class="nx-footer__scene nx-footer__scene--4" loading="lazy" />
+      </div>
+      <div class="nx-footer__veil"></div>
+      <div class="nx-footer__glow nx-footer__glow--peach"></div>
+      <div class="nx-footer__glow nx-footer__glow--rose"></div>
+      <div class="nx-footer__wave"></div>
+      <div id="nxFooterMotes" class="nx-footer__motes"></div>
+    </div>
+
+    <div class="sh-container">
+      <div class="nx-footer__top">
+        <!-- Section 1: Brand Identity -->
+        <div class="nx-footer__brand-col">
+          <a href="#hero" class="sh-brand">
+            <div class="sh-brand__logo-wrap">
+              <img src="image/logo/logo.jpeg" alt="Shine and Happy Greenlake Naturals Logo" class="sh-brand__logo" />
+            </div>
+            <div class="sh-brand__text">
+              <span class="sh-brand__title nx-footer__brand-name">Shine &amp; Happy</span>
+              <span class="sh-brand__subtitle">&mdash; உங்கள் அழகின் அடையாளம் &mdash;</span>
+            </div>
+          </a>
+          <p class="nx-footer__bio">
+            Nature-Inspired Care for Your Hair &amp; Skin. Handcrafted with traditional herbs, roots, flowers, and cold-pressed oils.
+          </p>
+          <div class="nx-footer__socials">
+            <a href="https://instagram.com/happyshine2025" target="_blank" rel="noopener noreferrer" class="nx-social-pill" aria-label="Instagram @happyshine2025">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <span>Instagram &ndash; @happyshine2025</span>
+            </a>
+            <a href="https://wa.me/919487281913" target="_blank" rel="noopener noreferrer" class="nx-social-pill" aria-label="WhatsApp Concierge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span>WhatsApp Concierge</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Section 2: Quick Links & 4 Main Categories -->
+        <div class="nx-footer__links-col">
+          <div>
+            <h3 class="nx-footer__heading">Quick Links</h3>
+            <ul class="nx-footer__list">
+              <li><a href="#hero">Home / Hero Showcase</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="#best-sellers">Best Sellers</a></li>
+              <li><a href="#contact-section">Contact Us</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="nx-footer__heading">Shop Categories</h3>
+            <ul class="nx-footer__list">
+              <li><a href="category/hair-care.html" class="nx-footer__cat-link">Hair Care</a></li>
+              <li><a href="category/skin-care.html" class="nx-footer__cat-link">Skin Care</a></li>
+              <li><a href="category/lip-care.html" class="nx-footer__cat-link">Lip Care</a></li>
+              <li><a href="category/face-care.html" class="nx-footer__cat-link">Face Care</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Section 3: Customer Support -->
+        <div>
+          <h3 class="nx-footer__heading">Customer Support</h3>
+          <ul class="nx-footer__support-list">
+            <li class="nx-footer__support-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div>
+                <span class="nx-footer__support-label">Phone / WhatsApp</span>
+                <a href="tel:9487281913">+91 94872 81913</a>
+              </div>
+            </li>
+            <li class="nx-footer__support-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <div>
+                <span class="nx-footer__support-label">Email</span>
+                <a href="mailto:shineandhappy05@gmail.com">shineandhappy05@gmail.com</a>
+              </div>
+            </li>
+            <li class="nx-footer__support-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <div>
+                <span class="nx-footer__support-label">Instagram</span>
+                <a href="https://instagram.com/happyshine2025" target="_blank" rel="noopener noreferrer">@happyshine2025</a>
+              </div>
+            </li>
+            <li class="nx-footer__support-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              <a href="#shipping-tracking-section">Track Dispatched Parcel</a>
+            </li>
+            <li class="nx-footer__support-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <a href="#shipping-tracking-section">Pincode Courier Estimator</a>
+            </li>
+            <li class="nx-footer__support-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <a href="#shipping-tracking-section">Shipping Policy</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Footer: Copyright & Payment Badges -->
+      <div class="nx-footer__bottom">
+        <div class="nx-footer__bottom-left">
+          <div class="nx-footer__copy">
+            &copy; 2026 <strong>Shine and Happy (Greenlake Naturals)</strong>. All rights reserved.
+          </div>
+        </div>
+        <div class="nx-footer__payments" aria-label="Accepted Payment Methods">
+          <span class="nx-pay-badge">UPI</span>
+          <span class="nx-pay-badge">GPay</span>
+          <span class="nx-pay-badge">PhonePe</span>
+          <span class="nx-pay-badge">Visa</span>
+          <span class="nx-pay-badge">Mastercard</span>
+          <span class="nx-pay-badge">NetBanking</span>
+        </div>
+      </div>
+
+      <!-- Policy Links Below the Footer -->
+      <nav class="nx-footer__policy-bar" aria-label="Policy Links">
+        <a href="terms-and-conditions.html" class="nx-footer__policy-link">Terms &amp; Conditions</a>
+        <span class="nx-footer__policy-sep" aria-hidden="true">&bull;</span>
+        <a href="privacy-policy.html" class="nx-footer__policy-link">Privacy Policy</a>
+        <span class="nx-footer__policy-sep" aria-hidden="true">&bull;</span>
+        <a href="return-refund-policy.html" class="nx-footer__policy-link">Return Policy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/global-cursor.js" defer></script>
+  <!-- Lenis + GSAP + ScrollTrigger via CDN -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="api/catalog.php"></script>
+  <script src="js/concerns-data.js"></script>
+  <script src="header-component/js/header.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/skin-insights.js"></script>
+  <script src="js/index-animations.js"></script>
+  <script src="js/hero-bg-effects.js"></script>
+  <script src="js/footer-bg.js"></script>
+  <script src="js/five-pillars-fx.js"></script>
+  <!-- <script src="js/festival-celebration.js" defer></script> (Popup Hidden per request) -->
+  <script>window.SH_REVIEWS = [{"name": "inbasusil", "quote": "Thanks for the soap sister it's very nice fragrance I love it actually I think 10000times before order but I can't believe it's too useful for me I ll spread to my friend about manjistha soap thaks a lot my dear sister", "img": "image/Soap/6.png", "product": "Manjistha Soap"}, {"name": "ARLENE MARIYA", "quote": "Sister soap result super... Skin nalla glowva iruku ellarum kekraga face fresh ah brighta iruku enna use panreganu.. thank you sister.. 🙏", "img": "image/Soap/6.png", "product": "Manjistha Soap"}, {"name": "mahizhinivignesh", "quote": "Mam unga night cream 2 days ah apply panren morning varaikum nalla moisture ah soft ah skin iruku good result Day & night cream, manjistha soap use panitu iruken super result mam", "img": "image/Cream/Manjistha Cream Herbal Skincare Display_03.png", "product": "Day & Night Cream & Manjistha Soap"}, {"name": "suruthikrishnamoorthi", "quote": "I liked it so much ,my skin looks much better after using your soap ....so thatsy I try your premium manjistha soap now", "img": "image/Soap/15.png", "product": "Manjistha Soap (Premium)"}, {"name": "rithanya sundarraj", "quote": "Hi mam I have used your manjistha gel i had a viable result. Thank you so much for your suggestion mam ❤️", "img": "image/Face Gel Collection/Manjistha Fresh Face Gel Botanical Display_1.png", "product": "Manjistha Gel"}, {"name": "R.MARY", "quote": "Our vet palai soap very Excellent and benefits keep up 100 percentage Quality Every Batch production very Careful again Take car in our products.", "img": "image/Soap/5.png", "product": "Vetpalai Soap"}, {"name": "Verified Customer", "quote": "Hi geniune review. your product is awesome and the face looks bright and fresh. Thank you for the wonderful product. 😍", "img": "image/Soap/6.png", "product": "Shine & Happy"}, {"name": "Verified Customer", "quote": "Sis unga Redwine face wash super apram antha majistha soap semaya eruku skin ku nalla tan lam remove aguthu", "img": "image/Face Wash Gel/Red Wine Face Wash Gel Advertisement_02.png", "product": "Red Wine Face Wash & Manjistha Soap"}, {"name": "um26535", "quote": "Naa Ithathan Use Pandra Romba Supera irukku❤️", "img": "image/Soap/6.png", "product": "Soap Collection"}, {"name": "Verified Customer", "quote": "Already I'm using your product It's amazing and glowing", "img": "image/Soap/6.png", "product": "Shine & Happy"}, {"name": "Verified Customer", "quote": "Hi ur manjistha soap is really superb.. All my people loved it. Happy that im going to have same soap in all soap boxes..", "img": "image/Soap/6.png", "product": "Manjistha Soap"}, {"name": "Verified Customer", "quote": "Nejmave...ithu varai..Naa try panna soap lam...knjm harsh irukum...use panna odane..pink dot varum mam...potato soap three days use pandren...athu Mari ethume agala...mam...neega sollumothu kooda knjm doubt la thaan vangunen mam...but mild nd dryness illama..iruku", "img": "image/Soap/14.png", "product": "Potato Soap"}, {"name": "Verified Customer", "quote": "Hi sister i happy to say tis. My skin totally changed dark patches. I used u r soap last 4 months. C d defferent my face. Tnks to manjistha soap.", "img": "image/Soap/6.png", "product": "Manjistha Soap"}, {"name": "Browni Amala deepika", "quote": "Shop na random ah pathute iruthen mam normal shop neraya type use paniruken......vera herbal shop uh use paniruken but enaku unga manjusta romba super ah Iruku...en frnds ku soliruken....nanu 4 times order paniruken....en frnds ku soliruken.....", "img": "image/Soap/6.png", "product": "Manjistha Soap"}];</script>
+  <script src="js/index2.js"></script>
+</body>
+</html>

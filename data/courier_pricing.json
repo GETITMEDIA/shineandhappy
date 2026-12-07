@@ -1,0 +1,89 @@
+{
+  "sourceDocument": "image/document/website_shipping_tracking_support_instructions.pdf",
+  "origin": "Shine and Happy (Greenlake Naturals), Tamil Nadu, India",
+  "currency": "INR",
+  "baseWeightGrams": 700,
+  "incrementWeightGrams": 700,
+  "couriers": [
+    {
+      "id": "st-courier",
+      "name": "ST Courier",
+      "shortName": "ST Courier",
+      "trackingUrl": "https://stcourier.com/track/shipment",
+      "estimatedDelivery": null
+    },
+    {
+      "id": "french-express",
+      "name": "French Express",
+      "shortName": "French Express",
+      "trackingUrl": "https://frenchexpress.in/",
+      "estimatedDelivery": null
+    },
+    {
+      "id": "professional",
+      "name": "Professional Courier",
+      "shortName": "Professional Courier",
+      "trackingUrl": "https://www.tpcindia.com/",
+      "estimatedDelivery": null
+    },
+    {
+      "id": "dtdc",
+      "name": "DTDC",
+      "shortName": "DTDC",
+      "trackingUrl": "https://www.dtdc.in/trace.asp",
+      "estimatedDelivery": null
+    },
+    {
+      "id": "india-post",
+      "name": "India Post",
+      "shortName": "India Post",
+      "trackingUrl": "https://www.indiapost.gov.in/_layouts/15/dop.portal.tracking/trackconsignment.aspx",
+      "estimatedDelivery": null
+    }
+  ],
+  "regions": [
+    {
+      "zoneId": "TAMIL_NADU",
+      "name": "Tamil Nadu & Pondicherry",
+      "states": ["Tamil Nadu", "Pondicherry", "Puducherry"],
+      "pincodeRanges": [[600, 643]],
+      "permittedCouriers": ["st-courier", "french-express", "professional", "dtdc", "india-post"],
+      "baseCharges": {
+        "st-courier": 60,
+        "french-express": 60,
+        "professional": 60,
+        "dtdc": 60,
+        "india-post": 70
+      },
+      "additionalChargePer700g": 30
+    },
+    {
+      "zoneId": "SOUTH_INDIA",
+      "name": "Kerala, Karnataka, Andhra Pradesh & Telangana",
+      "states": ["Kerala", "Karnataka", "Andhra Pradesh", "Telangana"],
+      "pincodeRanges": [[670, 695], [560, 591], [500, 535]],
+      "permittedCouriers": ["professional", "dtdc", "india-post"],
+      "baseCharges": {
+        "professional": 90,
+        "dtdc": 90,
+        "india-post": 90
+      },
+      "additionalChargePer700g": 30
+    },
+    {
+      "zoneId": "REST_OF_INDIA",
+      "name": "Other States (North India / Rest of India)",
+      "states": ["Other States"],
+      "pincodeRanges": [[110, 499], [536, 559], [592, 599], [644, 669], [696, 855]],
+      "permittedCouriers": ["professional", "dtdc", "india-post"],
+      "baseCharges": {
+        "professional": 150,
+        "dtdc": 150,
+        "india-post": 150
+      },
+      "additionalChargePer700g": 50
+    }
+  ],
+  "supportMessage": "If you experience any difficulty tracking your parcel or if the tracking information is not displayed correctly, please contact our official WhatsApp support account immediately.",
+  "officialWhatsApp": "919487281913"
+}

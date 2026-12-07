@@ -1,0 +1,14 @@
+[
+    {
+        "id": "AGT-001",
+        "name": "Primary Dispatch Agent",
+        "email": "courier@shineandhappy.com",
+        "username": "courier",
+        "phone": "919487281913",
+        "passwordHash": "$2y$10$sDllcr6YxcGpEMdzWXYxH.zOwPSGFTB3osSo/5BjUWxfSbkk6jZSq",
+        "role": "admin_courier",
+        "active": true,
+        "createdAt": "2026-11-19T08:33:27+01:00",
+        "updatedAt": "2026-11-21T11:58:21+01:00"
+    }
+]

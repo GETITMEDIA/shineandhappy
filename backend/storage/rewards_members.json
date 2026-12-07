@@ -1,0 +1,62 @@
+{
+    "USR-42FC3EC5": {
+        "tier": "Shine Member",
+        "since": null,
+        "validUntil": null,
+        "history": [],
+        "eligibleSpend365": 150,
+        "cycleStart": "2026-11-19T15:22:43+05:30",
+        "cycleEnd": "2027-11-19T15:22:43+05:30",
+        "cycleSpend": 150
+    },
+    "USR-6EC45EA4": {
+        "tier": "Shine Member",
+        "since": null,
+        "validUntil": null,
+        "history": [],
+        "eligibleSpend365": 0,
+        "cycleStart": "2026-11-20T20:41:32+05:30",
+        "cycleEnd": "2027-11-20T20:41:32+05:30",
+        "cycleSpend": 0
+    },
+    "USR-A761C320": {
+        "tier": "Shine Member",
+        "since": null,
+        "validUntil": null,
+        "history": [],
+        "eligibleSpend365": 0,
+        "cycleStart": "2026-11-20T21:14:00+05:30",
+        "cycleEnd": "2027-11-20T21:14:00+05:30",
+        "cycleSpend": 0
+    },
+    "USR-7DF93EA6": {
+        "tier": "Shine Member",
+        "since": null,
+        "validUntil": null,
+        "history": [],
+        "eligibleSpend365": 0,
+        "cycleStart": "2026-11-20T21:22:33+05:30",
+        "cycleEnd": "2027-11-20T21:22:33+05:30",
+        "cycleSpend": 0
+    },
+    "USR-571C7D4E": {
+        "tier": "Shine Member",
+        "since": null,
+        "validUntil": null,
+        "history": [],
+        "eligibleSpend365": 0,
+        "cycleStart": "2026-11-20T21:56:29+05:30",
+        "cycleEnd": "2027-11-20T21:56:29+05:30",
+        "cycleSpend": 0
+    },
+    "USR-4A7960E3": {
+        "tier": "Shine Member",
+        "since": null,
+        "validUntil": null,
+        "history": [],
+        "eligibleSpend365": 0,
+        "cycleStart": "2026-11-20T22:23:41+05:30",
+        "cycleEnd": "2027-11-20T22:23:41+05:30",
+        "cycleSpend": 0
+    }
+}

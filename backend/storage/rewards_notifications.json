@@ -1,0 +1,56 @@
+[
+    {
+        "id": "NTF-261204-2FE79BFF",
+        "key": "credit:welcome:USR-42FC3EC5",
+        "customerId": "USR-42FC3EC5",
+        "type": "credit",
+        "message": "50 Shine Points (worth ₹5) are now available in your account. Valid till 04 Dec 2027.",
+        "createdAt": "2026-12-04T09:13:30+01:00",
+        "read": true
+    },
+    {
+        "id": "NTF-261204-434D4737",
+        "key": "credit:welcome:USR-6EC45EA4",
+        "customerId": "USR-6EC45EA4",
+        "type": "credit",
+        "message": "50 Shine Points (worth ₹5) are now available in your account. Valid till 04 Dec 2027.",
+        "createdAt": "2026-12-04T09:13:30+01:00",
+        "read": false
+    },
+    {
+        "id": "NTF-261204-99A02B8D",
+        "key": "credit:welcome:USR-A761C320",
+        "customerId": "USR-A761C320",
+        "type": "credit",
+        "message": "50 Shine Points (worth ₹5) are now available in your account. Valid till 04 Dec 2027.",
+        "createdAt": "2026-12-04T09:13:30+01:00",
+        "read": false
+    },
+    {
+        "id": "NTF-261204-D61C9B9F",
+        "key": "credit:welcome:USR-7DF93EA6",
+        "customerId": "USR-7DF93EA6",
+        "type": "credit",
+        "message": "50 Shine Points (worth ₹5) are now available in your account. Valid till 04 Dec 2027.",
+        "createdAt": "2026-12-04T09:13:30+01:00",
+        "read": false
+    },
+    {
+        "id": "NTF-261204-F881B644",
+        "key": "credit:welcome:USR-571C7D4E",
+        "customerId": "USR-571C7D4E",
+        "type": "credit",
+        "message": "50 Shine Points (worth ₹5) are now available in your account. Valid till 04 Dec 2027.",
+        "createdAt": "2026-12-04T09:13:30+01:00",
+        "read": false
+    },
+    {
+        "id": "NTF-261204-8A09120C",
+        "key": "credit:welcome:USR-4A7960E3",
+        "customerId": "USR-4A7960E3",
+        "type": "credit",
+        "message": "50 Shine Points (worth ₹5) are now available in your account. Valid till 04 Dec 2027.",
+        "createdAt": "2026-12-04T09:13:30+01:00",
+        "read": false
+    }
+]

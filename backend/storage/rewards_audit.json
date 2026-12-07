@@ -1,0 +1,16 @@
+[
+    {
+        "id": "AUD-261204-28AA664F",
+        "at": "2026-12-04T15:39:12+05:30",
+        "actor": "Main Website Administrator <admin@shineandhappy.com>",
+        "action": "sync",
+        "detail": "Manual sync — 0 change(s)"
+    },
+    {
+        "id": "AUD-261207-EC13B113",
+        "at": "2026-12-07T10:21:20+05:30",
+        "actor": "Developer (final report §23)",
+        "action": "settings.version",
+        "detail": "Saved settings version 2 effective 2026-12-07T10:21:20+05:30 — Approved rewards display: Shine / Silver Shine 5% off / Gold Shine 10% off, everyone earns 2%"
+    }
+]

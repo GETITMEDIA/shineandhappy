@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /admin-main/
+Disallow: /admin-courier/
+Disallow: /backend/
+Disallow: /customer/
+Disallow: /scratch/
+Disallow: /checkout.html
+Disallow: /my-account.html
+Disallow: /my-orders.html
+Disallow: /my-order-tracking.html
+Disallow: /test_pages.php
+
+# Replace YOUR-DOMAIN with the live domain (example: https://www.example.com/sitemap.php)
+Sitemap: https://YOUR-DOMAIN/sitemap.php

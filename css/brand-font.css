@@ -1,0 +1,20 @@
+/* Shine & Happy — one font family for the entire website: Lato.
+   Loaded last on every page. Tamil text falls back to Noto Sans Tamil (Lato has no Tamil glyphs).
+   Technical codes (AWB / IDs in <code>, <pre>, <kbd>) keep a monospace font for readability. */
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400;1,700&family=Noto+Sans+Tamil:wght@400;600;700&display=swap');
+
+:root {
+  --sh-font: 'Lato', 'Noto Sans Tamil', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --shx-sans: var(--sh-font);
+  --shx-serif: var(--sh-font);
+}
+
+html, body, body *, input, select, textarea, button {
+  font-family: var(--sh-font) !important;
+}
+
+code, pre, kbd, samp, code *, pre * {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+}
+
+h1, h2, h3, h4, h5, h6 { letter-spacing: -0.01em; }

@@ -1,0 +1,60 @@
+{
+    "website": {
+        "brandName": "Shine & Happy (Greenlake Naturals)",
+        "supportPhone": "+91 94872 81913",
+        "supportEmail": "shineandhappy05@gmail.com",
+        "instagram": "@happyshine2025",
+        "originLocation": "Tamil Nadu, India",
+        "currency": "INR",
+        "supportHours": "Monday–Saturday, 10 AM–6 PM IST; Sunday closed",
+        "facebookUrl": "",
+        "youtubeUrl": ""
+    },
+    "razorpay": {
+        "mode": "LIVE",
+        "keyId": "rzp_live_U2pPEX0NGLoitu",
+        "keySecret": "e3frm6k2dMtltjFOQDLYgiJs",
+        "webhookSecret": "e3frm6k2dMtltjFOQDLYgiJs"
+    },
+    "whatsapp": {
+        "enabled": true,
+        "apiVersion": "v19.0",
+        "phoneNumberId": "1386228521250197",
+        "accessToken": "EAAaR8JJZBlCQBTBzvyRIO0f4VRZApb9DlszMUXq9QjgfyeLfUbLW1sEwItoH0D7W6aBc24nto7b5Ue3QbZAB4xYLsZC1eJETw5wzlIBmjwaFgWejDsZCe6ZB6N0zT0RHA5i2NZCIY57nViK0L1wDQzQHFXoS84jxvMoxXr8fdmYIbZCKdMNLDXKWIyHJxskQg40SEp9InyoKENzYh3L64TdZAOUpDejPj0tvcel7rjc73wj2ZBAFMa8NqIauzBtP8Pda9zIRhFybVlvk9sLXZBLj0NRoMoK7znBKThjnI8SsAZDZD",
+        "ownerNumber": "919487281913",
+        "ownerNumber2": "",
+        "agentNumber": "919487281913",
+        "adminNumber": "919487281913",
+        "useTemplates": false,
+        "templateLanguage": "en_US",
+        "customerTemplate": "order_confirmation_template",
+        "ownerTemplate": "new_order_owner_alert",
+        "agentTemplate": "new_order_agent_alert"
+    },
+    "email": {
+        "enabled": true,
+        "ownerEmail": "shineandhappy05@gmail.com",
+        "fromEmail": "shineandhappy05@gmail.com",
+        "fromName": "Shine & Happy (Greenlake Naturals)",
+        "smtpHost": "smtp.gmail.com",
+        "smtpPort": 587,
+        "smtpUsername": "shineandhappy05@gmail.com",
+        "smtpPassword": "xvuh jxak qkxn cgdh",
+        "smtpEncryption": "tls"
+    },
+    "courierDefaults": {
+        "tnBaseCharge": 60,
+        "southBaseCharge": 90,
+        "roiBaseCharge": 150,
+        "extraPer100g": 10,
+        "freeShippingThreshold": 0
+    },
+    "auth": {
+        "googleClientId": "1055296698539-u4tg5c2ou5gf9fslb0dctqpk4uho0u06.apps.googleusercontent.com",
+        "googleClientSecret": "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",
+        "smsProvider": "",
+        "smsApiKey": "",
+        "smsSenderId": "SHINEH",
+        "otpExpirySeconds": 300
+    }
+}

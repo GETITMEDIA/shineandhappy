@@ -1,0 +1,23 @@
+[
+    {
+        "id": "camp_20261122_site15",
+        "name": "Site-Wide 15% OFF - 4 Days Special",
+        "type": "sitewide",
+        "activation": "auto",
+        "code": "",
+        "discountType": "percent",
+        "value": 15,
+        "productIds": [],
+        "categoryIds": [],
+        "comboItems": [],
+        "minOrder": 0,
+        "maxDiscount": 0,
+        "usageLimit": 0,
+        "usedCount": 0,
+        "startAt": "2026-11-22T00:00",
+        "endAt": "2026-11-26T23:59",
+        "enabled": false,
+        "createdAt": "2026-11-22T10:48:45+01:00",
+        "updatedAt": "2026-12-01T12:34:44+01:00"
+    }
+]

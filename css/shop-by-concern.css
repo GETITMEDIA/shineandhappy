@@ -1,0 +1,848 @@
+/* ==========================================================================
+   SHOP BY CONCERN — LUXURY EDITORIAL BOTANICAL DESIGN SYSTEM
+   Shine & Happy (Greenlake Naturals)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Homepage Section (.gw-concern-section)
+   -------------------------------------------------------------------------- */
+.gw-concern-section {
+  position: relative;
+  background: 
+    radial-gradient(ellipse 70% 50% at 50% -10%, rgba(197, 155, 39, 0.12) 0%, transparent 65%),
+    radial-gradient(circle at 100% 25%, rgba(23, 68, 50, 0.05) 0%, transparent 55%),
+    radial-gradient(circle at 0% 75%, rgba(217, 119, 54, 0.05) 0%, transparent 55%),
+    #fcfaf6;
+  padding: clamp(4.5rem, 7.5vw, 7.5rem) 0;
+  overflow: hidden;
+}
+
+/* Luxury hairline gold divider at the top with center glow */
+.gw-concern-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 1360px;
+  height: 1px;
+  background: linear-gradient(
+    90deg, 
+    transparent 0%, 
+    rgba(197, 155, 39, 0.28) 25%, 
+    rgba(23, 68, 50, 0.4) 50%, 
+    rgba(197, 155, 39, 0.28) 75%, 
+    transparent 100%
+  );
+}
+
+/* Subtle luxury bottom divider */
+.gw-concern-section::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 1360px;
+  height: 1px;
+  background: linear-gradient(
+    90deg, 
+    transparent 0%, 
+    rgba(197, 155, 39, 0.2) 30%, 
+    rgba(23, 68, 50, 0.25) 50%, 
+    rgba(197, 155, 39, 0.2) 70%, 
+    transparent 100%
+  );
+}
+
+.gw-concern-head {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto clamp(2.5rem, 4.5vw, 3.8rem);
+  position: relative;
+  z-index: 2;
+}
+
+/* Frosted glass botanical eyebrow capsule */
+.gw-concern-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.45rem 1.25rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(197, 155, 39, 0.38);
+  color: #174432;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 1.15rem;
+  box-shadow: 0 4px 18px rgba(23, 68, 50, 0.06), 0 1px 3px rgba(0, 0, 0, 0.02);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gw-concern-eyebrow:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 22px rgba(23, 68, 50, 0.1);
+  border-color: rgba(197, 155, 39, 0.55);
+}
+
+/* Editorial Cormorant Garamond Heading */
+.gw-concern-heading {
+  font-family: 'Lato', sans-serif;
+  font-size: clamp(2.4rem, 4.4vw, 3.6rem);
+  font-weight: 600;
+  line-height: 1.15;
+  color: #14281f;
+  margin: 0 0 1.1rem;
+  letter-spacing: -0.015em;
+}
+
+/* Gold to Terracotta metallic gradient accent on em */
+.gw-concern-heading em {
+  font-style: normal;
+  font-weight: 500;
+  color: #174432;
+  display: inline-block;
+}
+
+.gw-concern-subtitle {
+  font-family: 'Lato', system-ui, -apple-system, sans-serif;
+  font-size: clamp(0.98rem, 1.4vw, 1.08rem);
+  line-height: 1.72;
+  color: #55675c;
+  margin: 0 auto;
+  max-width: 720px;
+  font-weight: 400;
+}
+
+/* --------------------------------------------------------------------------
+   2. Interactive Botanical Concern Filter Bar
+   -------------------------------------------------------------------------- */
+.gw-concern-filter-bar {
+  display: flex;
+  gap: 0.55rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 2.2rem auto 0;
+  max-width: 1040px;
+  padding: 0.5rem;
+}
+
+.gw-concern-filter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 1.15rem;
+  border-radius: 999px;
+  border: 1.5px solid rgba(23, 68, 50, 0.12);
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #4a5c53;
+  font-family: 'Lato', system-ui, -apple-system, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+  transition: all 0.25s cubic-bezier(0.2, 0, 0.2, 1);
+}
+
+.gw-concern-filter-pill:hover {
+  background: #ffffff;
+  border-color: #174432;
+  color: #174432;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(23, 68, 50, 0.1);
+}
+
+.gw-concern-filter-pill.is-active {
+  background: linear-gradient(135deg, #174432 0%, #1d523d 100%);
+  border-color: #174432;
+  color: #ffffff;
+  box-shadow: 0 6px 20px -4px rgba(23, 68, 50, 0.4);
+}
+
+.gw-pill-icon {
+  font-size: 0.95rem;
+  display: inline-block;
+  transition: transform 0.25s ease;
+}
+
+.gw-concern-filter-pill.is-active .gw-pill-icon {
+  color: #C5A059;
+  transform: scale(1.15);
+}
+
+/* --------------------------------------------------------------------------
+   3. 9-Card Grid Layout & Luxury Editorial Cards
+   -------------------------------------------------------------------------- */
+.gw-concern-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(1.4rem, 2.5vw, 2.2rem);
+  align-items: stretch;
+  position: relative;
+  z-index: 2;
+  margin-top: 1.5rem;
+}
+
+.gw-concern-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-radius: 26px;
+  border: 1px solid rgba(27, 59, 43, 0.08);
+  box-shadow: 
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 14px 34px -10px rgba(23, 68, 50, 0.08), 
+    0 2px 6px rgba(0, 0, 0, 0.02);
+  text-decoration: none;
+  color: inherit;
+  transition: 
+    transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), 
+    box-shadow 0.4s ease, 
+    border-color 0.4s ease,
+    opacity 0.25s ease;
+  overflow: visible;
+}
+
+/* Subtle Shimmer Line on Top with Signature Color */
+.gw-concern-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3.5px;
+  border-radius: 26px 26px 0 0;
+  background: linear-gradient(90deg, #174432 0%, var(--concern-accent, #c59b27) 50%, #d97736 100%);
+  opacity: 0.4;
+  transition: opacity 0.35s ease, height 0.35s ease;
+  z-index: 6;
+}
+
+.gw-concern-card:hover {
+  transform: translateY(-9px);
+  border-color: rgba(197, 155, 39, 0.45);
+  box-shadow: 
+    0 1px 0 rgba(255, 255, 255, 1) inset,
+    0 28px 60px -14px rgba(23, 68, 50, 0.18), 
+    0 8px 24px -6px rgba(197, 155, 39, 0.15);
+}
+
+.gw-concern-card:hover::before {
+  opacity: 1;
+  height: 4px;
+}
+
+/* Framed Inset Media Window */
+.gw-concern-card__media {
+  position: relative;
+  margin: 14px 14px 0 14px;
+  height: 225px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #153224;
+  display: block;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.gw-concern-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.7s cubic-bezier(0.25, 1, 0.5, 1), filter 0.4s ease;
+}
+
+.gw-concern-card:hover .gw-concern-card__img {
+  transform: scale(1.09);
+  filter: contrast(1.03) brightness(1.02);
+}
+
+/* Cinematic Gradient Veil */
+.gw-concern-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg, 
+    rgba(0, 0, 0, 0.04) 0%, 
+    transparent 45%, 
+    rgba(16, 42, 30, 0.72) 100%
+  );
+  pointer-events: none;
+}
+
+/* Frosted Counter Pill Badge */
+.gw-concern-card__badge-pill {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  color: #174432;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* Floating Botanical Emoji Disc with Spring Motion */
+.gw-concern-card__icon-badge {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1.5px solid var(--concern-accent, #c59b27);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+  z-index: 2;
+  transition: 
+    transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), 
+    box-shadow 0.3s ease, 
+    border-color 0.3s ease;
+}
+
+.gw-concern-card:hover .gw-concern-card__icon-badge {
+  transform: scale(1.18) rotate(14deg);
+  box-shadow: 0 8px 24px rgba(197, 155, 39, 0.35);
+  border-color: var(--concern-accent, #c59b27);
+}
+
+/* Card Body */
+.gw-concern-card__body {
+  padding: 1.5rem 1.5rem 1.6rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Title & Links — Strictly Prevent Default Browser Blue/Purple Links */
+.gw-concern-card__title {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #142a20;
+  margin: 0 0 0.35rem;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  transition: color 0.25s ease;
+}
+
+.gw-concern-card__title a,
+.gw-concern-card__title a:link,
+.gw-concern-card__title a:visited {
+  color: #142a20 !important;
+  text-decoration: none !important;
+  display: inline-block;
+  transition: color 0.25s ease;
+}
+
+.gw-concern-card:hover .gw-concern-card__title,
+.gw-concern-card:hover .gw-concern-card__title a,
+.gw-concern-card__title a:hover {
+  color: var(--concern-accent, #c59b27) !important;
+}
+
+/* Tagline with Botanical Diamond Indicator */
+.gw-concern-card__tagline {
+  font-family: 'Lato', system-ui, -apple-system, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: #8c5737;
+  margin: 0 0 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.gw-concern-card__tagline::before {
+  content: '✦';
+  font-size: 0.7rem;
+  color: var(--concern-accent, #c59b27);
+  flex-shrink: 0;
+}
+
+/* Description Typography */
+.gw-concern-card__desc {
+  font-family: 'Lato', system-ui, -apple-system, sans-serif;
+  font-size: 0.88rem;
+  line-height: 1.62;
+  color: #55675c;
+  margin: 0 0 1.25rem;
+  font-weight: 400;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Key Botanical Actives — Replaced Dashed Box with Luxury Capsule & Individual Chips */
+.gw-concern-card__herb {
+  margin-top: auto;
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #fcfbf8 0%, #f4f0e6 100%);
+  border: 1px solid rgba(197, 155, 39, 0.26);
+  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.9), 0 2px 6px rgba(0, 0, 0, 0.02);
+  margin-bottom: 1.35rem;
+  position: relative;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+.gw-concern-card:hover .gw-concern-card__herb {
+  border-color: rgba(197, 155, 39, 0.5);
+  background: linear-gradient(135deg, #faf7ee 0%, #ede6d6 100%);
+}
+
+.gw-herb-label {
+  display: block;
+  font-size: 0.67rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #174432;
+  margin-bottom: 0.45rem;
+}
+
+.gw-herb-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.gw-herb-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(23, 68, 50, 0.14);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #274033;
+  line-height: 1.35;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+  transition: all 0.2s ease;
+}
+
+.gw-concern-card:hover .gw-herb-chip {
+  background: #ffffff;
+  border-color: var(--concern-accent, #c59b27);
+  color: #174432;
+}
+
+/* Modern Luxury Pill CTA Button with Shimmer Sweep */
+.gw-concern-card__cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.82rem 1.25rem 0.82rem 1.4rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #174432 0%, #1e563f 100%);
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-family: 'Lato', system-ui, -apple-system, sans-serif;
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: 0 4px 14px rgba(23, 68, 50, 0.22);
+  transition: all 0.35s cubic-bezier(0.2, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Shimmer Light Sweep on Hover */
+.gw-concern-card__cta::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.65s ease;
+  pointer-events: none;
+}
+
+.gw-concern-card:hover .gw-concern-card__cta::after {
+  left: 140%;
+}
+
+.gw-cta-label {
+  color: #ffffff !important;
+}
+
+.gw-concern-card__cta-arrow {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.98rem;
+  color: #ffffff !important;
+  transition: transform 0.3s ease, background 0.3s ease;
+  flex-shrink: 0;
+}
+
+.gw-concern-card:hover .gw-concern-card__cta {
+  background: linear-gradient(135deg, var(--concern-accent, #d97736) 0%, #b85420 100%);
+  box-shadow: 0 8px 24px rgba(217, 119, 54, 0.35);
+  transform: translateY(-2px);
+}
+
+.gw-concern-card:hover .gw-concern-card__cta-arrow {
+  transform: translateX(4px);
+  background: rgba(255, 255, 255, 0.28);
+}
+
+/* --------------------------------------------------------------------------
+   4. Signature Concern Color Themes (data-concern)
+   -------------------------------------------------------------------------- */
+.gw-concern-card[data-concern="oil-control-acne"] { --concern-accent: #10b981; }
+.gw-concern-card[data-concern="pigmentation-dark-spots"] { --concern-accent: #f59e0b; }
+.gw-concern-card[data-concern="anti-aging-wrinkles"] { --concern-accent: #881337; }
+.gw-concern-card[data-concern="dryness-deep-moisturization"] { --concern-accent: #0284c7; }
+.gw-concern-card[data-concern="skin-allergies-sensitive-care"] { --concern-accent: #16a34a; }
+.gw-concern-card[data-concern="tan-removal-sun-protection"] { --concern-accent: #ea580c; }
+.gw-concern-card[data-concern="hair-fall-growth-scalp"] { --concern-accent: #059669; }
+.gw-concern-card[data-concern="grey-coverage-natural-color"] { --concern-accent: #3730a3; }
+.gw-concern-card[data-concern="lip-care"] { --concern-accent: #be185d; }
+
+/* --------------------------------------------------------------------------
+   5. Dedicated Concern Page Styles (shop-by-concern.html)
+   -------------------------------------------------------------------------- */
+/* Sticky Filter Strip */
+.gw-concern-filter-strip {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(23, 68, 50, 0.1);
+  padding: 0.95rem 0;
+  position: sticky;
+  top: 76px;
+  z-index: 40;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+}
+
+.gw-concern-strip-inner {
+  display: flex;
+  gap: 0.65rem;
+  overflow-x: auto;
+  padding-bottom: 0.4rem;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.gw-concern-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.58rem 1.2rem;
+  border-radius: 999px;
+  border: 1.5px solid rgba(23, 68, 50, 0.14);
+  background: #ffffff;
+  color: #4a5951;
+  font-family: 'Lato', system-ui, -apple-system, sans-serif;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+}
+
+.gw-concern-tab-btn:hover {
+  background: #f4faf6;
+  border-color: #174432;
+  color: #174432;
+  transform: translateY(-1px);
+}
+
+.gw-concern-tab-btn.is-active {
+  background: linear-gradient(135deg, #174432 0%, #1e563f 100%);
+  border-color: #174432;
+  color: #ffffff;
+  box-shadow: 0 6px 18px -4px rgba(23, 68, 50, 0.38);
+}
+
+.gw-concern-tab-badge {
+  display: inline-block;
+  padding: 0.14rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  background: rgba(0, 0, 0, 0.07);
+}
+
+.gw-concern-tab-btn.is-active .gw-concern-tab-badge {
+  background: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+}
+
+/* Concern Hero Showcase */
+.gw-concern-hero {
+  position: relative;
+  background: #14281f;
+  color: #ffffff;
+  padding: clamp(3.5rem, 6.5vw, 6rem) 0;
+  overflow: hidden;
+}
+
+.gw-concern-hero__bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.28;
+  filter: blur(2px);
+  transform: scale(1.05);
+  transition: background-image 0.5s ease;
+}
+
+.gw-concern-hero__veil {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg, 
+    rgba(16, 42, 30, 0.96) 0%, 
+    rgba(23, 68, 50, 0.9) 60%, 
+    rgba(45, 30, 15, 0.92) 100%
+  );
+}
+
+.gw-concern-hero__content {
+  position: relative;
+  z-index: 2;
+  max-width: 880px;
+}
+
+.gw-concern-hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 1.05rem;
+  border-radius: 999px;
+  background: rgba(197, 160, 89, 0.18);
+  border: 1px solid rgba(197, 160, 89, 0.45);
+  color: #E6C77E;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.gw-concern-hero__title {
+  font-family: 'Lato', sans-serif;
+  font-size: clamp(2.3rem, 4.4vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 0.6rem;
+  color: #ffffff;
+  letter-spacing: -0.015em;
+}
+
+.gw-concern-hero__tagline {
+  font-family: 'Lato', sans-serif;
+  font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+  font-style: normal;
+  color: #E6C77E;
+  margin: 0 0 1.1rem;
+}
+
+.gw-concern-hero__desc {
+  font-family: 'Lato', system-ui, -apple-system, sans-serif;
+  font-size: clamp(0.94rem, 1.4vw, 1.06rem);
+  line-height: 1.7;
+  color: #e2e8f0;
+  margin: 0 0 1.6rem;
+}
+
+.gw-concern-hero__actives {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.7rem 1.25rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  font-size: 0.86rem;
+}
+
+.gw-actives-label {
+  font-weight: 700;
+  color: #E6C77E;
+}
+
+.gw-actives-val {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.gw-concern-filter-count {
+  display: inline-block;
+  padding: 0.45rem 1.15rem;
+  border-radius: 999px;
+  background: #f0f7f3;
+  color: #174432;
+  font-weight: 800;
+  font-size: 0.82rem;
+  border: 1px solid rgba(23, 68, 50, 0.15);
+}
+
+.gw-discount-chip {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  background: #fee2e2;
+  color: #991b1b;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.gw-empty-notice {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 3.5rem 1rem;
+  color: #655d69;
+  font-size: 1.05rem;
+}
+
+/* Dual Actions inside Dedicated Concern Grid Cards */
+.gw-view-details-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.68rem 1.1rem;
+  border-radius: 999px;
+  border: 1.5px solid rgba(23, 68, 50, 0.2);
+  background: #ffffff;
+  color: #174432 !important;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: all 0.25s ease;
+  flex: 1;
+}
+
+.gw-view-details-btn:hover {
+  background: #f0f7f3;
+  border-color: #174432;
+  color: #174432 !important;
+  transform: translateY(-1px);
+}
+
+.gw-card-title-link,
+.gw-card-title-link:link,
+.gw-card-title-link:visited {
+  color: #162e23 !important;
+  text-decoration: none !important;
+  transition: color 0.25s ease;
+}
+
+.gw-card-title-link:hover {
+  color: #c59b27 !important;
+}
+
+/* --------------------------------------------------------------------------
+   6. Responsive Breakpoints & Fluid Adaptations
+   -------------------------------------------------------------------------- */
+@media (max-width: 1080px) {
+  .gw-concern-grid {
+    gap: 1.4rem;
+  }
+  .gw-concern-card__media {
+    height: 205px;
+  }
+  .gw-concern-card__title {
+    font-size: 1.42rem;
+  }
+}
+
+@media (max-width: 960px) {
+  .gw-concern-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+  .gw-concern-card__media {
+    height: 215px;
+  }
+}
+
+@media (max-width: 640px) {
+  .gw-concern-section {
+    padding: 3.5rem 0;
+  }
+  .gw-concern-filter-bar {
+    justify-content: flex-start;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 0.6rem;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .gw-concern-filter-bar::-webkit-scrollbar {
+    display: none;
+  }
+  .gw-concern-grid {
+    grid-template-columns: 1fr;
+    gap: 1.35rem;
+  }
+  .gw-concern-card__media {
+    height: 195px;
+    margin: 10px 10px 0 10px;
+  }
+  .gw-concern-card__body {
+    padding: 1.25rem 1.15rem 1.35rem;
+  }
+  .gw-concern-card__title {
+    font-size: 1.32rem;
+  }
+  .gw-concern-hero {
+    padding: 2.8rem 0;
+  }
+  .gw-concern-hero__title {
+    font-size: 2rem;
+  }
+  .gw-concern-hero__tagline {
+    font-size: 1.15rem;
+  }
+}

@@ -1,0 +1,357 @@
+/* ==========================================================================
+   FIVE PILLARS OF CONSCIOUS BEAUTY (#creative-categories)
+   Botanical Animated Background, Directional Entrances & Luxury Hover FX
+   (Preserves existing layout, colors, typography, and card dimensions)
+   ========================================================================== */
+
+#creative-categories.nx-cat-section {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(circle at 14% 16%, rgba(255, 214, 188, 0.34) 0%, transparent 46%),
+    radial-gradient(circle at 86% 80%, rgba(206, 228, 213, 0.32) 0%, transparent 48%),
+    linear-gradient(180deg, #fffdf9 0%, #fcf7f0 52%, #fbf4ec 100%) !important;
+}
+
+#creative-categories > .sh-container {
+  position: relative;
+  z-index: 2;
+}
+
+/* --------------------------------------------------------------------------
+   1. Botanical Luxury Animated Background (.nx-cat-ambient)
+   -------------------------------------------------------------------------- */
+#creative-categories .nx-cat-ambient {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.fp-bg-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(85px);
+  will-change: transform, opacity;
+}
+
+.fp-bg-orb--peach {
+  width: 520px;
+  height: 520px;
+  top: -120px;
+  left: -120px;
+  background: radial-gradient(circle, rgba(255, 198, 168, 0.58) 0%, rgba(252, 216, 224, 0.28) 58%, transparent 100%);
+  opacity: 0.65;
+  animation: fpOrbDriftA 24s ease-in-out infinite alternate;
+}
+
+.fp-bg-orb--sage {
+  width: 540px;
+  height: 540px;
+  bottom: -140px;
+  right: -120px;
+  background: radial-gradient(circle, rgba(188, 219, 198, 0.52) 0%, rgba(214, 232, 220, 0.24) 60%, transparent 100%);
+  opacity: 0.6;
+  animation: fpOrbDriftB 28s ease-in-out infinite alternate;
+}
+
+.fp-bg-orb--blush {
+  width: 420px;
+  height: 420px;
+  top: 38%;
+  left: 42%;
+  background: radial-gradient(circle, rgba(250, 214, 224, 0.48) 0%, rgba(244, 222, 182, 0.22) 60%, transparent 100%);
+  opacity: 0.5;
+  animation: fpOrbDriftC 22s ease-in-out infinite alternate;
+}
+
+.fp-bg-wave {
+  position: absolute;
+  inset: -25% -15%;
+  background: linear-gradient(
+    118deg,
+    transparent 30%,
+    rgba(255, 224, 200, 0.22) 45%,
+    rgba(218, 236, 224, 0.18) 56%,
+    transparent 70%
+  );
+  transform: translate3d(-6%, 0, 0) rotate(-3deg);
+  animation: fpWaveFlow 26s ease-in-out infinite alternate;
+}
+
+.fp-bg-rays {
+  position: absolute;
+  inset: -30% -10%;
+  background: repeating-linear-gradient(
+    125deg,
+    transparent 0px,
+    transparent 90px,
+    rgba(255, 240, 214, 0.22) 120px,
+    transparent 160px
+  );
+  opacity: 0.45;
+  transform: translate3d(-4%, -2%, 0);
+  animation: fpRaysSweep 32s ease-in-out infinite alternate;
+}
+
+.fp-leaf {
+  position: absolute;
+  opacity: 0.16;
+  color: #6b8f74;
+  will-change: transform, opacity;
+  animation: fpLeafBreathe 18s ease-in-out infinite alternate;
+}
+
+.fp-leaf--1 { top: 8%; right: 6%; width: 120px; transform: rotate(18deg); animation-delay: 0s; }
+.fp-leaf--2 { bottom: 10%; left: 4%; width: 140px; transform: rotate(-28deg); animation-delay: -6s; }
+.fp-leaf--3 { top: 48%; right: 3%; width: 95px; transform: rotate(-12deg); animation-delay: -11s; }
+
+.fp-dust-layer {
+  position: absolute;
+  inset: 0;
+}
+
+.fp-dust {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, #f6d58e 0%, rgba(232, 168, 86, 0.28) 70%, transparent 100%);
+  box-shadow: 0 0 8px rgba(232, 178, 96, 0.38);
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: fpDustFloat var(--dur, 16s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+@keyframes fpOrbDriftA {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(55px, 34px, 0) scale(1.08); }
+}
+
+@keyframes fpOrbDriftB {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(-50px, -32px, 0) scale(1.1); }
+}
+
+@keyframes fpOrbDriftC {
+  0% { transform: translate3d(-24px, -16px, 0) scale(0.96); }
+  100% { transform: translate3d(28px, 22px, 0) scale(1.06); }
+}
+
+@keyframes fpWaveFlow {
+  0% { transform: translate3d(-6%, -2%, 0) rotate(-3deg); }
+  100% { transform: translate3d(6%, 2%, 0) rotate(-1deg); }
+}
+
+@keyframes fpRaysSweep {
+  0% { transform: translate3d(-5%, -2%, 0); opacity: 0.32; }
+  100% { transform: translate3d(5%, 2%, 0); opacity: 0.52; }
+}
+
+@keyframes fpLeafBreathe {
+  0% { transform: translate3d(0, 0, 0) rotate(var(--rot, 12deg)) scale(0.97); opacity: 0.12; }
+  100% { transform: translate3d(10px, -12px, 0) rotate(calc(var(--rot, 12deg) + 6deg)) scale(1.04); opacity: 0.22; }
+}
+
+@keyframes fpDustFloat {
+  0% { transform: translate3d(0, 14px, 0) scale(0.8); opacity: 0; }
+  25% { opacity: var(--peak, 0.6); }
+  75% { opacity: var(--peak, 0.5); }
+  100% { transform: translate3d(16px, -34px, 0) scale(1.12); opacity: 0; }
+}
+
+/* --------------------------------------------------------------------------
+   2. Heading & Subtitle Staggered Reveal
+   -------------------------------------------------------------------------- */
+#creative-categories .nx-section-header .nx-eyebrow,
+#creative-categories .nx-section-header .nx-headline,
+#creative-categories .nx-section-header .nx-subheadline {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0);
+  transition:
+    opacity 720ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 720ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#creative-categories .nx-section-header.is-fp-visible .nx-eyebrow {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  transition-delay: 0ms;
+}
+
+#creative-categories .nx-section-header.is-fp-visible .nx-headline {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  transition-delay: 100ms;
+}
+
+#creative-categories .nx-section-header.is-fp-visible .nx-subheadline {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  transition-delay: 210ms;
+}
+
+/* --------------------------------------------------------------------------
+   3. Directional Card Entrances (Cards 01–05)
+   -------------------------------------------------------------------------- */
+#creative-categories .nx-portal {
+  opacity: 0;
+  transition:
+    opacity 760ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 760ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 360ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 260ms ease;
+}
+
+/* Card 01: Slide in gently from left */
+#creative-categories .nx-portal--arch {
+  transform: translate3d(-36px, 0, 0);
+  transition-delay: 40ms;
+}
+
+/* Card 02: Fade in with slight upward movement */
+#creative-categories .nx-portal--oculus {
+  transform: translate3d(0, 30px, 0);
+  transition-delay: 140ms;
+}
+
+/* Card 03: Slide in gently from right */
+#creative-categories .nx-portal--capsule {
+  transform: translate3d(36px, 0, 0);
+  transition-delay: 240ms;
+}
+
+/* Card 04: Reveal smoothly from left with subtle upward movement */
+#creative-categories .nx-portal--leaf {
+  transform: translate3d(-32px, 22px, 0);
+  transition-delay: 120ms;
+}
+
+/* Card 05: Slide in gently from right */
+#creative-categories .nx-portal--amphora {
+  transform: translate3d(36px, 0, 0);
+  transition-delay: 220ms;
+}
+
+#creative-categories .nx-portal.is-fp-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Inner Card Content Stagger (Title -> Description -> Button) */
+#creative-categories .nx-portal__title,
+#creative-categories .nx-portal__desc,
+#creative-categories .nx-portal__cta {
+  opacity: 0;
+  transform: translate3d(0, 12px, 0);
+  transition:
+    opacity 560ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 560ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 220ms ease,
+    color 220ms ease,
+    box-shadow 240ms ease;
+}
+
+#creative-categories .nx-portal.is-fp-visible .nx-portal__title {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  transition-delay: 180ms;
+}
+
+#creative-categories .nx-portal.is-fp-visible .nx-portal__desc {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  transition-delay: 260ms;
+}
+
+#creative-categories .nx-portal.is-fp-visible .nx-portal__cta {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  transition-delay: 330ms;
+}
+
+/* --------------------------------------------------------------------------
+   4. Premium Hover Interactions, Image Light Sweep & Button Micro-Motion
+   -------------------------------------------------------------------------- */
+#creative-categories .nx-portal.is-fp-visible:hover {
+  transform: translate3d(0, -6px, 0);
+  box-shadow:
+    0 28px 58px -18px rgba(197, 160, 89, 0.24),
+    0 0 0 1px rgba(197, 160, 89, 0.28);
+  transition-delay: 0ms;
+}
+
+#creative-categories .nx-portal__media {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle Light Sweep Across Card Images */
+#creative-categories .nx-portal__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.28) 48%,
+    rgba(255, 232, 206, 0.16) 54%,
+    transparent 76%
+  );
+  transform: translate3d(-120%, 0, 0);
+  pointer-events: none;
+  z-index: 3;
+  transition: transform 850ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#creative-categories .nx-portal:hover .nx-portal__media::after {
+  transform: translate3d(120%, 0, 0);
+}
+
+#creative-categories .nx-portal__img {
+  transition: transform 680ms cubic-bezier(0.22, 1, 0.36, 1), filter 500ms ease;
+}
+
+#creative-categories .nx-portal:hover .nx-portal__img {
+  transform: scale(1.045);
+  filter: brightness(1.03) saturate(1.05);
+}
+
+/* Button Hover Micro-Interaction */
+#creative-categories .nx-portal__arrow {
+  display: inline-block;
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#creative-categories .nx-portal__cta:hover {
+  box-shadow: 0 10px 22px -6px rgba(197, 160, 89, 0.38);
+}
+
+#creative-categories .nx-portal__cta:hover .nx-portal__arrow {
+  transform: translate3d(3px, -2px, 0);
+}
+
+/* --------------------------------------------------------------------------
+   5. Reduced Motion Support
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .fp-bg-orb,
+  .fp-bg-wave,
+  .fp-bg-rays,
+  .fp-leaf,
+  .fp-dust {
+    animation: none !important;
+  }
+  #creative-categories .nx-section-header .nx-eyebrow,
+  #creative-categories .nx-section-header .nx-headline,
+  #creative-categories .nx-section-header .nx-subheadline,
+  #creative-categories .nx-portal,
+  #creative-categories .nx-portal__title,
+  #creative-categories .nx-portal__desc,
+  #creative-categories .nx-portal__cta {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

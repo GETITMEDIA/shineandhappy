@@ -1,0 +1,38 @@
+[
+    {
+        "id": "1ba82b15402b0e49",
+        "channel": "phone",
+        "target": "+919043370533",
+        "purpose": "login",
+        "otpHash": "$2y$10$cFGaKAaXMw31dhHoyy65XOrsDECTmr5uWGvln3UKiiVpbIlw8vvd.",
+        "attempts": 0,
+        "used": true,
+        "createdAt": 1796374881,
+        "expiresAt": 1796375181,
+        "verifiedAt": 1796374882
+    },
+    {
+        "id": "fb237b2e8ca6a3d5",
+        "channel": "phone",
+        "target": "+919043370533",
+        "purpose": "login",
+        "otpHash": "$2y$10$GKLjmYhmkdBOBr3V2qC61uaBGS/FbtDeBTP0q0zjiQLD0BG/NILDm",
+        "attempts": 0,
+        "used": true,
+        "createdAt": 1796375221,
+        "expiresAt": 1796375521,
+        "verifiedAt": 1796375224
+    },
+    {
+        "id": "f3e84ae949893a90",
+        "channel": "phone",
+        "target": "+919043370533",
+        "purpose": "login",
+        "otpHash": "$2y$10$jiF5qdl0VQKZyLlIVpgmkOuxO0aEY7X.23gBQJVvyWYUd9vRZgP12",
+        "attempts": 0,
+        "used": true,
+        "createdAt": 1796380450,
+        "expiresAt": 1796380750,
+        "verifiedAt": 1796380452
+    }
+]

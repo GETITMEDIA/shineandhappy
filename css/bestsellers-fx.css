@@ -1,0 +1,97 @@
+/* ============================================================================
+   OUR BEST SELLERS — visual polish layer (#best-sellers)
+   Decorative only: carousel logic, layout and buttons are unchanged.
+   ============================================================================ */
+
+/* ---------- animated background layer ---------- */
+.bsfx { position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+
+/* slow rotating sun-rays behind the centre card */
+.bsfx__rays { position: absolute; left: 50%; top: 58%; width: 1100px; height: 1100px; margin: -550px 0 0 -550px; border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, rgba(243,210,122,.16) 0deg 4deg, transparent 4deg 14deg);
+  -webkit-mask-image: radial-gradient(circle, #000 8%, rgba(0,0,0,.6) 30%, transparent 62%); mask-image: radial-gradient(circle, #000 8%, rgba(0,0,0,.6) 30%, transparent 62%);
+  animation: bsfxSpin 70s linear infinite; }
+/* soft spotlight halo */
+.bsfx__halo { position: absolute; left: 50%; top: 52%; width: 620px; height: 620px; margin: -310px 0 0 -310px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,255,255,.95) 0%, rgba(255,240,226,.6) 35%, rgba(255,240,226,0) 68%);
+  animation: bsfxBreathe 6s ease-in-out infinite; }
+@keyframes bsfxSpin { to { transform: rotate(360deg); } }
+@keyframes bsfxBreathe { 50% { transform: scale(1.08); opacity: .85; } }
+
+/* golden arc that echoes the card fan, with a travelling light */
+.bsfx__arc { position: absolute; left: 50%; top: 210px; width: 1300px; height: 520px; margin-left: -650px; overflow: visible; }
+.bsfx__arc path { fill: none; stroke-linecap: round; }
+.bsfx__arc .base { stroke: rgba(201,160,74,.28); stroke-width: 1.4; stroke-dasharray: 2 9; }
+.bsfx__arc .glow { stroke: url(#bsfxArcGrad); stroke-width: 2.6; stroke-dasharray: 160 1500; animation: bsfxTravel 7s linear infinite; filter: drop-shadow(0 0 6px rgba(243,210,122,.9)); }
+.bsfx__arc .glow2 { animation-delay: -3.5s; }
+@keyframes bsfxTravel { from { stroke-dashoffset: 1660; } to { stroke-dashoffset: 0; } }
+
+/* floating bokeh bubbles & drifting petals removed */
+.bsfx__b,
+.bsfx__pt { display: none !important; }
+
+/* twinkling sparkles */
+.bsfx__s { position: absolute; width: 14px; height: 14px; animation: bsfxTwinkle 3.4s ease-in-out infinite; }
+.bsfx__s::before, .bsfx__s::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); border-radius: 2px; }
+.bsfx__s::before { width: 14px; height: 2px; background: linear-gradient(90deg, transparent, #fff 40%, #e9c46a 50%, #fff 60%, transparent); }
+.bsfx__s::after { width: 2px; height: 14px; background: linear-gradient(transparent, #fff 40%, #e9c46a 50%, #fff 60%, transparent); }
+@keyframes bsfxTwinkle { 0%, 100% { opacity: 0; transform: scale(.3) rotate(0); } 50% { opacity: 1; transform: scale(1) rotate(45deg); } }
+
+/* ---------- heading polish ---------- */
+#best-sellers .gn-bestsellers__eyebrow { position: relative; padding: 6px 16px; border-radius: 999px; background: rgba(255,255,255,.7); border: 1px solid rgba(201,160,74,.35); box-shadow: 0 6px 16px -10px rgba(22,46,35,.35); }
+#best-sellers .gn-bestsellers__eyebrow::before { content: "✦ "; color: #c9a04a; }
+#best-sellers .gn-bestsellers__eyebrow::after { content: " ✦"; color: #c9a04a; }
+#best-sellers .gn-bestsellers__title { color: #162e23; position: relative; }
+@keyframes bsfxTitle { 0%, 20% { background-position: 100% 0; } 60%, 100% { background-position: 0 0; } }
+#best-sellers .gn-bestsellers__header::after { content: ""; display: block; width: 90px; height: 3px; margin: 14px auto 0; border-radius: 3px; background: linear-gradient(90deg, transparent, #c9a04a, #2b7a5b, #c9a04a, transparent); background-size: 200% 100%; animation: bsfxLine 3s linear infinite; }
+@keyframes bsfxLine { to { background-position: -200% 0; } }
+
+/* ---------- centre card highlight ---------- */
+#best-sellers .bs-card.is-center::before { content: ""; position: absolute; inset: -4px; border-radius: 134px 134px 26px 26px; padding: 2.5px;
+  background: conic-gradient(from var(--bsAng, 0deg), #f3d27a, rgba(243,210,122,.1) 25%, #2b7a5b 50%, rgba(43,122,91,.1) 75%, #f3d27a);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude;
+  animation: bsfxRing 4s linear infinite; pointer-events: none; z-index: 5; }
+@property --bsAng { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes bsfxRing { to { --bsAng: 360deg; } }
+#best-sellers .bs-card.is-center { box-shadow: 0 30px 60px -14px rgba(22,46,35,.28), 0 0 40px -6px rgba(243,210,122,.55); }
+
+/* pedestal glow + shine sweep inside the centre arch */
+#best-sellers .bs-card.is-center .bs-card__arch { isolation: isolate; }
+#best-sellers .bs-card.is-center .bs-card__slot::before { content: ""; position: absolute; left: 50%; bottom: 14px; width: 150px; height: 26px; margin-left: -75px; border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(201,160,74,.45), rgba(201,160,74,0) 70%); animation: bsfxPedestal 3.2s ease-in-out infinite; z-index: -1; }
+@keyframes bsfxPedestal { 50% { transform: scaleX(.82); opacity: .6; } }
+#best-sellers .bs-card.is-center .bs-card__arch > .bs-card__slot::after { content: ""; position: absolute; top: -20%; bottom: -20%; left: -70%; width: 45%;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,.55), transparent); transform: skewX(-18deg); animation: bsfxSweep 4.2s ease-in-out infinite; z-index: 4; }
+@keyframes bsfxSweep { 0%, 60% { left: -70%; } 100% { left: 150%; } }
+
+/* gentle product float (centre card only) */
+#best-sellers .bs-card.is-center .bs-card__cutout { animation: bsfxProd 4s ease-in-out infinite; }
+@keyframes bsfxProd { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+
+/* add-to-cart shine on centre card */
+#best-sellers .bs-card__btn { position: relative; overflow: hidden; }
+#best-sellers .bs-card.is-center .bs-card__btn { background: linear-gradient(120deg, #123a2b, #1f6b4f 55%, #174432); box-shadow: 0 10px 20px -10px rgba(23,68,50,.8); }
+#best-sellers .bs-card.is-center .bs-card__btn::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent); transform: skewX(-20deg); animation: bsfxSweep 3.4s ease-in-out infinite; }
+#best-sellers .bs-card.is-center .bs-card__btn:hover { background: #b89040; }
+
+/* side cards: soft lift on hover (inner elements only) */
+#best-sellers .bs-card:not(.is-center) .bs-card__cutout { transition: transform .5s cubic-bezier(.34,1.56,.64,1), opacity 150ms ease; }
+#best-sellers .bs-card:not(.is-center):hover .bs-card__cutout { transform: translateY(-6px) scale(1.04); }
+
+/* ---------- controls ---------- */
+#best-sellers .gn-arc-nav-btn { position: relative; }
+#best-sellers .gn-arc-nav-btn::after { content: ""; position: absolute; inset: -5px; border-radius: 50%; border: 1.5px solid rgba(201,160,74,.55); opacity: 0; transform: scale(.85); transition: opacity .3s, transform .4s cubic-bezier(.34,1.56,.64,1); }
+#best-sellers .gn-arc-nav-btn:hover::after { opacity: 1; transform: scale(1); }
+#best-sellers .gn-arc-dot.is-active { background: linear-gradient(90deg, #174432, #b89040, #174432); background-size: 200% 100%; animation: bsfxLine 2.4s linear infinite; box-shadow: 0 0 10px rgba(201,160,74,.5); }
+#best-sellers .gn-bestsellers__footer .gn-btn-secondary { position: relative; overflow: hidden; }
+#best-sellers .gn-bestsellers__footer .gn-btn-secondary::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; background: linear-gradient(100deg, transparent, rgba(201,160,74,.35), transparent); transform: skewX(-20deg); animation: bsfxSweep 4s ease-in-out infinite; }
+
+@media (max-width: 768px) {
+  .bsfx__arc, .bsfx__pt:nth-of-type(n+5) { display: none; }
+  .bsfx__rays { width: 760px; height: 760px; margin: -380px 0 0 -380px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bsfx *, #best-sellers .gn-bestsellers__title, #best-sellers .bs-card.is-center::before, #best-sellers .bs-card.is-center .bs-card__cutout,
+  #best-sellers .bs-card.is-center .bs-card__slot::before, #best-sellers .bs-card__slot::after, #best-sellers .bs-card__btn::after { animation: none !important; }
+}
+#best-sellers .bs-card__cutout { image-rendering: -webkit-optimize-contrast; image-rendering: high-quality; }

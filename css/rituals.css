@@ -1,0 +1,207 @@
+/* ============================================================================
+   SHOP BY RITUAL — glowing capsules (#rituals)  (recreated "Four-Act" section)
+   ============================================================================ */
+#rituals { position: relative; overflow: hidden; padding: clamp(64px, 8vw, 110px) 0; background: #000; color: #fff; font-family: 'Lato', system-ui, sans-serif; }
+#rituals::before { content: ""; position: absolute; left: 50%; top: 55%; width: 1200px; height: 700px; margin: -350px 0 0 -600px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,110,10,.14), transparent 70%); pointer-events: none; }
+.rt-wrap { position: relative; width: min(1320px, 100% - 32px); margin: 0 auto; }
+.rt-head { text-align: center; margin-bottom: clamp(30px, 4vw, 50px); }
+.rt-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 7px 16px; border-radius: 999px; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #ffb347; background: rgba(255,140,30,.1); border: 1px solid rgba(255,150,40,.3); }
+.rt-eyebrow i { width: 7px; height: 7px; border-radius: 50%; background: #ff8a1f; box-shadow: 0 0 10px #ff8a1f; }
+.rt-head h2 { margin: 14px 0 8px; font: 600 clamp(34px, 4.6vw, 60px)/1.05 'Lato', sans-serif; color: #fff; }
+.rt-head h2 em { font-style: normal; color: #ffb347; }
+.rt-head p { margin: 0 auto; max-width: 560px; color: rgba(255,255,255,.62); font-size: 15px; line-height: 1.6; }
+
+.rt-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(12px, 1.6vw, 22px); }
+.rt-card { --r: 999px; position: relative; display: flex; flex-direction: column; height: clamp(520px, 52vw, 680px); text-decoration: none; color: #fff; isolation: isolate; border-radius: 0 0 var(--r) var(--r);
+  background: linear-gradient(180deg, rgba(0,0,0,0) 0%, #3a1100 18%, #c0440a 52%, #ff7a12 76%, #ffa630 100%);
+  opacity: 0; transform: translateY(50px); transition: opacity .9s ease, transform 1s cubic-bezier(.22,1,.36,1); transition-delay: calc(var(--i, 0) * .12s); }
+.rt-card--top { border-radius: var(--r) var(--r) 0 0; background: linear-gradient(0deg, rgba(0,0,0,0) 0%, #3a1100 18%, #c0440a 52%, #ff7a12 76%, #ffa630 100%); }
+#rituals.is-in .rt-card { opacity: 1; transform: none; }
+
+/* round photo window with a hot glowing rim */
+.rt-photo { position: relative; z-index: 2; width: 82%; aspect-ratio: 1; margin: auto auto 6%; border-radius: 50%; overflow: hidden; flex: none;
+  box-shadow: 0 0 0 5px #ffd36a, 0 0 18px 8px rgba(255,214,110,.95), 0 0 60px 22px rgba(255,140,30,.75), 0 0 120px 40px rgba(255,100,10,.35); animation: rtGlow 3.6s ease-in-out infinite; animation-delay: calc(var(--i, 0) * -.9s); }
+.rt-card--top .rt-photo { margin: 6% auto auto; order: -2; }
+.rt-photo img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.05); transition: transform 1.2s cubic-bezier(.22,1,.36,1); }
+@keyframes rtGlow { 50% { box-shadow: 0 0 0 5px #ffe08a, 0 0 26px 12px rgba(255,224,130,1), 0 0 80px 30px rgba(255,150,40,.85), 0 0 150px 56px rgba(255,110,20,.4); } }
+
+/* text block sits in the dark part of the capsule */
+.rt-body { position: relative; z-index: 3; order: -1; padding: clamp(46px, 5vw, 70px) 22px 0; text-align: center; }
+.rt-card--top .rt-body { order: 0; padding: 0 22px clamp(46px, 5vw, 70px); margin-top: auto; }
+.rt-num { font: 600 15px/1 'Lato', sans-serif; color: #ffb347; letter-spacing: .06em; }
+.rt-body h3 { margin: 6px 0 6px; font: 600 clamp(26px, 2.4vw, 34px)/1.05 'Lato', sans-serif; color: #fff; }
+.rt-body p { margin: 0 auto 14px; max-width: 240px; font-size: 13px; line-height: 1.5; color: rgba(255,255,255,.72); }
+.rt-go { display: inline-flex; align-items: center; gap: 8px; padding: 9px 9px 9px 16px; border-radius: 999px; font-size: 12.5px; font-weight: 800; color: #1a0700; background: linear-gradient(135deg, #fff1cf, #ffb347); box-shadow: 0 10px 24px -10px rgba(255,140,30,.9); transition: transform .35s cubic-bezier(.34,1.56,.64,1); }
+.rt-go b { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: #1a0700; color: #ffb347; font-size: 13px; transition: transform .35s; }
+
+/* hover */
+.rt-card:hover .rt-photo img { transform: scale(1.14); }
+.rt-card:hover .rt-go { transform: translateY(-3px); }
+.rt-card:hover .rt-go b { transform: translateX(3px); }
+.rt-card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: 1; pointer-events: none; opacity: 0; transition: opacity .4s; background: radial-gradient(60% 40% at 50% 80%, rgba(255,200,90,.35), transparent 70%); }
+.rt-card--top::after { background: radial-gradient(60% 40% at 50% 20%, rgba(255,200,90,.35), transparent 70%); }
+.rt-card:hover::after { opacity: 1; }
+
+@media (max-width: 980px) {
+  .rt-grid { grid-template-columns: repeat(2, 1fr); }
+  .rt-card { height: clamp(460px, 90vw, 600px); }
+}
+@media (max-width: 520px) {
+  .rt-grid { gap: 10px; }
+  .rt-card { height: 400px; }
+  .rt-body { padding: 26px 12px 0; } .rt-card--top .rt-body { padding: 0 12px 26px; }
+  .rt-body p { display: none; }
+  .rt-body h3 { font-size: 23px; }
+  .rt-go { font-size: 11px; padding: 7px 7px 7px 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rt-photo { animation: none; } .rt-card { opacity: 1; transform: none; transition: none; }
+}
+
+/* ============================================================================
+   v2: fit in one screen + "come and buy" animation
+   ============================================================================ */
+#rituals { padding: clamp(40px, 6vh, 80px) 0 clamp(40px, 6vh, 70px); }
+.rt-head { margin-bottom: clamp(18px, 3vh, 36px); }
+.rt-head h2 { margin: 10px 0 6px; font-size: clamp(30px, 4vw, 52px); }
+/* capsules sized from the screen height (header ~80px + heading) so the whole row is visible at once */
+.rt-card { height: clamp(340px, calc(100vh - 330px), 640px); perspective: 900px; transform-style: preserve-3d; }
+.rt-photo { width: min(80%, calc((100vh - 330px) * 0.46)); }
+
+/* 1. capsule grows out of its glowing circle */
+.rt-card { opacity: 1; transform: none; clip-path: circle(0% at 50% 76%); transition: clip-path 1.5s cubic-bezier(.65,0,.25,1), transform .5s cubic-bezier(.22,1,.36,1); transition-delay: calc(var(--i, 0) * .15s), 0s; }
+.rt-card--top { clip-path: circle(0% at 50% 24%); }
+#rituals.is-in .rt-card { clip-path: circle(150% at 50% 76%); }
+#rituals.is-in .rt-card--top { clip-path: circle(150% at 50% 24%); }
+.rt-body { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .8s cubic-bezier(.22,1,.36,1); transition-delay: calc(var(--i, 0) * .15s + .8s); }
+#rituals.is-in .rt-body { opacity: 1; transform: none; }
+.rt-photo img { transform: scale(1.35); transition: transform 1.6s cubic-bezier(.22,1,.36,1); transition-delay: calc(var(--i, 0) * .15s); }
+#rituals.is-in .rt-photo img { transform: scale(1.05); }
+#rituals.is-in .rt-card:hover .rt-photo img { transform: scale(1.14); transition-delay: 0s; }
+
+/* 2. effects layer clipped to the capsule */
+.rt-fx { position: absolute; inset: 0; border-radius: inherit; overflow: hidden; z-index: 1; pointer-events: none; }
+/* rising embers */
+.rt-fx i { display: none !important; }
+.rt-card--top .rt-fx i { bottom: auto; top: -10px; animation-name: rtEmberDown; }
+@keyframes rtEmber { 0% { transform: translate(0, 0); opacity: 0; } 12% { opacity: 1; } 100% { transform: translate(var(--x, 10px), -560px); opacity: 0; } }
+@keyframes rtEmberDown { 0% { transform: translate(0, 0); opacity: 0; } 12% { opacity: 1; } 100% { transform: translate(var(--x, 10px), 560px); opacity: 0; } }
+/* light beam sweeping along the capsule */
+.rt-fx::before { content: ""; position: absolute; left: -30%; right: -30%; height: 34%; top: -40%; background: linear-gradient(180deg, transparent, rgba(255,226,160,.22), transparent); transform: rotate(-12deg); animation: rtBeam 5.5s ease-in-out infinite; animation-delay: calc(var(--i, 0) * .9s); }
+@keyframes rtBeam { 0%, 20% { top: -40%; } 70%, 100% { top: 110%; } }
+/* mouse spotlight */
+.rt-fx::after { content: ""; position: absolute; inset: 0; background: radial-gradient(220px circle at var(--mx, 50%) var(--my, 50%), rgba(255,220,150,.28), transparent 60%); opacity: 0; transition: opacity .3s; }
+.rt-card:hover .rt-fx::after { opacity: 1; }
+
+/* 3. 3D tilt (set by JS) */
+.rt-card.is-tilt { transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-6px); transition: clip-path 1.2s cubic-bezier(.77,0,.18,1), transform .15s linear; }
+
+/* 4. buy-me button pulse */
+.rt-go { position: relative; }
+.rt-go::before { content: ""; position: absolute; inset: -4px; border-radius: inherit; border: 2px solid rgba(255,190,90,.8); opacity: 0; animation: rtPulse 2.4s ease-out infinite; animation-delay: calc(var(--i, 0) * .6s + 1.6s); }
+@keyframes rtPulse { 0% { transform: scale(.95); opacity: .9; } 100% { transform: scale(1.25); opacity: 0; } }
+.rt-go::after { content: ""; position: absolute; inset: 0; border-radius: inherit; overflow: hidden; background: linear-gradient(100deg, transparent 30%, rgba(255,255,255,.7) 50%, transparent 70%) -150% 0 / 250% 100% no-repeat; animation: rtShine 3.2s ease-in-out infinite; animation-delay: calc(var(--i, 0) * .6s); }
+@keyframes rtShine { 0%, 55% { background-position: -150% 0; } 100% { background-position: 150% 0; } }
+.rt-go { overflow: visible; isolation: isolate; }
+.rt-go b { position: relative; z-index: 1; }
+
+@media (max-width: 980px) {
+  .rt-card { height: clamp(380px, 85vw, 560px); }
+  .rt-photo { width: 82%; }
+}
+@media (max-width: 520px) { .rt-card { height: 380px; } }
+@media (prefers-reduced-motion: reduce) {
+  .rt-card, .rt-card--top { clip-path: none !important; }
+  .rt-body { opacity: 1; transform: none; }
+  .rt-fx i, .rt-fx::before, .rt-go::before, .rt-go::after { animation: none; display: none; }
+}
+#rituals.is-done .rt-card { clip-path: none; }
+
+/* short screens: keep the row inside one view */
+@media (max-height: 820px) and (min-width: 981px) {
+  .rt-body p { display: none; }
+  .rt-body { padding-top: clamp(26px, 4vh, 44px); }
+  .rt-card--top .rt-body { padding-bottom: clamp(26px, 4vh, 44px); }
+  .rt-photo { width: min(80%, calc((100vh - 330px) * 0.55)); }
+  .rt-head p { display: none; }
+  .rt-card { height: clamp(320px, calc(100vh - 290px), 640px); }
+}
+/* framing: show the full lips (Lip Care) and eye + nose (Face Care) */
+.rt-photo img[src*="dermal-3-lip-care"] { object-position: 40% 45%; }
+.rt-photo img[src*="dermal-1-face-care"] { object-position: 66% 50%; }
+#rituals.is-in .rt-photo img[src*="dermal-3-lip-care"], #rituals.is-in .rt-photo img[src*="dermal-1-face-care"] { transform: scale(1); }
+/* match reference: bigger circles, lips + nose centred, eyes + nose for face care */
+.rt-photo { width: min(88%, calc((100vh - 330px) * 0.6)) !important; }
+.rt-photo img[src*="dermal-3-lip-care"] { object-position: 36% 50% !important; }
+.rt-photo img[src*="dermal-1-face-care"] { object-position: 100% 45% !important; }
+/* taller section + new face / lip photos */
+.rt-card { height: clamp(460px, calc(100vh - 200px), 720px) !important; }
+@media (max-height: 820px) and (min-width: 981px) { .rt-card { height: clamp(440px, calc(100vh - 170px), 640px) !important; } }
+.rt-photo img[src*="ritual-face"], .rt-photo img[src*="ritual-lip"] { object-position: 50% 50% !important; }
+#rituals.is-in .rt-photo img[src*="ritual-face"], #rituals.is-in .rt-photo img[src*="ritual-lip"] { transform: scale(1); }
+
+/* fit: circle never overflows the capsule – leaves a gap at the round end, text + button always visible (all 4 cards) */
+.rt-card { container-type: size; }
+.rt-photo { width: min(82cqw, calc(100cqh - 300px)) !important; margin: auto auto 9cqw !important; }
+.rt-card--top .rt-photo { margin: 9cqw auto auto !important; }
+.rt-body { padding-top: clamp(34px, 4vh, 56px) !important; }
+.rt-card--top .rt-body { padding-bottom: clamp(34px, 4vh, 56px) !important; }
+@media (max-width: 520px) { .rt-photo { width: min(80cqw, calc(100cqh - 190px)) !important; } }
+
+/* more breathing room between title and the Shop button (all 4 cards) */
+.rt-body h3 { margin-bottom: 10px !important; }
+.rt-go { margin-top: 14px; }
+@media (max-width: 520px) { .rt-go { margin-top: 10px; } }
+
+
+/* ==========================================================================
+   MOBILE FIX (Dec 2026): Shop by Ritual — compact 2-column capsules, the
+   photo, title and button always fit; works from 320px to large phones.
+   ========================================================================== */
+@media (max-width: 600px) {
+  #rituals { padding: 40px 0 48px; }
+  .rt-head h2 { font-size: clamp(26px, 8vw, 34px); }
+  .rt-head p { font-size: 13.5px; padding: 0 8px; }
+  .rt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
+  .rt-card { height: auto !important; min-height: 0 !important; padding-bottom: 18px; }
+  .rt-card--top { padding: 18px 0 0; }
+  .rt-photo, .rt-photo { width: 72% !important; margin: 14px auto 0 !important; order: 0 !important; }
+  .rt-card--top .rt-photo { margin: 0 auto 0 !important; order: -2 !important; }
+  .rt-body { order: -1 !important; padding: 20px 8px 0 !important; }
+  .rt-card--top .rt-body { order: 0 !important; padding: 12px 8px 0 !important; margin-top: 0 !important; }
+  .rt-num { font-size: 12px; }
+  .rt-body h3 { font-size: 19px !important; margin: 4px 0 8px !important; }
+  .rt-body p { display: none !important; }
+  .rt-go { margin-top: 2px !important; font-size: 11px !important; padding: 6px 6px 6px 10px !important; gap: 6px; }
+  .rt-go b { width: 22px !important; height: 22px !important; font-size: 11px !important; }
+}
+@media (max-width: 360px) {
+  .rt-grid { gap: 8px !important; }
+  .rt-body h3 { font-size: 17px !important; }
+  .rt-go { font-size: 10px !important; }
+}
+@media (max-width: 600px) { .rt-card { container-type: normal !important; } }
+
+/* tablet (601-1100px): content-sized capsules, no empty orange space */
+@media (min-width: 601px) and (max-width: 1100px) {
+  .rt-card { container-type: normal !important; height: auto !important; min-height: 0 !important; padding-bottom: 28px; }
+  .rt-card--top { padding: 28px 0 0; }
+  .rt-photo { width: min(70%, 260px) !important; margin: 18px auto 0 !important; order: 0 !important; }
+  .rt-card--top .rt-photo { margin: 0 auto !important; order: -2 !important; }
+  .rt-body { order: -1 !important; padding: 30px 16px 0 !important; }
+  .rt-card--top .rt-body { order: 0 !important; padding: 16px 16px 0 !important; margin-top: 0 !important; }
+}
+
+/* ==========================================================================
+   PERFORMANCE FIX (Dec 2026): the 4-layer glow box-shadow was re-painted
+   every frame on all 4 capsules, and the light beam animated `top`.
+   ========================================================================== */
+/* pause every animation while the section is off-screen (class set by JS) */
+#rituals.rt-off *, #rituals.rt-off *::before, #rituals.rt-off *::after { animation-play-state: paused !important; }
+/* glowing rim: keep the glow, stop re-painting a 150px shadow every frame */
+.rt-photo { animation: none !important; transform: translateZ(0); }
+/* beam sweep: `top` (layout + paint) -> transform (GPU only). 150% of the card = ~441% of the beam's own height */
+.rt-fx::before { top: -40% !important; animation-name: rtBeamT !important; will-change: transform; }
+@keyframes rtBeamT { 0%, 20% { transform: translateY(0) rotate(-12deg); } 70%, 100% { transform: translateY(441%) rotate(-12deg); } }
+/* tilt hover: only the transform transitions */
+.rt-card.is-tilt { will-change: transform; }

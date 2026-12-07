@@ -1,0 +1,32 @@
+/* ============================================================================
+   INDEX PAGE SCROLL ANIMATIONS (GPU-Composited & Reduced-Motion Safe)
+   Preserves 100% of existing layouts, colors, fonts, heights, and interactions.
+   ============================================================================ */
+
+html {
+  scroll-behavior: smooth;
+}
+
+.nx-editorial__floating-card,
+.nx-offers__box,
+.nx-newsletter__box,
+.nx-3d-node,
+.nx-review-card {
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .nx-editorial__floating-card,
+  .nx-offers__box,
+  .nx-newsletter__box,
+  .nx-3d-node,
+  .nx-review-card {
+    will-change: auto !important;
+    transform: none !important;
+    opacity: 1 !important;
+    transition: none !important;
+  }
+}

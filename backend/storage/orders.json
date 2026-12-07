@@ -1,0 +1,1198 @@
+[
+    {
+        "orderId": "GLW-20261119-D4A5A7",
+        "cartFingerprint": "85c1119724ee8ccd350f1bb9e3b5d120",
+        "customerId": "USR-42FC3EC5",
+        "customer": {
+            "name": "Mugundhan k",
+            "email": "mugundhanbusiness208@gmail.com",
+            "mobile": "9043370533"
+        },
+        "shippingAddress": {
+            "house": "11",
+            "street": "ihopln",
+            "city": "Chennai",
+            "state": "Tamil Nadu",
+            "enteredState": "Tamil Nadu",
+            "pincode": "600001",
+            "country": "India"
+        },
+        "deliveryInfo": {
+            "shippingFrom": "Shine and Happy (Greenlake Naturals), Tamil Nadu, India",
+            "shippingTo": "Chennai, Tamil Nadu (600001)",
+            "deliveryAddress": "11, ihopln, Chennai, Tamil Nadu - 600001, India",
+            "orderNotes": ""
+        },
+        "productIds": [
+            "soap-kojic",
+            "oil-herbal-veppalai"
+        ],
+        "productNames": [
+            "Kojic Soap",
+            "Herbal Oil (Veppalai)"
+        ],
+        "productImages": [
+            "image/Soap/7.png",
+            "image/Hari Oil/Greenlake Naturals Herbal Oil Advertisement_02.png"
+        ],
+        "productPrices": [
+            80,
+            200
+        ],
+        "quantities": [
+            1,
+            2
+        ],
+        "items": [
+            {
+                "id": "soap-kojic",
+                "name": "Kojic Soap",
+                "image": "image/Soap/7.png",
+                "price": 80,
+                "qty": 1,
+                "lineTotal": 80,
+                "weightGrams": 80,
+                "lineWeightGrams": 80
+            },
+            {
+                "id": "oil-herbal-veppalai",
+                "name": "Herbal Oil (Veppalai)",
+                "image": "image/Hari Oil/Greenlake Naturals Herbal Oil Advertisement_02.png",
+                "price": 200,
+                "qty": 2,
+                "lineTotal": 400,
+                "weightGrams": 120,
+                "lineWeightGrams": 240
+            }
+        ],
+        "totalWeightGrams": 320,
+        "selectedCourier": {
+            "id": "dtdc",
+            "name": "DTDC Courier",
+            "trackingUrl": "https://www.dtdc.in/trace.asp"
+        },
+        "selectedCourierId": "dtdc",
+        "selectedCourierName": "DTDC Courier",
+        "actualCourierId": "dtdc",
+        "actualCourierName": "DTDC Courier",
+        "agentAcceptanceStatus": "Pending",
+        "courierCharge": 60,
+        "productSubtotal": 480,
+        "finalAmount": 540,
+        "razorpayOrderId": "order_U21UuRyhWAlHMr",
+        "razorpayPaymentId": null,
+        "razorpaySignature": null,
+        "razorpayMode": "TEST",
+        "paymentStatus": "Pending",
+        "orderStatus": "Awaiting Payment",
+        "trackingId": null,
+        "shippingDate": null,
+        "expectedDeliveryDate": null,
+        "currentLocation": "Shine and Happy (Greenlake Naturals), Tamil Nadu, India",
+        "deliveryNotes": "",
+        "courierProofImage": null,
+        "packageImage": null,
+        "createdAt": "2026-11-19T12:49:14+01:00",
+        "updatedAt": "2026-11-19T12:49:14+01:00",
+        "emailNotificationStatus": null,
+        "whatsappNotificationStatus": null,
+        "rewards": {
+            "earnPoints": 0,
+            "earnStatus": null,
+            "redeemPoints": 0,
+            "redeemStatus": null
+        }
+    },
+    {
+        "orderId": "GLW-20261119-A6A072",
+        "cartFingerprint": "610f041a75ed2f3955791ffd8e67d826",
+        "customerId": "USR-42FC3EC5",
+        "customer": {
+            "name": "Mugundhan k",
+            "email": "mugundhanbusiness208@gmail.com",
+            "mobile": "9043370533"
+        },
+        "shippingAddress": {
+            "house": "1113",
+            "street": "3",
+            "city": "Chennai",
+            "state": "Tamil Nadu",
+            "enteredState": "Tamil Nadu",
+            "pincode": "600001",
+            "country": "India"
+        },
+        "deliveryInfo": {
+            "shippingFrom": "Shine and Happy (Greenlake Naturals), Tamil Nadu, India",
+            "shippingTo": "Chennai, Tamil Nadu (600001)",
+            "deliveryAddress": "1113, 3, Chennai, Tamil Nadu - 600001, India",
+            "orderNotes": ""
+        },
+        "productIds": [
+            "soap-manjistha"
+        ],
+        "productNames": [
+            "Manjistha Soap"
+        ],
+        "productImages": [
+            "image/Soap/6.png"
+        ],
+        "productPrices": [
+            70
+        ],
+        "quantities": [
+            1
+        ],
+        "items": [
+            {
+                "id": "soap-manjistha",
+                "name": "Manjistha Soap",
+                "image": "image/Soap/6.png",
+                "price": 70,
+                "qty": 1,
+                "lineTotal": 70,
+                "weightGrams": 100,
+                "lineWeightGrams": 100
+            }
+        ],
+        "totalWeightGrams": 100,
+        "selectedCourier": {
+            "id": "dtdc",
+            "name": "DTDC Courier",
+            "trackingUrl": "https://www.dtdc.in/trace.asp"
+        },
+        "selectedCourierId": "dtdc",
+        "selectedCourierName": "DTDC Courier",
+        "actualCourierId": "dtdc",
+        "actualCourierName": "DTDC",
+        "agentAcceptanceStatus": "Accepted",
+        "courierCharge": 60,
+        "productSubtotal": 70,
+        "finalAmount": 130,
+        "razorpayOrderId": "order_U22KH9vEMVScIw",
+        "razorpayPaymentId": "pay_U22KWnrn5U29xw",
+        "razorpaySignature": "344a464ac688e5b947ff69bec957745a21925f0f9f59a900a890bc833ae68ce1",
+        "razorpayMode": "TEST",
+        "paymentStatus": "Paid",
+        "orderStatus": "Delivered",
+        "trackingId": "778888999",
+        "shippingDate": "2026-12-03",
+        "expectedDeliveryDate": "2026-12-07",
+        "currentLocation": "pondicherry",
+        "deliveryNotes": "",
+        "courierProofImage": null,
+        "packageImage": "uploads/shipment-images/GLW-20261119-A6A072_package_image_20261203_125743_f8085dd7.png",
+        "createdAt": "2026-11-19T13:37:51+01:00",
+        "updatedAt": "2026-12-05T14:15:36+05:30",
+        "emailNotificationStatus": {
+            "customer": {
+                "sent": false,
+                "simulated": true,
+                "to": "mugundhanbusiness208@gmail.com",
+                "status": "logged_unconfigured"
+            },
+            "owner": {
+                "sent": false,
+                "simulated": true,
+                "to": "shineandhappy05@gmail.com",
+                "status": "logged_unconfigured"
+            }
+        },
+        "whatsappNotificationStatus": {
+            "customer": {
+                "sent": false,
+                "simulated": true,
+                "to": "919043370533",
+                "status": "logged_unconfigured"
+            },
+            "owner": {
+                "sent": false,
+                "simulated": true,
+                "to": "919487281913",
+                "status": "logged_unconfigured"
+            },
+            "agent": {
+                "sent": false,
+                "simulated": true,
+                "to": "919487281913",
+                "status": "logged_unconfigured"
+            }
+        },
+        "paidAt": "2026-11-19T13:38:26+01:00",
+        "acceptedAt": "2026-11-19T13:42:29+01:00",
+        "acceptedBy": "Primary Dispatch Agent",
+        "sentToCourierAt": "2026-11-26T06:07:56+01:00",
+        "sentToCourierBy": "Main Website Administrator",
+        "courierHidden": false,
+        "actualTrackingUrl": "https://www.dtdc.in/tracking.asp?strCnno=778888999",
+        "rewards": {
+            "earnPoints": 0,
+            "earnStatus": null,
+            "redeemPoints": 0,
+            "redeemStatus": null
+        },
+        "deliveredAt": "2026-12-05T14:15:36+05:30"
+    },
+    {
+        "orderId": "GLW-20261120-2CABF8",
+        "cartFingerprint": "47b192874ba2ff716e63c4a3d8745d96",
+        "customerId": "USR-42FC3EC5",
+        "customer": {
+            "name": "Mugundhan k",
+            "email": "mugundhanbusiness208@gmail.com",
+            "mobile": "9043370533"
+        },
+        "shippingAddress": {
+            "house": "11",
+            "street": "11",
+            "city": "pondicherry",
+            "state": "Tamil Nadu",
+            "enteredState": "Tamil Nadu",
+            "pincode": "600001",
+            "country": "India"
+        },
+        "deliveryInfo": {
+            "shippingFrom": "Shine and Happy (Greenlake Naturals), Tamil Nadu, India",
+            "shippingTo": "pondicherry, Tamil Nadu (600001)",
+            "deliveryAddress": "11, 11, pondicherry, Tamil Nadu - 600001, India",
+            "orderNotes": ""
+        },
+        "productIds": [
+            "lipbalm-strawberry"
+        ],
+        "productNames": [
+            "Strawberry Lip Balm"
+        ],
+        "productImages": [
+            "image/Lip Balm/1.png"
+        ],
+        "productPrices": [
+            80
+        ],
+        "quantities": [
+            1
+        ],
+        "items": [
+            {
+                "id": "lipbalm-strawberry",
+                "name": "Strawberry Lip Balm",
+                "image": "image/Lip Balm/1.png",
+                "price": 80,
+                "qty": 1,
+                "lineTotal": 80,
+                "weightGrams": 30,
+                "lineWeightGrams": 30
+            }
+        ],
+        "totalWeightGrams": 30,
+        "selectedCourier": {
+            "id": "professional",
+            "name": "The Professional Courier",
+            "trackingUrl": "https://www.tpcindia.com/"
+        },
+        "selectedCourierId": "professional",
+        "selectedCourierName": "The Professional Courier",
+        "actualCourierId": "st_courier",
+        "actualCourierName": "ST Courier",
+        "agentAcceptanceStatus": "Accepted",
+        "courierCharge": 60,
+        "productSubtotal": 80,
+        "finalAmount": 140,
+        "razorpayOrderId": "order_U2NqtkkTH6YIGT",
+        "razorpayPaymentId": "pay_U2NrIJ5NVCsH8U",
+        "razorpaySignature": "e6fba2d28bfe2d51a8ccef0e5099d05f2df4041d12840d8e62d3566cbed835a9",
+        "razorpayMode": "TEST",
+        "paymentStatus": "Paid",
+        "orderStatus": "Delivered",
+        "trackingId": "5666555565515565415555",
+        "shippingDate": "2026-12-03",
+        "expectedDeliveryDate": "2026-12-07",
+        "currentLocation": "chennai",
+        "deliveryNotes": "",
+        "courierProofImage": null,
+        "packageImage": null,
+        "createdAt": "2026-11-20T10:41:18+01:00",
+        "updatedAt": "2026-12-03T13:06:46+01:00",
+        "emailNotificationStatus": {
+            "customer": {
+                "sent": false,
+                "simulated": true,
+                "to": "mugundhanbusiness208@gmail.com",
+                "status": "logged_unconfigured"
+            },
+            "owner": {
+                "sent": false,
+                "simulated": true,
+                "to": "shineandhappy05@gmail.com",
+                "status": "logged_unconfigured"
+            }
+        },
+        "whatsappNotificationStatus": {
+            "customer": {
+                "sent": false,
+                "simulated": true,
+                "to": "919043370533",
+                "status": "logged_unconfigured"
+            },
+            "owner1": {
+                "sent": false,
+                "simulated": true,
+                "to": "919487281913",
+                "status": "logged_unconfigured"
+            },
+            "owner2": {
+                "sent": false,
+                "status": "skipped_not_configured"
+            },
+            "agent": {
+                "sent": false,
+                "status": "skipped_same_as_owner_or_empty"
+            }
+        },
+        "paidAt": "2026-11-20T10:41:56+01:00",
+        "notificationsDispatched": true,
+        "notificationsDispatchedAt": "2026-11-20T10:41:56+01:00",
+        "acceptedAt": "2026-11-21T03:37:14+01:00",
+        "acceptedBy": "Primary Dispatch Agent",
+        "sentToCourierAt": "2026-12-03T13:04:56+01:00",
+        "sentToCourierBy": "Main Website Administrator",
+        "courierHidden": false,
+        "actualTrackingUrl": "https://stcourier.com/track/shipment?awb=5666555565515565415555",
+        "deliveredAt": "2026-12-03T13:06:46+01:00",
+        "rewards": {
+            "earnPoints": 0,
+            "earnStatus": null,
+            "redeemPoints": 0,
+            "redeemStatus": null
+        }
+    },
+    {
+        "orderId": "GLW-20261120-A3CCEE",
+        "cartFingerprint": "09d7f332887e890bf5cc328beb4b83de",
+        "customerId": "USR-A761C320",
+        "customer": {
+            "name": "Anthonijos",
+            "email": "anthonijos@gmail.com",
+            "mobile": "9843926286"
+        },
+        "shippingAddress": {
+            "house": "11",
+            "street": "No. 44, 1st Floor, 100 Feet Road",
+            "city": "Chennai",
+            "state": "Tamil Nadu",
+            "enteredState": "Tamil Nadu",
+            "pincode": "600001",
+            "country": "India"
+        },
+        "deliveryInfo": {
+            "shippingFrom": "Shine and Happy (Greenlake Naturals), Tamil Nadu, India",
+            "shippingTo": "Chennai, Tamil Nadu (600001)",
+            "deliveryAddress": "11, No. 44, 1st Floor, 100 Feet Road, Chennai, Tamil Nadu - 600001, India",
+            "orderNotes": ""
+        },
+        "productIds": [
+            "oil-herbal-veppalai"
+        ],
+        "productNames": [
+            "Herbal Oil (Veppalai)"
+        ],
+        "productImages": [
+            "image/Hari Oil/Greenlake Naturals Herbal Oil Advertisement_02.png"
+        ],
+        "productPrices": [
+            200
+        ],
+        "quantities": [
+            1
+        ],
+        "items": [
+            {
+                "id": "oil-herbal-veppalai",
+                "name": "Herbal Oil (Veppalai)",
+                "image": "image/Hari Oil/Greenlake Naturals Herbal Oil Advertisement_02.png",
+                "price": 200,
+                "qty": 1,
+                "lineTotal": 200,
+                "weightGrams": 120,
+                "lineWeightGrams": 120
+            }
+        ],
+        "totalWeightGrams": 120,
+        "selectedCourier": {
+            "id": "dtdc",
+            "name": "DTDC Courier",
+            "trackingUrl": "https://www.dtdc.in/trace.asp"
+        },
+        "selectedCourierId": "dtdc",
+        "selectedCourierName": "DTDC Courier",
+        "actualCourierId": "dtdc",
+        "actualCourierName": "DTDC Courier",
+        "agentAcceptanceStatus": "Accepted",
+        "courierCharge": 60,
+        "productSubtotal": 200,
+        "finalAmount": 260,
+        "razorpayOrderId": "order_U2U2x7p7QkJTdh",
+        "razorpayPaymentId": "pay_U2U3B5cWebbxQc",
+        "razorpaySignature": "8924895bec5fc6aa105e741df8715f420402fe02f23d16674b1757b891e36b86",
+        "razorpayMode": "TEST",
+        "paymentStatus": "Paid",
+        "orderStatus": "Packed",
+        "trackingId": null,
+        "shippingDate": null,
+        "expectedDeliveryDate": null,
+        "currentLocation": "Shine & Happy packing desk",
+        "deliveryNotes": "",
+        "courierProofImage": null,
+        "packageImage": null,
+        "createdAt": "2026-11-20T16:44:53+01:00",
+        "updatedAt": "2026-12-05T14:14:47+05:30",
+        "emailNotificationStatus": {
+            "customer": {
+                "sent": false,
+                "to": "anthonijos@gmail.com",
+                "status": "unconfigured",
+                "error": "SMTP email delivery is not configured yet. Please configure your SMTP host, port, username, and password in backend/storage/settings.json."
+            },
+            "owner": {
+                "sent": false,
+                "to": "shineandhappy05@gmail.com",
+                "status": "unconfigured",
+                "error": "SMTP email delivery is not configured yet. Please configure your SMTP host, port, username, and password in backend/storage/settings.json."
+            }
+        },
+        "whatsappNotificationStatus": {
+            "customer": {
+                "sent": false,
+                "to": "919843926286",
+                "status": "unconfigured",
+                "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+            },
+            "owner1": {
+                "sent": false,
+                "to": "919487281913",
+                "status": "unconfigured",
+                "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+            },
+            "owner2": {
+                "sent": false,
+                "status": "skipped_not_configured"
+            },
+            "agent": {
+                "sent": false,
+                "status": "skipped_same_as_owner_or_empty"
+            }
+        },
+        "paidAt": "2026-11-20T16:45:24+01:00",
+        "notificationsDispatched": true,
+        "notificationsDispatchedAt": "2026-11-20T16:45:28+01:00",
+        "acceptedAt": "2026-11-21T03:34:23+01:00",
+        "acceptedBy": "Primary Dispatch Agent",
+        "sentToCourierAt": "2026-12-03T13:11:09+01:00",
+        "sentToCourierBy": "Main Website Administrator",
+        "courierHidden": false,
+        "rewards": {
+            "earnPoints": 0,
+            "earnStatus": null,
+            "redeemPoints": 0,
+            "redeemStatus": null
+        }
+    },
+    {
+        "orderId": "GLW-20261121-67CE11",
+        "cartFingerprint": "4a99169bce452c388f07f9571ca1e1aa",
+        "customerId": "USR-6EC45EA4",
+        "customer": {
+            "name": "Almustaqgetitmedia",
+            "email": "almustaqgetitmedia@gmail.com",
+            "mobile": "9043370533"
+        },
+        "shippingAddress": {
+            "house": "11",
+            "street": "ihopln",
+            "city": "Chennai",
+            "state": "Tamil Nadu",
+            "enteredState": "Tamil Nadu",
+            "pincode": "600001",
+            "country": "India"
+        },
+        "deliveryInfo": {
+            "shippingFrom": "Shine and Happy (Greenlake Naturals), Tamil Nadu, India",
+            "shippingTo": "Chennai, Tamil Nadu (600001)",
+            "deliveryAddress": "11, ihopln, Chennai, Tamil Nadu - 600001, India",
+            "orderNotes": ""
+        },
+        "productIds": [
+            "serum-alpha-arbutin"
+        ],
+        "productNames": [
+            "Alpha Arbutin Serum"
+        ],
+        "productImages": [
+            "image/Serum Collection/2.png"
+        ],
+        "productPrices": [
+            249
+        ],
+        "quantities": [
+            1
+        ],
+        "items": [
+            {
+                "id": "serum-alpha-arbutin",
+                "name": "Alpha Arbutin Serum",
+                "image": "image/Serum Collection/2.png",
+                "price": 249,
+                "qty": 1,
+                "lineTotal": 249,
+                "weightGrams": 60,
+                "lineWeightGrams": 60
+            }
+        ],
+        "totalWeightGrams": 60,
+        "selectedCourier": {
+            "id": "dtdc",
+            "name": "DTDC Courier",
+            "trackingUrl": "https://www.dtdc.in/trace.asp"
+        },
+        "selectedCourierId": "dtdc",
+        "selectedCourierName": "DTDC Courier",
+        "actualCourierId": "dtdc",
+        "actualCourierName": "DTDC Courier",
+        "agentAcceptanceStatus": "Accepted",
+        "courierCharge": 60,
+        "productSubtotal": 249,
+        "finalAmount": 309,
+        "razorpayOrderId": "order_U2dBwD32bgQxWc",
+        "razorpayPaymentId": "pay_U2dC73geTP5E0o",
+        "razorpaySignature": "8039ee3118b405e281ba158bbe2d12d8a6f9aa2b1ec371b423933ba130b2fd0a",
+        "razorpayMode": "TEST",
+        "paymentStatus": "Paid",
+        "orderStatus": "Order Confirmed",
+        "trackingId": null,
+        "shippingDate": "2026-11-21",
+        "expectedDeliveryDate": "2026-11-21",
+        "currentLocation": "Shine and Happy (Greenlake Naturals), Tamil Nadu, India",
+        "deliveryNotes": "thank for shine",
+        "courierProofImage": null,
+        "packageImage": null,
+        "createdAt": "2026-11-21T01:41:37+01:00",
+        "updatedAt": "2026-11-21T03:36:00+01:00",
+        "emailNotificationStatus": {
+            "customer": {
+                "sent": true,
+                "to": "almustaqgetitmedia@gmail.com",
+                "driver": "native_smtp",
+                "error": ""
+            },
+            "owner": {
+                "sent": true,
+                "to": "shineandhappy05@gmail.com",
+                "driver": "native_smtp",
+                "error": ""
+            }
+        },
+        "whatsappNotificationStatus": {
+            "customer": {
+                "sent": false,
+                "to": "919043370533",
+                "status": "unconfigured",
+                "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+            },
+            "owner1": {
+                "sent": false,
+                "to": "919487281913",
+                "status": "unconfigured",
+                "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+            },
+            "owner2": {
+                "sent": false,
+                "status": "skipped_not_configured"
+            },
+            "agent": {
+                "sent": false,
+                "status": "skipped_same_as_owner_or_empty"
+            }
+        },
+        "paidAt": "2026-11-21T01:42:04+01:00",
+        "notificationsDispatched": true,
+        "notificationsDispatchedAt": "2026-11-21T01:42:15+01:00",
+        "actualTrackingUrl": "",
+        "acceptedAt": "2026-11-21T03:35:08+01:00",
+        "acceptedBy": "Primary Dispatch Agent",
+        "rewards": {
+            "earnPoints": 0,
+            "earnStatus": null,
+            "redeemPoints": 0,
+            "redeemStatus": null
+        }
+    },
+    {
+        "orderId": "ORD-TEST-115203-457",
+        "customerId": "CUST-TEST-01",
+        "customer": {
+            "name": "Aarav Sharma",
+            "mobile": "9043370533",
+            "email": "aarav.sharma@example.com"
+        },
+        "shippingAddress": {
+            "house": "Flat 4B, Greenlake Residency",
+            "street": "Anna Nagar Main Road",
+            "city": "Chennai",
+            "state": "Tamil Nadu",
+            "pincode": "600040"
+        },
+        "deliveryInfo": {
+            "deliveryAddress": "Flat 4B, Greenlake Residency, Anna Nagar Main Road, Chennai, Tamil Nadu - 600040"
+        },
+        "items": [
+            {
+                "name": "Herbal Soap (Veppalai)",
+                "qty": 2,
+                "price": 149
+            },
+            {
+                "name": "Rosewater Face Wash",
+                "qty": 1,
+                "price": 249
+            }
+        ],
+        "productSubtotal": 547,
+        "courierCharge": 60,
+        "finalAmount": 607,
+        "paymentStatus": "Paid",
+        "orderStatus": "In Transit",
+        "agentAcceptanceStatus": "Pending",
+        "selectedCourierId": "courier_dtdc",
+        "selectedCourierName": "DTDC Express",
+        "paidAt": "2026-11-21T11:52:03+01:00",
+        "createdAt": "2026-11-21T11:52:03+01:00",
+        "whatsappOptions": {
+            "customer": {
+                "recipient": "9043370533",
+                "message": "Hello Aarav Sharma,\n\nThank you for shopping with Happy to Shine!\n\nYour order has been successfully placed.\n\nOrder ID: #ORD-TEST-115203-457\nProduct: Herbal Soap (Veppalai) (x2), Rosewater Face Wash\nQuantity: 3\nTotal Amount: ₹607\nPayment Status: Successful\n\n--- Order Details ---\nProduct Subtotal: ₹547\nCourier Charges (DTDC Express): ₹60\nFinal Paid Amount: ₹607\nOrder Date & Time: 21 Nov 2026, 11:52 AM\n\nItem Breakdown:\n• Herbal Soap (Veppalai) — Qty: 2 (₹149 each)\n• Rosewater Face Wash — Qty: 1 (₹249 each)\n\nDelivery Address:\nFlat 4B, Greenlake Residency, Anna Nagar Main Road, Chennai, Tamil Nadu - 600040\n\nThank you for choosing Happy to Shine. We will keep you updated on your order.\n\nThank you!",
+                "status": "unconfigured",
+                "autoSent": true,
+                "lastSentAt": "2026-11-21T11:52:03+01:00",
+                "lastError": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json.",
+                "history": [
+                    {
+                        "sentAt": "2026-11-21T11:52:03+01:00",
+                        "recipient": "9043370533",
+                        "messageExcerpt": "Hello Aarav Sharma,\n\nThank you for shopping with Happy to Shine!\n\nYour order has been successfully p",
+                        "status": "unconfigured",
+                        "method": "cloud_api",
+                        "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+                    }
+                ]
+            },
+            "owner": {
+                "recipient": "919487281913",
+                "message": "New Order Received!\n\nOrder ID: #ORD-TEST-115203-457\nCustomer Name: Aarav Sharma\nWhatsApp Number: +91 9043370533\nProduct: Herbal Soap (Veppalai) (x2), Rosewater Face Wash\nQuantity: 3\nTotal Amount: ₹607\nPayment Status: Successful\n\n--- Order Details ---\nProduct Subtotal: ₹547\nCourier Charges (DTDC Express): ₹60\nFinal Paid Amount: ₹607\nOrder Date & Time: 21 Nov 2026, 11:52 AM\n\nOrdered Items:\n• Herbal Soap (Veppalai) — Qty: 2 (₹149)\n• Rosewater Face Wash — Qty: 1 (₹249)\n\nDelivery Address:\nFlat 4B, Greenlake Residency, Anna Nagar Main Road, Chennai, Tamil Nadu - 600040\n\nPlease check the admin panel and process this order.",
+                "status": "unconfigured",
+                "autoSent": true,
+                "lastSentAt": "2026-11-21T11:52:03+01:00",
+                "lastError": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json.",
+                "history": [
+                    {
+                        "sentAt": "2026-11-21T11:52:03+01:00",
+                        "recipient": "919487281913",
+                        "messageExcerpt": "New Order Received!\n\nOrder ID: #ORD-TEST-115203-457\nCustomer Name: Aarav Sharma\nWhatsApp Number: +91",
+                        "status": "unconfigured",
+                        "method": "cloud_api",
+                        "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+                    }
+                ]
+            },
+            "shipping": {
+                "recipient": "919487281913",
+                "message": "SPECIAL DISPATCH NOTE: Fragile glass bottles included. Deliver to Anna Nagar Hub before 5 PM.",
+                "status": "unconfigured",
+                "autoSent": false,
+                "lastSentAt": "2026-11-21T11:52:03+01:00",
+                "lastError": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json.",
+                "history": [
+                    {
+                        "sentAt": "2026-11-21T11:52:03+01:00",
+                        "recipient": "919487281913",
+                        "messageExcerpt": "SPECIAL DISPATCH NOTE: Fragile glass bottles included. Deliver to Anna Nagar Hub before 5 PM.",
+                        "status": "unconfigured",
+                        "method": "cloud_api",
+                        "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+                    }
+                ]
+            }
+        },
+        "updatedAt": "2026-11-21T11:52:03+01:00",
+        "actualCourierId": "courier_dtdc",
+        "actualCourierName": "DTDC Express",
+        "trackingId": "DTDC-CHN-778899",
+        "expectedDeliveryDate": "2026-11-24",
+        "rewards": {
+            "earnPoints": 0,
+            "earnStatus": null,
+            "redeemPoints": 0,
+            "redeemStatus": null
+        }
+    },
+    {
+        "orderId": "ORD-TEST-115746-735",
+        "customerId": "CUST-TEST-01",
+        "customer": {
+            "name": "Aarav Sharma",
+            "mobile": "9043370533",
+            "email": "aarav.sharma@example.com"
+        },
+        "shippingAddress": {
+            "house": "Flat 4B, Greenlake Residency",
+            "street": "Anna Nagar Main Road",
+            "city": "Chennai",
+            "state": "Tamil Nadu",
+            "pincode": "600040"
+        },
+        "deliveryInfo": {
+            "deliveryAddress": "Flat 4B, Greenlake Residency, Anna Nagar Main Road, Chennai, Tamil Nadu - 600040"
+        },
+        "items": [
+            {
+                "name": "Herbal Soap (Veppalai)",
+                "qty": 2,
+                "price": 149
+            },
+            {
+                "name": "Rosewater Face Wash",
+                "qty": 1,
+                "price": 249
+            }
+        ],
+        "productSubtotal": 547,
+        "courierCharge": 60,
+        "finalAmount": 607,
+        "paymentStatus": "Paid",
+        "orderStatus": "Order Confirmed",
+        "agentAcceptanceStatus": "Accepted",
+        "selectedCourierId": "courier_dtdc",
+        "selectedCourierName": "DTDC Express",
+        "paidAt": "2026-11-21T11:57:46+01:00",
+        "createdAt": "2026-11-21T11:57:46+01:00",
+        "whatsappOptions": {
+            "customer": {
+                "recipient": "9043370533",
+                "message": "Hello Aarav Sharma,\r\n\r\nThank you for shopping with Happy to Shine!\r\n\r\nYour order has been successfully placed.\r\n\r\nOrder ID: #ORD-TEST-115746-735\r\nProduct: Herbal Soap (Veppalai) (x2), Rosewater Face Wash\r\nQuantity: 3\r\nTotal Amount: ₹607\r\nPayment Status: Successful\r\n\r\n--- Order Details ---\r\nProduct Subtotal: ₹547\r\nCourier Charges (DTDC Express): ₹60\r\nFinal Paid Amount: ₹607\r\nOrder Date & Time: 21 Nov 2026, 11:57 AM\r\n\r\nItem Breakdown:\r\n• Herbal Soap (Veppalai) — Qty: 2 (₹149 each)\r\n• Rosewater Face Wash — Qty: 1 (₹249 each)\r\n\r\nDelivery Address:\r\nFlat 4B, Greenlake Residency, Anna Nagar Main Road, Chennai, Tamil Nadu - 600040\r\n\r\nThank you for choosing Happy to Shine. We will keep you updated on your order.\r\n\r\nThank you!",
+                "status": "unconfigured",
+                "autoSent": true,
+                "lastSentAt": "2026-11-21T12:38:53+01:00",
+                "lastError": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json.",
+                "history": [
+                    {
+                        "sentAt": "2026-11-21T11:57:46+01:00",
+                        "recipient": "9043370533",
+                        "messageExcerpt": "Hello Aarav Sharma,\n\nThank you for shopping with Happy to Shine!\n\nYour order has been successfully p",
+                        "status": "unconfigured",
+                        "method": "cloud_api",
+                        "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+                    },
+                    {
+                        "sentAt": "2026-11-21T12:37:44+01:00",
+                        "recipient": "9043370533",
+                        "messageExcerpt": "Hello Aarav Sharma,\r\n\r\nThank you for shopping with Happy to Shine!\r\n\r\nYour order has been successfully placed.\r\n\r\nOrder ",
+                        "status": "unconfigured",
+                        "method": "cloud_api",
+                        "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+                    },
+                    {
+                        "sentAt": "2026-11-21T12:37:45+01:00",
+                        "recipient": "9043370533",
+                        "messageExcerpt": "Hello Aarav Sharma,\r\n\r\nThank you for shopping with Happy to Shine!\r\n\r\nYour order has been successfully placed.\r\n\r\nOrder ",
+                        "status": "unconfigured",
+                        "method": "cloud_api",
+                        "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+                    },
+                    {
+                        "sentAt": "2026-11-21T12:38:43+01:00",
+                        "recipient": "9043370533",
+                        "messageExcerpt": "Hello Aarav Sharma,\r\n\r\nThank you for shopping with Happy to Shine!\r\n\r\nYour order has been successfully placed.\r\n\r\nOrder ",
+                        "status": "unconfigured",
+                        "method": "cloud_api",
+                        "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+                    },
+                    {
+                        "sentAt": "2026-11-21T12:38:52+01:00",
+                        "recipient": "9043370533",
+                        "messageExcerpt": "Hello Aarav Sharma,\r\n\r\nThank you for shopping with Happy to Shine!\r\n\r\nYour order has been successfully placed.\r\n\r\nOrder ",
+                        "status": "unconfigured",
+                        "method": "cloud_api",
+                        "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+                    },
+                    {
+                        "sentAt": "2026-11-21T12:38:53+01:00",
+                        "recipient": "9043370533",
+                        "messageExcerpt": "Hello Aarav Sharma,\r\n\r\nThank you for shopping with Happy to Shine!\r\n\r\nYour order has been successfully placed.\r\n\r\nOrder ",
+                        "status": "unconfigured",
+                        "method": "cloud_api",
+                        "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+                    }
+                ]
+            },
+            "owner": {
+                "recipient": "919487281913",
+                "message": "New Order Received!\r\n\r\nOrder ID: #ORD-TEST-115746-735\r\nCustomer Name: Aarav Sharma\r\nWhatsApp Number: +91 9043370533\r\nProduct: Herbal Soap (Veppalai) (x2), Rosewater Face Wash\r\nQuantity: 3\r\nTotal Amount: ₹607\r\nPayment Status: Successful\r\n\r\n--- Order Details ---\r\nProduct Subtotal: ₹547\r\nCourier Charges (DTDC Express): ₹60\r\nFinal Paid Amount: ₹607\r\nOrder Date & Time: 21 Nov 2026, 11:57 AM\r\n\r\nOrdered Items:\r\n• Herbal Soap (Veppalai) — Qty: 2 (₹149)\r\n• Rosewater Face Wash — Qty: 1 (₹249)\r\n\r\nDelivery Address:\r\nFlat 4B, Greenlake Residency, Anna Nagar Main Road, Chennai, Tamil Nadu - 600040\r\n\r\nPlease check the admin panel and process this order.",
+                "status": "unconfigured",
+                "autoSent": true,
+                "lastSentAt": "2026-11-21T11:57:46+01:00",
+                "lastError": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json.",
+                "history": [
+                    {
+                        "sentAt": "2026-11-21T11:57:46+01:00",
+                        "recipient": "919487281913",
+                        "messageExcerpt": "New Order Received!\n\nOrder ID: #ORD-TEST-115746-735\nCustomer Name: Aarav Sharma\nWhatsApp Number: +91",
+                        "status": "unconfigured",
+                        "method": "cloud_api",
+                        "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+                    }
+                ]
+            },
+            "shipping": {
+                "recipient": "919487281913",
+                "message": "SPECIAL DISPATCH NOTE: Fragile glass bottles included. Deliver to Anna Nagar Hub before 5 PM.",
+                "status": "unconfigured",
+                "autoSent": false,
+                "lastSentAt": "2026-11-21T11:57:46+01:00",
+                "lastError": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json.",
+                "history": [
+                    {
+                        "sentAt": "2026-11-21T11:57:46+01:00",
+                        "recipient": "919487281913",
+                        "messageExcerpt": "SPECIAL DISPATCH NOTE: Fragile glass bottles included. Deliver to Anna Nagar Hub before 5 PM.",
+                        "status": "unconfigured",
+                        "method": "cloud_api",
+                        "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+                    }
+                ]
+            }
+        },
+        "updatedAt": "2026-12-03T13:21:38+01:00",
+        "actualCourierId": "courier_dtdc",
+        "actualCourierName": "DTDC Express",
+        "trackingId": "DTDC-CHN-778899",
+        "expectedDeliveryDate": "2026-11-24",
+        "acceptedAt": "2026-12-03T13:21:38+01:00",
+        "acceptedBy": "Main Website Administrator",
+        "rewards": {
+            "earnPoints": 0,
+            "earnStatus": null,
+            "redeemPoints": 0,
+            "redeemStatus": null
+        }
+    },
+    {
+        "orderId": "GLW-20261121-767874",
+        "cartFingerprint": "c21995eec7989d654fdb840f743280c1",
+        "customerId": "USR-6EC45EA4",
+        "customer": {
+            "name": "Almustaqgetitmedia",
+            "email": "almustaqgetitmedia@gmail.com",
+            "mobile": "9092079850"
+        },
+        "shippingAddress": {
+            "house": "11",
+            "street": "ihopln",
+            "city": "Chennai",
+            "state": "Tamil Nadu",
+            "enteredState": "Tamil Nadu",
+            "pincode": "600001",
+            "country": "India"
+        },
+        "deliveryInfo": {
+            "shippingFrom": "Shine and Happy (Greenlake Naturals), Tamil Nadu, India",
+            "shippingTo": "Chennai, Tamil Nadu (600001)",
+            "deliveryAddress": "11, ihopln, Chennai, Tamil Nadu - 600001, India",
+            "orderNotes": ""
+        },
+        "productIds": [
+            "serum-kumkumadi-oil"
+        ],
+        "productNames": [
+            "Kumkumadi Oil"
+        ],
+        "productImages": [
+            "image/Serum Collection/4.png"
+        ],
+        "productPrices": [
+            249
+        ],
+        "quantities": [
+            1
+        ],
+        "items": [
+            {
+                "id": "serum-kumkumadi-oil",
+                "name": "Kumkumadi Oil",
+                "image": "image/Serum Collection/4.png",
+                "price": 249,
+                "qty": 1,
+                "lineTotal": 249,
+                "weightGrams": 60,
+                "lineWeightGrams": 60
+            }
+        ],
+        "totalWeightGrams": 60,
+        "selectedCourier": {
+            "id": "dtdc",
+            "name": "DTDC Courier",
+            "trackingUrl": "https://www.dtdc.in/trace.asp"
+        },
+        "selectedCourierId": "dtdc",
+        "selectedCourierName": "DTDC Courier",
+        "actualCourierId": "dtdc",
+        "actualCourierName": "DTDC Courier",
+        "agentAcceptanceStatus": "Accepted",
+        "courierCharge": 60,
+        "productSubtotal": 249,
+        "finalAmount": 309,
+        "razorpayOrderId": "order_U2odR9n0g6GrMl",
+        "razorpayPaymentId": "pay_U2oeNFohCTbAof",
+        "razorpaySignature": "9fd844ae969c03b529887be4707424077c234364431a16090761f21093ef197f",
+        "razorpayMode": "TEST",
+        "paymentStatus": "Paid",
+        "orderStatus": "Packed",
+        "trackingId": null,
+        "shippingDate": "2026-11-21",
+        "expectedDeliveryDate": "2026-11-24",
+        "currentLocation": "Shine & Happy packing desk",
+        "deliveryNotes": "thank for shine",
+        "courierProofImage": null,
+        "packageImage": null,
+        "createdAt": "2026-11-21T12:53:16+01:00",
+        "updatedAt": "2026-12-05T14:15:02+05:30",
+        "emailNotificationStatus": {
+            "customer": {
+                "sent": true,
+                "to": "almustaqgetitmedia@gmail.com",
+                "driver": "native_smtp",
+                "error": ""
+            },
+            "owner": {
+                "sent": true,
+                "to": "shineandhappy05@gmail.com",
+                "driver": "native_smtp",
+                "error": ""
+            }
+        },
+        "whatsappNotificationStatus": {
+            "customer": {
+                "sent": false,
+                "to": "919092079850",
+                "status": "unconfigured",
+                "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+            },
+            "owner1": {
+                "sent": false,
+                "to": "919487281913",
+                "status": "unconfigured",
+                "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+            },
+            "owner2": {
+                "sent": false,
+                "status": "skipped_not_configured"
+            },
+            "shipping": {
+                "sent": false,
+                "status": "manual_only_not_dispatched_automatically"
+            },
+            "directUrls": {
+                "customer": "https://wa.me/919092079850?text=Hello%20Almustaqgetitmedia%2C%0A%0AThank%20you%20for%20shopping%20with%20Happy%20to%20Shine%21%0A%0AYour%20order%20has%20been%20successfully%20placed.%0A%0AOrder%20ID%3A%20%23GLW-20261121-767874%0AProduct%3A%20Kumkumadi%20Oil%0AQuantity%3A%201%0ATotal%20Amount%3A%20%E2%82%B9309%0APayment%20Status%3A%20Successful%0A%0A---%20Order%20Details%20---%0AProduct%20Subtotal%3A%20%E2%82%B9249%0ACourier%20Charges%20%28DTDC%20Courier%29%3A%20%E2%82%B960%0AFinal%20Paid%20Amount%3A%20%E2%82%B9309%0AOrder%20Date%20%26%20Time%3A%2021%20Nov%202026%2C%2012%3A54%20PM%0A%0AItem%20Breakdown%3A%0A%E2%80%A2%20Kumkumadi%20Oil%20%E2%80%94%20Qty%3A%201%20%28%E2%82%B9249%20each%29%0A%0ADelivery%20Address%3A%0A11%2C%20ihopln%2C%20Chennai%2C%20Tamil%20Nadu%20-%20600001%2C%20India%0A%0AThank%20you%20for%20choosing%20Happy%20to%20Shine.%20We%20will%20keep%20you%20updated%20on%20your%20order.%0A%0AThank%20you%21",
+                "owner": "https://wa.me/919487281913?text=New%20Order%20Received%21%0A%0AOrder%20ID%3A%20%23GLW-20261121-767874%0ACustomer%20Name%3A%20Almustaqgetitmedia%0AWhatsApp%20Number%3A%20%2B91%209092079850%0AProduct%3A%20Kumkumadi%20Oil%0AQuantity%3A%201%0ATotal%20Amount%3A%20%E2%82%B9309%0APayment%20Status%3A%20Successful%0A%0A---%20Order%20Details%20---%0AProduct%20Subtotal%3A%20%E2%82%B9249%0ACourier%20Charges%20%28DTDC%20Courier%29%3A%20%E2%82%B960%0AFinal%20Paid%20Amount%3A%20%E2%82%B9309%0AOrder%20Date%20%26%20Time%3A%2021%20Nov%202026%2C%2012%3A54%20PM%0A%0AOrdered%20Items%3A%0A%E2%80%A2%20Kumkumadi%20Oil%20%E2%80%94%20Qty%3A%201%20%28%E2%82%B9249%29%0A%0ADelivery%20Address%3A%0A11%2C%20ihopln%2C%20Chennai%2C%20Tamil%20Nadu%20-%20600001%2C%20India%0A%0APlease%20check%20the%20admin%20panel%20and%20process%20this%20order.",
+                "shipping": "https://wa.me/919487281913?text=%F0%9F%93%A6%20Dispatch%20%2F%20Delivery%20Notification%20%E2%80%94%20Order%20%23GLW-20261121-767874%0A%0ADear%20Delivery%20Partner%2C%0A%0APlease%20process%20and%20dispatch%20the%20following%20parcel%20for%20Shine%20%26%20Happy%20customer%3A%0A%0A%E2%80%A2%20Order%20ID%3A%20%23GLW-20261121-767874%0A%E2%80%A2%20Customer%20Name%3A%20Almustaqgetitmedia%0A%E2%80%A2%20Customer%20Phone%3A%20%2B91%209092079850%0A%E2%80%A2%20Courier%20Partner%3A%20DTDC%20Courier%0A%E2%80%A2%20AWB%20%2F%20Tracking%20ID%3A%20Pending%20Assignment%0A%E2%80%A2%20Total%20Items%3A%201%0A%0APackage%20Contents%3A%0A%E2%80%A2%20Kumkumadi%20Oil%20%28Qty%3A%201%29%0A%0ADelivery%20Address%3A%0A11%2C%20ihopln%2C%20Chennai%2C%20Tamil%20Nadu%20-%20600001%2C%20India%0A%0ASpecial%20Instructions%3A%20Handle%20with%20care%20%28Cosmetic%2FHerbal%20Glass%20%26%20Bottles%29.%20Ensure%20timely%20dispatch.%0A%0AShine%20%26%20Happy%20Dispatch%20Team"
+            }
+        },
+        "paidAt": "2026-11-21T12:54:25+01:00",
+        "whatsappOptions": {
+            "customer": {
+                "recipient": "9092079850",
+                "message": "Hello Almustaqgetitmedia,\n\nThank you for shopping with Happy to Shine!\n\nYour order has been successfully placed.\n\nOrder ID: #GLW-20261121-767874\nProduct: Kumkumadi Oil\nQuantity: 1\nTotal Amount: ₹309\nPayment Status: Successful\n\n--- Order Details ---\nProduct Subtotal: ₹249\nCourier Charges (DTDC Courier): ₹60\nFinal Paid Amount: ₹309\nOrder Date & Time: 21 Nov 2026, 12:54 PM\n\nItem Breakdown:\n• Kumkumadi Oil — Qty: 1 (₹249 each)\n\nDelivery Address:\n11, ihopln, Chennai, Tamil Nadu - 600001, India\n\nThank you for choosing Happy to Shine. We will keep you updated on your order.\n\nThank you!",
+                "status": "unconfigured",
+                "autoSent": true,
+                "lastSentAt": "2026-11-21T12:54:25+01:00",
+                "lastError": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json.",
+                "history": [
+                    {
+                        "sentAt": "2026-11-21T12:54:25+01:00",
+                        "recipient": "9092079850",
+                        "messageExcerpt": "Hello Almustaqgetitmedia,\n\nThank you for shopping with Happy to Shine!\n\nYour order has been successf",
+                        "status": "unconfigured",
+                        "method": "cloud_api",
+                        "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+                    }
+                ]
+            },
+            "owner": {
+                "recipient": "919487281913",
+                "message": "New Order Received!\n\nOrder ID: #GLW-20261121-767874\nCustomer Name: Almustaqgetitmedia\nWhatsApp Number: +91 9092079850\nProduct: Kumkumadi Oil\nQuantity: 1\nTotal Amount: ₹309\nPayment Status: Successful\n\n--- Order Details ---\nProduct Subtotal: ₹249\nCourier Charges (DTDC Courier): ₹60\nFinal Paid Amount: ₹309\nOrder Date & Time: 21 Nov 2026, 12:54 PM\n\nOrdered Items:\n• Kumkumadi Oil — Qty: 1 (₹249)\n\nDelivery Address:\n11, ihopln, Chennai, Tamil Nadu - 600001, India\n\nPlease check the admin panel and process this order.",
+                "status": "unconfigured",
+                "autoSent": true,
+                "lastSentAt": "2026-11-21T12:54:25+01:00",
+                "lastError": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json.",
+                "history": [
+                    {
+                        "sentAt": "2026-11-21T12:54:25+01:00",
+                        "recipient": "919487281913",
+                        "messageExcerpt": "New Order Received!\n\nOrder ID: #GLW-20261121-767874\nCustomer Name: Almustaqgetitmedia\nWhatsApp Numbe",
+                        "status": "unconfigured",
+                        "method": "cloud_api",
+                        "error": "WhatsApp Business API is not configured yet. Please configure phoneNumberId and accessToken in backend/storage/settings.json."
+                    }
+                ]
+            },
+            "shipping": {
+                "recipient": "919487281913",
+                "message": "📦 Dispatch / Delivery Notification — Order #GLW-20261121-767874\n\nDear Delivery Partner,\n\nPlease process and dispatch the following parcel for Shine & Happy customer:\n\n• Order ID: #GLW-20261121-767874\n• Customer Name: Almustaqgetitmedia\n• Customer Phone: +91 9092079850\n• Courier Partner: DTDC Courier\n• AWB / Tracking ID: Pending Assignment\n• Total Items: 1\n\nPackage Contents:\n• Kumkumadi Oil (Qty: 1)\n\nDelivery Address:\n11, ihopln, Chennai, Tamil Nadu - 600001, India\n\nSpecial Instructions: Handle with care (Cosmetic/Herbal Glass & Bottles). Ensure timely dispatch.\n\nShine & Happy Dispatch Team",
+                "status": "not_sent",
+                "autoSent": false,
+                "lastSentAt": null,
+                "lastError": "",
+                "history": []
+            }
+        },
+        "whatsappDirectUrls": {
+            "customer": "https://wa.me/919092079850?text=Hello%20Almustaqgetitmedia%2C%0A%0AThank%20you%20for%20shopping%20with%20Happy%20to%20Shine%21%0A%0AYour%20order%20has%20been%20successfully%20placed.%0A%0AOrder%20ID%3A%20%23GLW-20261121-767874%0AProduct%3A%20Kumkumadi%20Oil%0AQuantity%3A%201%0ATotal%20Amount%3A%20%E2%82%B9309%0APayment%20Status%3A%20Successful%0A%0A---%20Order%20Details%20---%0AProduct%20Subtotal%3A%20%E2%82%B9249%0ACourier%20Charges%20%28DTDC%20Courier%29%3A%20%E2%82%B960%0AFinal%20Paid%20Amount%3A%20%E2%82%B9309%0AOrder%20Date%20%26%20Time%3A%2021%20Nov%202026%2C%2012%3A54%20PM%0A%0AItem%20Breakdown%3A%0A%E2%80%A2%20Kumkumadi%20Oil%20%E2%80%94%20Qty%3A%201%20%28%E2%82%B9249%20each%29%0A%0ADelivery%20Address%3A%0A11%2C%20ihopln%2C%20Chennai%2C%20Tamil%20Nadu%20-%20600001%2C%20India%0A%0AThank%20you%20for%20choosing%20Happy%20to%20Shine.%20We%20will%20keep%20you%20updated%20on%20your%20order.%0A%0AThank%20you%21",
+            "owner": "https://wa.me/919487281913?text=New%20Order%20Received%21%0A%0AOrder%20ID%3A%20%23GLW-20261121-767874%0ACustomer%20Name%3A%20Almustaqgetitmedia%0AWhatsApp%20Number%3A%20%2B91%209092079850%0AProduct%3A%20Kumkumadi%20Oil%0AQuantity%3A%201%0ATotal%20Amount%3A%20%E2%82%B9309%0APayment%20Status%3A%20Successful%0A%0A---%20Order%20Details%20---%0AProduct%20Subtotal%3A%20%E2%82%B9249%0ACourier%20Charges%20%28DTDC%20Courier%29%3A%20%E2%82%B960%0AFinal%20Paid%20Amount%3A%20%E2%82%B9309%0AOrder%20Date%20%26%20Time%3A%2021%20Nov%202026%2C%2012%3A54%20PM%0A%0AOrdered%20Items%3A%0A%E2%80%A2%20Kumkumadi%20Oil%20%E2%80%94%20Qty%3A%201%20%28%E2%82%B9249%29%0A%0ADelivery%20Address%3A%0A11%2C%20ihopln%2C%20Chennai%2C%20Tamil%20Nadu%20-%20600001%2C%20India%0A%0APlease%20check%20the%20admin%20panel%20and%20process%20this%20order.",
+            "shipping": "https://wa.me/919487281913?text=%F0%9F%93%A6%20Dispatch%20%2F%20Delivery%20Notification%20%E2%80%94%20Order%20%23GLW-20261121-767874%0A%0ADear%20Delivery%20Partner%2C%0A%0APlease%20process%20and%20dispatch%20the%20following%20parcel%20for%20Shine%20%26%20Happy%20customer%3A%0A%0A%E2%80%A2%20Order%20ID%3A%20%23GLW-20261121-767874%0A%E2%80%A2%20Customer%20Name%3A%20Almustaqgetitmedia%0A%E2%80%A2%20Customer%20Phone%3A%20%2B91%209092079850%0A%E2%80%A2%20Courier%20Partner%3A%20DTDC%20Courier%0A%E2%80%A2%20AWB%20%2F%20Tracking%20ID%3A%20Pending%20Assignment%0A%E2%80%A2%20Total%20Items%3A%201%0A%0APackage%20Contents%3A%0A%E2%80%A2%20Kumkumadi%20Oil%20%28Qty%3A%201%29%0A%0ADelivery%20Address%3A%0A11%2C%20ihopln%2C%20Chennai%2C%20Tamil%20Nadu%20-%20600001%2C%20India%0A%0ASpecial%20Instructions%3A%20Handle%20with%20care%20%28Cosmetic%2FHerbal%20Glass%20%26%20Bottles%29.%20Ensure%20timely%20dispatch.%0A%0AShine%20%26%20Happy%20Dispatch%20Team"
+        },
+        "notificationsDispatched": true,
+        "notificationsDispatchedAt": "2026-11-21T12:54:34+01:00",
+        "actualTrackingUrl": "",
+        "sentToCourierAt": "2026-12-03T13:10:19+01:00",
+        "sentToCourierBy": "Main Website Administrator",
+        "courierHidden": false,
+        "acceptedAt": "2026-12-03T13:20:46+01:00",
+        "acceptedBy": "Main Website Administrator",
+        "rewards": {
+            "earnPoints": 0,
+            "earnStatus": null,
+            "redeemPoints": 0,
+            "redeemStatus": null
+        }
+    },
+    {
+        "orderId": "GLW-20261203-46C7FB",
+        "cartFingerprint": "78f9957dd143c685f2a87cfa5fb2c6d2",
+        "customerId": "USR-42FC3EC5",
+        "customer": {
+            "name": "Mugundhan k",
+            "email": "mugundhanbusiness208@gmail.com",
+            "mobile": "9043370533"
+        },
+        "shippingAddress": {
+            "house": "11",
+            "street": "ihopln",
+            "city": "Gurugram",
+            "district": "Gurugram",
+            "postOffice": "Gurugram HO (122222)",
+            "state": "Haryana",
+            "enteredState": "Haryana",
+            "pincode": "122222",
+            "country": "Indiaqqqqqqq"
+        },
+        "deliveryInfo": {
+            "shippingFrom": "Shine and Happy (Greenlake Naturals), Tamil Nadu, India",
+            "shippingTo": "Gurugram, Haryana (122222)",
+            "deliveryAddress": "11, ihopln, PO: Gurugram HO (122222), Gurugram, Haryana - 122222, Indiaqqqqqqq",
+            "orderNotes": "11"
+        },
+        "productIds": [
+            "oil-herbal-veppalai"
+        ],
+        "productNames": [
+            "Herbal Oil (Vetpalai)"
+        ],
+        "productImages": [
+            "image/Hari Oil/Greenlake Naturals Herbal Oil Advertisement_02.png"
+        ],
+        "productPrices": [
+            200
+        ],
+        "quantities": [
+            1
+        ],
+        "items": [
+            {
+                "id": "oil-herbal-veppalai",
+                "name": "Herbal Oil (Vetpalai)",
+                "image": "image/Hari Oil/Greenlake Naturals Herbal Oil Advertisement_02.png",
+                "mrp": 280,
+                "originalPrice": 200,
+                "price": 200,
+                "discountPercent": 0,
+                "discountAmount": 0,
+                "offerName": null,
+                "qty": 1,
+                "lineTotal": 200,
+                "weightGrams": 100,
+                "lineWeightGrams": 100
+            }
+        ],
+        "totalWeightGrams": 100,
+        "selectedCourier": {
+            "id": "professional",
+            "name": "Professional Courier",
+            "shortName": "Professional Courier",
+            "trackingUrl": "https://www.tpcindia.com/",
+            "baseCharge": 150,
+            "additionalWeightSlabs": 0,
+            "additionalWeightCharge": 0,
+            "totalCourierCharge": 150
+        },
+        "selectedCourierId": "professional",
+        "selectedCourierName": "Professional Courier",
+        "actualCourierId": "professional",
+        "actualCourierName": "Professional Courier",
+        "agentAcceptanceStatus": "Pending",
+        "baseCourierCharge": 150,
+        "additionalWeightSlabs": 0,
+        "additionalWeightCharge": 0,
+        "courierCharge": 150,
+        "totalCourierCharge": 150,
+        "productSubtotal": 200,
+        "totalSavings": 0,
+        "discountApplied": null,
+        "appliedOffers": [],
+        "couponCode": "",
+        "priceBreakdown": {
+            "itemsSubtotal": 200,
+            "productDiscount": 0,
+            "combos": [],
+            "comboDiscount": 0,
+            "cartOffer": null,
+            "cartDiscount": 0,
+            "couponCode": "",
+            "couponDiscount": 0,
+            "firstOrderDiscount": 0,
+            "firstOrderMode": "",
+            "totalDiscount": 0,
+            "productsPayable": 200
+        },
+        "finalAmount": 350,
+        "razorpayOrderId": "order_U7TPKvVWl1oKes",
+        "razorpayPaymentId": null,
+        "razorpaySignature": null,
+        "razorpayMode": "LIVE",
+        "paymentStatus": "Cancelled",
+        "orderStatus": "Payment Cancelled",
+        "trackingId": null,
+        "shippingDate": null,
+        "expectedDeliveryDate": null,
+        "currentLocation": "Shine and Happy (Greenlake Naturals), Tamil Nadu, India",
+        "deliveryNotes": "",
+        "courierProofImage": null,
+        "packageImage": null,
+        "createdAt": "2026-12-03T07:22:23+01:00",
+        "updatedAt": "2026-12-03T07:22:29+01:00",
+        "emailNotificationStatus": null,
+        "whatsappNotificationStatus": null,
+        "rewards": {
+            "earnPoints": 0,
+            "earnStatus": null,
+            "redeemPoints": 0,
+            "redeemStatus": null
+        }
+    }
+]
